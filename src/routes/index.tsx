@@ -9,6 +9,34 @@ export const Route = createFileRoute('/')({
 
 const news = [
   {
+    date: 'December 2026',
+    title: 'New preprint: Nonlinear frequency mixing as a mechanism for the generation of infra-slow oscillations in coupled neural mass models (Just, Mercadal, Ruffini)',
+    href: 'https://doi.org/10.64898/2026.12.02.770783',
+    links: [],
+  },
+  {
+    date: 'December 2026',
+    title: 'Infraslow generation and transmission shape BOLD connectivity in neural mass models (Ruffini, Castaldo, Páscoa dos Santos, Mercadal), version 0.5.0',
+    href: 'https://doi.org/10.5281/zenodo.24141602',
+    links: [{ label: 'Code', href: 'https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity' }],
+  },
+  {
+    date: 'November 2026',
+    title: 'New preprint: Frequency-selective responses to temporal interference stimulation in hippocampal neurons (Aristides, Gollo, Castaldo, Ruffini, Canals, Mirasso)',
+    href: 'https://doi.org/10.64898/2026.11.24.768895',
+    links: [],
+  },
+  {
+    date: 'November 2026',
+    title: 'Three KT preprints: What Must a Brain Simulation Retain to Preserve Experience?, Physical Computation and Finite Information, and One Function, Many Programs?',
+    href: 'https://doi.org/10.5281/zenodo.24280672',
+    links: [
+      { label: 'Brain simulation', href: 'https://doi.org/10.5281/zenodo.24280672' },
+      { label: 'Hypercomputation', href: 'https://doi.org/10.5281/zenodo.24281423' },
+      { label: 'Near-minimal programs', href: 'https://doi.org/10.5281/zenodo.24281535' },
+    ],
+  },
+  {
     date: 'October 2026',
     title: 'The Good Algorithmic Regulator Theorem — Model It, Transmit It, or Leave It in the World, published in Entropy 28, 1182',
     href: 'https://doi.org/10.3390/e28111182',
@@ -31,6 +59,21 @@ const news = [
     title: 'New preprint: cyto7, an open, vertex-level cortical type atlas of the human cortex',
     href: 'https://doi.org/10.64898/2026.10.01.755866',
     links: [{ label: 'Zenodo', href: 'https://doi.org/10.5281/zenodo.23063166' }],
+  },
+  {
+    date: 'September 2026',
+    title: 'The Rosetta Stone of Neural Mass Models, published in Physics Reports 1189, 1–49',
+    href: 'https://doi.org/10.1016/j.physrep.2026.05.004',
+    links: [
+      { label: 'Interactive companion site', href: 'https://bcom-foundation.github.io/bcom-rosetta-stone-web/' },
+      { label: 'arXiv', href: 'https://arxiv.org/abs/2512.10982' },
+    ],
+  },
+  {
+    date: 'September 2026',
+    title: 'Compositional Symmetry as Compression: Lie-Pseudogroup Structure in Algorithmic Agents, published in PMLR 282 (NeurIPS Workshop on Symmetry and Geometry in Neural Representations)',
+    href: 'https://proceedings.mlr.press/v282/ruffini26a.html',
+    links: [{ label: 'arXiv', href: 'https://arxiv.org/abs/2510.10586' }],
   },
   {
     date: 'September 2026',
@@ -94,15 +137,6 @@ const news = [
     title: 'Fast interneuron dysfunction in the laminar neural mass model reproduces Alzheimer\'s oscillatory biomarkers, published in Human Brain Mapping 47, e70428',
     href: 'https://doi.org/10.1002/hbm.70428',
     links: [{ label: 'bioRxiv', href: 'https://www.biorxiv.org/content/10.1101/2025.03.26.645407v1' }],
-  },
-  {
-    date: '2026',
-    title: 'The Rosetta Stone of Neural Mass Models — published in Physics Reports',
-    href: 'https://doi.org/10.1016/j.physrep.2026.05.004',
-    links: [
-      { label: 'Interactive companion site', href: 'https://bcom-foundation.github.io/bcom-rosetta-stone-web/' },
-      { label: 'arXiv', href: 'https://arxiv.org/abs/2512.10982' },
-    ],
   },
   {
     date: 'October 2025',
