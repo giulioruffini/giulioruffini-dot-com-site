@@ -16,7 +16,7 @@ const news = [
   },
   {
     date: 'December 2026',
-    title: 'Infraslow generation and transmission shape BOLD connectivity in neural mass models (Ruffini, Castaldo, Páscoa dos Santos, Mercadal), version 0.5.0',
+    title: 'Generation and transmission of infraslow fluctuations shape BOLD connectivity in whole-brain models (Ruffini, Castaldo, Páscoa dos Santos, Mercadal), version 0.5.1',
     href: 'https://doi.org/10.5281/zenodo.24141602',
     links: [{ label: 'Code', href: 'https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity' }],
   },
@@ -25,6 +25,12 @@ const news = [
     title: 'New preprint: Frequency-selective responses to temporal interference stimulation in hippocampal neurons (Aristides, Gollo, Castaldo, Ruffini, Canals, Mirasso)',
     href: 'https://doi.org/10.64898/2026.11.24.768895',
     links: [],
+  },
+  {
+    date: 'November 2026',
+    title: 'The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation (Ruffini, Salvador, Mercadal, de Palma Aristides, Castaldo, Grossman, Canals, Mirasso), version 0.13.0',
+    href: 'https://doi.org/10.5281/zenodo.21009618',
+    links: [{ label: 'Code', href: 'https://github.com/giulioruffini/TI-demodulation-paper' }],
   },
   {
     date: 'November 2026',
@@ -277,7 +283,7 @@ function Home() {
               <figure className="relative">
                 <div
                   className="relative overflow-hidden"
-                  style={{ isolation: 'isolate', border: '1px solid rgba(139,123,255,0.25)' }}
+                  style={{ isolation: 'isolate', border: '1px solid rgba(236,48,93,0.25)' }}
                 >
                   <img
                     src="/kt-brain-broccoli.jpg"
@@ -316,7 +322,7 @@ function Home() {
       </section>
 
       {/* News flash */}
-      <section className="px-8 py-16 border-t" style={{ borderColor: 'rgba(138,148,166,0.1)', background: 'rgba(22,19,52,0.4)' }}>
+      <section className="px-8 py-16 border-t" style={{ borderColor: 'rgba(138,148,166,0.1)', background: 'rgba(43,9,27,0.4)' }}>
         <div className="max-w-6xl mx-auto">
           <p className="section-label mb-8">News</p>
           <ul className="space-y-6">
@@ -393,7 +399,7 @@ function Home() {
                 <span
                   key={tag}
                   className="text-xs px-3 py-1.5 border tracking-wider uppercase"
-                  style={{ borderColor: 'rgba(139,123,255,0.25)', color: 'var(--champagne)', letterSpacing: '0.08em' }}
+                  style={{ borderColor: 'rgba(236,48,93,0.25)', color: 'var(--champagne)', letterSpacing: '0.08em' }}
                 >
                   {tag}
                 </span>
@@ -405,7 +411,7 @@ function Home() {
 
       {/* Recent writing */}
       {recentPosts.length > 0 && (
-        <section className="px-8 py-24 border-t" style={{ borderColor: 'rgba(138,148,166,0.1)', background: 'rgba(22,19,52,0.4)' }}>
+        <section className="px-8 py-24 border-t" style={{ borderColor: 'rgba(138,148,166,0.1)', background: 'rgba(43,9,27,0.4)' }}>
           <div className="max-w-6xl mx-auto">
             <div className="flex items-end justify-between mb-12">
               <div>

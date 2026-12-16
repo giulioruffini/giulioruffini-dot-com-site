@@ -61,7 +61,7 @@ function Art() {
                       src={poem.image}
                       alt={poem.title}
                       className="block w-full"
-                      style={{ border: '1px solid rgba(139,123,255,0.25)' }}
+                      style={{ border: '1px solid rgba(236,48,93,0.25)' }}
                     />
                   </figure>
                 )}

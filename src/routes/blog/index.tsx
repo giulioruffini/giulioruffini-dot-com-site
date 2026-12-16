@@ -63,7 +63,7 @@ function BlogIndex() {
                     <span
                       key={tag}
                       className="text-xs px-2.5 py-1 border"
-                      style={{ borderColor: 'rgba(139,123,255,0.15)', color: 'var(--champagne-muted)', letterSpacing: '0.06em' }}
+                      style={{ borderColor: 'rgba(236,48,93,0.15)', color: 'var(--champagne-muted)', letterSpacing: '0.06em' }}
                     >
                       {tag}
                     </span>
@@ -184,7 +184,7 @@ function ExternalWriting() {
                 View all
               </a>
             </div>
-            <div className="divide-y" style={{ borderColor: 'rgba(148,140,186,0.12)' }}>
+            <div className="divide-y" style={{ borderColor: 'rgba(170,137,151,0.12)' }}>
               {group.items.map(item => (
                 <a
                   key={item.url}
