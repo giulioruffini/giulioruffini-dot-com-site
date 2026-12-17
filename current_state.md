@@ -43,11 +43,12 @@ scaffold into a static, content-driven site with the "K&AI" color theme.
 
 ## Theme — "K&AI"
 
-Defined in `src/styles.css :root`: deep indigo-black background (`--ink`), violet-blue primary
-accent (`--champagne`, legacy name), chartreuse secondary (`--lime`), Cormorant Garamond +
-DM Sans. `.prose-article` styles the rendered markdown. Hard-coded `rgba()` borders and glows in
-`src/components` and `src/routes` repeat the accent and ink values, so a palette change must
-update them too. A crimson palette was live from 2026-12-16 to 2026-12-17 and was withdrawn.
+Defined in `src/styles.css :root`: deep blue-black background (`--ink`), ultramarine primary
+accent (`--champagne` #4473fb, legacy name), chartreuse secondary (`--lime`), Cormorant Garamond +
+DM Sans. `.prose-article` styles the rendered markdown. Giulio chose the ultramarine on 2026-12-17
+from a sheet of violet and five blues; the earlier violet values are kept in a comment above the
+palette. Hard-coded `rgba()` borders and glows in `src/components` and `src/routes` repeat the
+accent and ink values, so a palette change must update them too.
 
 ## Build / run
 

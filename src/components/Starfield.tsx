@@ -58,8 +58,8 @@ export function Starfield() {
         const a = (0.35 + s.z * 0.55) * tw
         ctx.beginPath()
         ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2)
-        ctx.fillStyle = `rgba(224, 220, 255, ${a})`
-        ctx.shadowColor = 'rgba(180, 165, 255, 0.9)'
+        ctx.fillStyle = `rgba(222, 232, 253, ${a})`
+        ctx.shadowColor = 'rgba(138, 172, 250, 0.9)'
         ctx.shadowBlur = s.z > 0.85 ? 6 : 0
         ctx.fill()
       }
