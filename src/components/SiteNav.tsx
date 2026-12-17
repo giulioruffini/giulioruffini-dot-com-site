@@ -53,8 +53,8 @@ export function SiteNav() {
       style={{
         backdropFilter: 'blur(12px)',
         background: open
-          ? 'rgba(22,4,13,0.97)'
-          : 'linear-gradient(to bottom, rgba(24,5,15,0.9) 0%, transparent 100%)',
+          ? 'rgba(9,8,26,0.97)'
+          : 'linear-gradient(to bottom, rgba(11,10,28,0.9) 0%, transparent 100%)',
       }}
     >
       <div className="max-w-6xl mx-auto">
@@ -93,7 +93,7 @@ export function SiteNav() {
         {open && (
           <div
             className="md:hidden flex flex-col items-start gap-5 mt-6 pt-6"
-            style={{ borderTop: '1px solid rgba(170,137,151,0.15)' }}
+            style={{ borderTop: '1px solid rgba(148,140,186,0.15)' }}
           >
             {links.map(l => (
               <NavLink key={l.to} {...l} onClick={close} />

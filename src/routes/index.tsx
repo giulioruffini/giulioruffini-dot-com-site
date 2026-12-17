@@ -283,7 +283,7 @@ function Home() {
               <figure className="relative">
                 <div
                   className="relative overflow-hidden"
-                  style={{ isolation: 'isolate', border: '1px solid rgba(236,48,93,0.25)' }}
+                  style={{ isolation: 'isolate', border: '1px solid rgba(139,123,255,0.25)' }}
                 >
                   <img
                     src="/kt-brain-broccoli.jpg"
@@ -322,7 +322,7 @@ function Home() {
       </section>
 
       {/* News flash */}
-      <section className="px-8 py-16 border-t" style={{ borderColor: 'rgba(138,148,166,0.1)', background: 'rgba(43,9,27,0.4)' }}>
+      <section className="px-8 py-16 border-t" style={{ borderColor: 'rgba(138,148,166,0.1)', background: 'rgba(22,19,52,0.4)' }}>
         <div className="max-w-6xl mx-auto">
           <p className="section-label mb-8">News</p>
           <ul className="space-y-6">
@@ -399,7 +399,7 @@ function Home() {
                 <span
                   key={tag}
                   className="text-xs px-3 py-1.5 border tracking-wider uppercase"
-                  style={{ borderColor: 'rgba(236,48,93,0.25)', color: 'var(--champagne)', letterSpacing: '0.08em' }}
+                  style={{ borderColor: 'rgba(139,123,255,0.25)', color: 'var(--champagne)', letterSpacing: '0.08em' }}
                 >
                   {tag}
                 </span>
@@ -411,7 +411,7 @@ function Home() {
 
       {/* Recent writing */}
       {recentPosts.length > 0 && (
-        <section className="px-8 py-24 border-t" style={{ borderColor: 'rgba(138,148,166,0.1)', background: 'rgba(43,9,27,0.4)' }}>
+        <section className="px-8 py-24 border-t" style={{ borderColor: 'rgba(138,148,166,0.1)', background: 'rgba(22,19,52,0.4)' }}>
           <div className="max-w-6xl mx-auto">
             <div className="flex items-end justify-between mb-12">
               <div>

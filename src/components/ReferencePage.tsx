@@ -43,7 +43,7 @@ export function ReferencePage({ slug }: { slug: string }) {
           <figure className="mt-16">
             <div
               className="relative overflow-hidden"
-              style={{ isolation: 'isolate', border: '1px solid rgba(236,48,93,0.25)' }}
+              style={{ isolation: 'isolate', border: '1px solid rgba(139,123,255,0.25)' }}
             >
               <img
                 src={page.image}
