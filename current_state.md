@@ -38,6 +38,7 @@ scaffold into a static, content-driven site with the "K&AI" color theme.
 - **Source of truth:** this repository (since 2026-11-26). The essays (`public/blogs/`), the Math Corner notes (`public/math/`) and the reference pages moved here from `giulioruffini.github.io`, whose old addresses now forward to the same pages.
 - **Blog:** entries are content-collection records whose `externalUrl` points at the standalone
   page in `public/blogs/` or at an external post (BCOM, Neuroelectrics, Substack).
+- **Weekly update:** a cloud scheduled task (Mondays 08:07 Madrid) adds new papers from Calliope, Paper Fox, OpenAlex and bioRxiv and publishes them; procedure in `site-update/README.md`, merged by `.github/workflows/site-update-merge.yml` (set up 2026-12-18).
 - **Poems:** 37 published, curated through `poems-to-publish.csv`.
 - **Social preview:** `public/og.jpg` (1200×630) with Open Graph and Twitter meta in `__root.tsx`.
 

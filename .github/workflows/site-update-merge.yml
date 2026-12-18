@@ -1,0 +1,48 @@
+name: Merge weekly site update
+
+# The weekly cloud task (site-update/README.md) pushes its edits to a branch under
+# claude/ with a commit whose first line begins "Weekly site update". This workflow
+# builds that branch, fast-forwards main to it, starts the deploy and deletes the branch.
+# A push made with GITHUB_TOKEN does not trigger other workflows, hence the explicit
+# dispatch of deploy.yml.
+
+on:
+  push:
+    branches: ['claude/**']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: site-update-merge
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    if: startsWith(github.event.head_commit.message, 'Weekly site update')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Fast-forward main to the branch
+        run: |
+          git fetch origin main
+          if ! git merge-base --is-ancestor origin/main HEAD; then
+            echo "::error::The branch is not based on the current main. Rebase it on origin/main and push again."
+            exit 1
+          fi
+          git push origin HEAD:main
+      - name: Deploy main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main -R "$GITHUB_REPOSITORY"
+      - name: Delete the branch
+        run: git push origin --delete "$GITHUB_REF_NAME"
