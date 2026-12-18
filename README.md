@@ -31,6 +31,10 @@ npm run build    # static site in dist/client/, with the visit counter added
 
 This repository is the only source of the public site. Until 2026-11-26 the essays, the Math Corner notes and the reference pages lived on `giulioruffini.github.io` and every edit was made in both repositories; that site now forwards each of those old addresses to the same page here and keeps only the collaboration pages, the paper and slide files, and the papers chat page.
 
+## Interactive essays
+
+[The Beat Between Two Currents](public/blogs/the-beat-between-two-currents-blog.html) is the standalone edition of BCOM Blog WP0289. Its figures, data and audio controls are embedded in the page. Audio starts on request. The print and script-free editions use fixed examples. Rebuild the page from the WP0289 source and copy the HTML, listing and sharing image together. The site build adds the visit counter.
+
 ## Weekly update
 
 A cloud scheduled task checks Calliope, the Paper Fox research tracker, OpenAlex and the bioRxiv API every Monday morning, adds what the site is missing to the reference pages and the News list, and publishes the result. It pushes a branch under `claude/` whose commit message begins "Weekly site update"; `.github/workflows/site-update-merge.yml` builds it, fast-forwards `main` and starts the deploy. The procedure is `site-update/README.md`; `scripts/site_update_check.py` does the comparison. Pull before editing locally, since the job commits to `main`.

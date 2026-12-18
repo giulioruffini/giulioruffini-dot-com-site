@@ -8,6 +8,7 @@
 - [ ] ask Ricard Solé where the cognitive-virus paper is under review; update its entries when it is published
 - [ ] publish the essay "The Second Promotion" (WP0283, internal draft of December 8) once Giulio releases it, with its related-essay links
 - [ ] optional: transfer the domain registration away from Netlify (support ticket for the authorization code; re-enter the same DNS records at the new registrar)
+- [x] Add WP0289, The Beat Between Two Currents, to Writing, link it from the two research pages and three related essays, and check the interactive and print editions.
 - [x] December 18: weekly update set up at Giulio's request: a cloud scheduled task checks Calliope, the Paper Fox research tracker, OpenAlex and bioRxiv every Monday at 08:07 and publishes what the site is missing (site-update/README.md, merge workflow .github/workflows/site-update-merge.yml)
 - [x] December 18: "A Gentle Introduction to the Algorithmic Agent and Kolmogorov Theory" (BCOM Blog WP0137) revised at Giulio's word: prose rewritten, regulator section on the Good Algorithmic Regulator Theorem, a paragraph on Presence and the Comparator, reading list limited to public papers and extended to 2026; source and build in BCOM WPs and Blogs, working_drafts/WP0114-Gentle_Introduction_KT/notes/2026-12-18_klaus/blog_revision
 - [x] December 17: palette changed from violet to ultramarine (#4473fb on blue-black), Giulio's pick from a sheet of violet and five blues; lime kept

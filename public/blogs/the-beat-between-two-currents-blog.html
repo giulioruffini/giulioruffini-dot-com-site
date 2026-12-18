@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Beat Between Two Currents · Giulio Ruffini</title>
+<meta name="description" content="Tune two guitar strings by ear, then explore how a model of the cortex picks up the beat between two electrical currents and what that means for targeting the hippocampus.">
+<meta name="author" content="Giulio Ruffini with Kaiti">
+<link rel="canonical" href="https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html">
+<meta name="theme-color" content="#001a52">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Giulio Ruffini">
+<meta property="og:title" content="The Beat Between Two Currents">
+<meta property="og:description" content="Tune two guitar strings by ear, then explore how a model of the cortex picks up the beat between two electrical currents and what that means for targeting the hippocampus.">
+<meta property="og:url" content="https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html">
+<meta property="og:image" content="https://www.giulioruffini.com/blogs/the-beat-between-two-currents/og.jpg">
+<meta property="og:image:alt" content="The Beat Between Two Currents. Two notes a little apart produce a pulse twice a second.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Newsreader:ital,opsz,wght@0,18,400;0,18,500;1,18,400&amp;display=swap">
+<style>/* The BCOM Blog opening band and typography follow the December essays. */
+:root{--ink:#172036;--muted:#505d74;--blue:#002878;--pale:#eef3fa;--rule:#d8dfeb;--paper:#fffdf9;--coral:#ff786c;--rust:#b73425;--util:'DM Sans',system-ui,sans-serif;--body:'Newsreader',Georgia,serif;--display:'Instrument Serif',Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,ul{margin:0}
+body{background:var(--paper);color:var(--ink);font:clamp(1.19rem,1rem + .35vw,1.36rem)/1.58 var(--body);-webkit-font-smoothing:antialiased}
+::selection{background:#ffbcab;color:var(--ink)}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{color:var(--rust)}
+:focus-visible,input[type=radio]:focus-visible + span{outline:3px solid #cf4c36;outline-offset:3px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+p{margin:0 0 1.05em}
+p:last-child{margin-bottom:0}
+h1,h2,h3{font-weight:400;text-wrap:balance}
+h2,h3{font:400 clamp(2.4rem,3.8vw,3.38rem)/1.03 var(--display);color:var(--blue);margin:0 0 .45em}
+h3{font-size:clamp(1.88rem,3vw,2.38rem)}
+.sr,input[type=radio]{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap{width:min(calc(100% - clamp(2.35rem,9vw,10rem)),72rem);margin-inline:auto}
+.eyebrow,nav,.byline,figcaption,.instrument,.end,.notes,.values,.range-head,.ticks,.shortcuts{font-family:var(--util)}
+.eyebrow,nav{font-size:.77rem;line-height:1.55;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.hero{background:radial-gradient(ellipse 42rem 36rem at 89% -6%,#ff665784,transparent 90%),radial-gradient(ellipse 36rem 22rem at 5% 115%,#507cfb66,transparent),linear-gradient(130deg,#00194e,#002e83);color:#fff}
+nav{display:flex;justify-content:space-between;padding:1.3rem 0 1rem;border-bottom:1px solid #ffffff3b}
+nav a,.hero a{color:#e1eaff;text-decoration:none}
+nav a:hover,.hero a:hover{color:#ffb1a6}
+.mast,.pair{display:grid;grid-template-columns:minmax(0,1.34fr) minmax(0,1fr);column-gap:clamp(2rem,6.6vw,6.2rem)}
+.mast{position:relative;align-items:center;padding-top:clamp(2.1rem,5vw,4.4rem);gap:clamp(2rem,4vw,4rem)}
+.headline{padding-bottom:clamp(2rem,4.8vw,4.4rem)}
+.headline .eyebrow{color:#ccdafe;margin:0 0 1.45rem}
+.headline .eyebrow span{color:var(--coral);padding-inline:.24em}
+h1{font:400 clamp(4.5rem,7.3vw,6.5rem)/.97 var(--display);letter-spacing:-.026em}
+h1 em{display:block;color:#ff9484}
+.deck{color:#f3f5ff;font-size:clamp(1.34rem,1.9vw,1.66rem);line-height:1.4;margin:1.7rem 0 1.45rem;max-width:38ch;text-wrap:pretty}
+.byline{display:flex;flex-wrap:wrap;column-gap:.33em;color:#dce6ff;font-size:.88rem;line-height:1.65}
+.byline span::before{content:'·';color:var(--coral);margin:0 .6em 0 .25em}
+.byline strong{color:white;font-weight:600}
+.instrument{padding:clamp(1.1rem,2.3vw,2rem);background:white;color:var(--ink);border-radius:1rem;box-shadow:0 22px 50px -27px #041a54aa;margin:0 0 -2.35rem;align-self:end}
+.instrument .eyebrow,.audio-bar,.range-head,.ticks,.shortcuts,.sweep-title{display:flex;align-items:center;justify-content:space-between;gap:.45rem}
+.instrument .eyebrow{letter-spacing:.08em;font-size:.73rem;flex-wrap:wrap}
+.instrument .eyebrow h2{font:inherit;margin:0}
+.instrument .eyebrow span{font-size:.86rem;color:var(--rust);letter-spacing:0;text-transform:none;font-weight:600}
+.scope{margin:.92rem 0 .1rem}
+.axis-time,.ticks{font-variant-numeric:tabular-nums;font-size:.76rem;line-height:1.45;color:var(--muted)}
+.axis-time{display:grid;grid-template-columns:repeat(5,1fr);text-align:center}
+.axis-time span:first-of-type{text-align:left}
+.axis-time span:last-of-type{text-align:right}
+.axis-time span:nth-child(2){transform:translateX(-22%)}
+.axis-time span:nth-child(4){transform:translateX(22%)}
+.audio-bar{justify-content:flex-start;gap:.88rem;margin:1.08rem 0 1.3rem}
+button,.options{font:600 .85rem/1.26 var(--util)}
+button,.options label,.options span{cursor:pointer;touch-action:manipulation}
+button,.options span{min-height:2.55rem;display:inline-flex;justify-content:center;align-items:center;text-align:center;border-radius:2rem;color:var(--blue)}
+button{border:1px solid #bdcbe0;background:#fff;padding:.46rem .98rem;transition:background .12s}
+button:hover,.options span:hover{background:#e8eefb}
+button.play{background:var(--blue);color:#fff;border:1px solid var(--blue);gap:.45rem;min-width:5.7rem}
+button.play:hover{background:#184797}
+.play svg{width:.9rem;fill:currentColor}
+.play[aria-pressed=false] rect,.play[aria-pressed=true] path{display:none}
+.options{display:flex;gap:.1rem;align-items:center;padding:.18rem;border-radius:2rem;background:#eef3fb;flex:1}
+.options label{flex:1 0 auto;position:relative}
+.options span{display:flex;padding:.2rem .52rem;min-height:2.18rem;white-space:nowrap;font-size:.81rem}
+.options input:checked + span{background:white;box-shadow:0 1px 5px #14316e21}
+.range-head{font-size:.94rem;font-weight:600;margin:.4rem 0 .15rem;line-height:1.3;flex-wrap:wrap}
+.range-head output,.range-head .print-only{color:var(--blue);font-variant-numeric:tabular-nums}
+.range-head label span{font-weight:400;color:var(--muted)}
+input[type=range]{appearance:none;display:block;width:100%;height:2.15rem;cursor:pointer;background:linear-gradient(90deg,transparent 49.8%,#91a7ca 49.8% 50.2%,transparent 50.2%) no-repeat center/100% 1.1rem;margin:0;accent-color:var(--blue)}
+input[type=range]::-webkit-slider-runnable-track{background:#cad7ec;height:5px;border-radius:4px}
+input[type=range]::-moz-range-track{background:#cad7ec;height:5px;border-radius:4px}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:1.35rem;height:1.35rem;border-radius:50%;background:var(--blue);border:3px solid white;margin-top:calc(2.5px - .675rem);box-shadow:0 0 0 1.5px var(--blue)}
+input[type=range]::-moz-range-thumb{width:1rem;height:1rem;border-radius:50%;background:var(--blue);border:3px solid white;box-shadow:0 0 0 1.5px var(--blue)}
+.ticks span:nth-child(2){position:absolute;left:50%;transform:translateX(-50%)}
+.ticks{position:relative}
+.shortcuts{justify-content:flex-start}
+.shortcuts button{font-weight:500;min-height:2.23rem;padding:.38rem .89rem;font-size:.8rem}
+.shortcuts button[aria-pressed=true]{background:#eaf1ff;border-color:#7893bf}
+.instrument .shortcuts{margin-top:.82rem}
+figcaption{font-size:.875rem;line-height:1.47;color:var(--muted);margin:1rem 0 0}
+.instrument figcaption{font-size:.81rem}
+.opening,.detector,.spatial,.tuning,.coda{padding-block:clamp(2.7rem,5.2vw,4.5rem)}
+.pair{align-items:center}
+.opening{padding-top:clamp(4.4rem,7vw,6.2rem);border-bottom:1px solid var(--rule)}
+.story,.wide-text{min-width:0}
+.opening .story p:first-child:first-letter{font:400 4.65em/.76 var(--display);float:left;margin:.07em .12em 0 0;color:var(--blue)}
+.fact{font-size:1.12rem;line-height:1.53;max-width:24rem;margin-inline:auto;border-top:2px solid #ef6958;padding:1.38rem 0 0}
+.fact .eyebrow{color:var(--rust);margin:0 0 .9rem}
+.string-schematic{margin:1.2rem 0}
+.math{background:#f0f4fc;padding:1.55rem;border-top:none;border-left:3px solid var(--coral);align-self:end;margin-bottom:.42rem}
+.formula{display:flex;align-items:baseline;justify-content:space-evenly;gap:.2rem;margin:1.45rem auto 1.1rem;text-align:center;line-height:1.32;color:var(--blue)}
+.formula b{font:normal clamp(1.06rem,1.57vw,1.32rem)/1.4 Georgia,serif;white-space:nowrap}
+.formula small{display:block;border-top:1px solid #8a9bc0;margin-top:.28rem;padding-top:.28rem;font:600 .76rem/1.5 var(--util)}
+.formula span:last-child{color:var(--rust)}
+.formula span:last-child small{border-color:#d69591}
+.tuning{background:var(--pale)}
+.spectrum{background:#fff;border:1px solid #dfe6f5;padding:clamp(1rem,2.2vw,1.82rem);border-radius:.7rem;max-width:29rem;margin-inline:auto}
+.spectrum h3{font:600 1rem/1.36 var(--util);text-wrap:pretty;margin-bottom:.9rem}
+.spectrum figcaption{font-size:.82rem}
+.wide-text{max-width:42.5rem;margin-inline:auto}
+#head-sweep{max-width:57rem;margin:2.35rem auto;padding:clamp(1.35rem,3.5vw,2.65rem);border:1px solid #d0daeb;background:#fff;border-radius:.9rem;box-shadow:0 10px 24px -11px #1a356c13}
+#head-sweep .eyebrow{color:var(--rust);margin-bottom:.55rem}
+#head-sweep h3{margin:0}
+#head-sweep .range-head{padding-top:1.6rem}
+#head-sweep figcaption{max-width:80ch;margin-top:1.2rem}
+.sweep-title{gap:1.4rem;flex-wrap:wrap}
+.values{margin-top:1.53rem;font-size:1rem;font-variant-numeric:tabular-nums}
+.lane{display:grid;grid-template-columns:8.6rem minmax(0,1fr) 5.7rem 4.7rem;align-items:center;column-gap:1rem;line-height:1.3;text-align:right;padding:.98rem 0;border-bottom:1px solid #d9e2f0}
+.lane>span:first-child{text-align:left;font-weight:600}
+.lane-label,.lane strong{color:var(--tint)}
+.lane.axis{font-size:.82rem;color:#495977;padding:.64rem 0}
+.scale{display:flex;justify-content:space-between;position:relative}
+.scale b{position:absolute;left:50%;transform:translateX(-50%)}
+.track{position:relative;height:.15rem;background:#d8e0ec}
+.track::after{content:'';position:absolute;left:50%;border-left:1px dashed #7a8aa8;top:-1.6rem;height:3.2rem}
+.track b,.track i{display:block;position:absolute;background:var(--tint)}
+.track i{height:.3rem;top:50%;transform:translateY(-50%)}
+.track b{height:.95rem;width:.95rem;top:50%;transform:translate(-50%,-50%);border-radius:50%;box-shadow:0 0 0 2px #fff;z-index:1}
+.coda{background:linear-gradient(129deg,#001844,#002670);color:#f6f7ff}
+.coda h2{color:#ffa092}
+.coda p:last-child{margin-bottom:0}
+footer{background:#080f28;color:#d3d9eb}
+footer h2{color:white;font:500 1.17rem/1.42 var(--util);margin-bottom:1rem}
+footer a{color:#c4d6ff}
+footer a:hover{color:#ff9b88}
+.notes{align-items:start;font-size:.94rem;line-height:1.64;padding-block:3.35rem 2.45rem}
+.notes ul{padding:0;list-style:none}
+.notes li{margin:0 0 .8rem}
+.end{font-size:.8rem;padding:1.4rem 0;line-height:1.55;display:flex;gap:.7rem;flex-wrap:wrap;border-top:1px solid #334366;justify-content:space-between}
+.end p{margin:0}
+.enhance,.print-only,.online,.ready .fallback{display:none}
+.ready .enhance{display:block}
+.ready .audio-bar,.ready .shortcuts{display:flex}
+.ready figcaption .enhance{display:inline}
+@media(min-width:941px) and (max-width:1090px){
+  .mast{grid-template-columns:1.12fr 1fr}
+  .instrument{padding:1.2rem}
+  h1{font-size:6.96vw}
+  .audio-bar{gap:.65rem}
+  .options span{padding-inline:.3rem}
+}
+@media(max-width:940px){
+  .mast,.pair{grid-template-columns:1fr;gap:2.15rem}
+  .wrap{max-width:43rem}
+  .headline{padding-bottom:0}
+  h1{font-size:clamp(3.92rem,11.3vw,5.9rem)}
+  .instrument,.fact,.spectrum{margin-inline:auto;width:100%;max-width:31rem}
+  .instrument{padding:1.45rem}
+  .deck{max-width:none}
+  .notes{gap:1.6rem}
+}
+@media(max-width:720px){
+  .wrap{width:calc(100% - 2.55rem)}
+  .eyebrow,nav{font-size:.69rem;letter-spacing:.11em}
+  nav{padding-top:1rem}
+  .headline .eyebrow{margin-bottom:1.02rem}
+  h1{font-size:clamp(2.8rem,12.25vw,4.98rem)}
+  .deck{font-size:1.28rem;margin:1.15rem 0 1.1rem}
+  .byline{font-size:.82rem}
+  .instrument{padding:1.22rem}
+  .instrument .eyebrow{font-size:.68rem}
+  .instrument .eyebrow span{font-size:.77rem}
+  .instrument figcaption,.ticks,.axis-time{font-size:.76rem}
+  .options span{padding-inline:.37rem;font-size:.76rem}
+  .audio-bar{gap:.65rem}
+  button.play{min-width:4.7rem;padding-inline:.65rem}
+  .fact{font-size:1.12rem}
+  .math{padding:1.15rem}
+  #head-sweep{padding:1.1rem;margin:1.8rem -.45rem}
+  #head-sweep .eyebrow{font-size:.65rem}
+  #head-sweep figcaption{font-size:.81rem}
+  .range-head{font-size:.88rem}
+  .values{font-size:.89rem}
+  .lane{grid-template-columns:1fr 4.7rem 3.65rem;row-gap:.95rem;column-gap:.32rem;padding:.9rem 0 1.22rem}
+  .lane .track,.lane .scale{grid-column:1/-1;grid-row:2}
+  .track::after{height:1.43rem;top:-.62rem}
+  .lane.axis{font-size:.78rem}
+  h2{font-size:clamp(2.12rem,8.35vw,2.75rem)}
+  .notes h2{font-size:1.06rem}
+  .shortcuts button{min-height:2.45rem}
+}
+@media(max-width:389px){
+  .instrument{padding:1rem .85rem}
+  .wrap{width:calc(100% - 2rem)}
+  .audio-bar{flex-wrap:wrap;gap:.56rem}
+  .options span{padding:.1rem .36rem}
+  .instrument .eyebrow{letter-spacing:.045em}
+  button.play{min-width:4rem;font-size:.78rem}
+  .byline span{width:100%}
+  .byline span::before{display:none}
+  .range-head label span{font-size:.74rem}
+  .formula b{font-size:1rem}
+  .lane{font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.rail{display:grid;gap:2.1rem;align-items:start}
+.rail .math{max-width:29rem;margin:0 auto}
+.rail .spectrum{max-width:25rem;width:100%}
+.response-header{display:flex;justify-content:space-between;align-items:baseline;color:var(--blue);font:500 .94rem/1.5 var(--util);font-variant-numeric:tabular-nums;margin:0 0 .45rem}
+.response-header b{color:var(--rust);font-size:1.04rem}
+#resonance h3{font:400 2.25rem/1 var(--display)}
+#resonance .shortcuts{margin-top:.7rem;flex-wrap:wrap}
+#resonance .shortcuts button{padding-inline:.7rem}
+#resonance .range-head{margin:0}
+#resonance input[type=range]{background:none}
+@media(max-width:940px){.rail .math{max-width:31rem}.rail{gap:1.5rem}}
+@media(max-width:720px){#head-sweep{margin-inline:0}.rail .spectrum{max-width:none}#resonance .shortcuts button{font-size:.77rem}}
+.method{margin:1rem 0 0;padding:.75rem 0;border-top:1px solid #334366;color:#dfe6fe}
+.method summary{cursor:pointer;color:#c4d6ff;font-weight:600;min-height:1.75rem}
+.method p{margin:.75rem 0}
+.method pre{overflow:auto;background:#111f40;padding:1rem;line-height:1.45;font-size:.86rem}
+.method code{white-space:pre}
+.notes>div{min-width:0}
+
+@page{size:A4;margin:16mm 16mm 17mm}
+@media print{
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  body{background:white;font:12.3pt/1.39 var(--body)}
+  nav,.live,.top-link,.ready .enhance,.ready figcaption .enhance,.enhance{display:none!important}
+  .ready .fallback,.online,.print-only{display:inline}
+  .scope.print-only,.values.print-only{display:block}
+  .wrap{width:100%;max-width:none}
+  .hero{margin:0;padding:0;background:#002878}
+  .mast{display:block;padding:9mm}
+  .headline{padding:0}
+  .headline .eyebrow{margin-bottom:3mm}
+  h1{font-size:38pt;line-height:1.04}
+  h1 em{display:inline}
+  .deck{font-size:15pt;line-height:1.25;max-width:none;margin:3.5mm 0}
+  .byline{font-size:9.7pt}
+  .instrument{box-shadow:none;padding:4mm;margin:5mm auto 0;border-radius:4mm;width:100%;max-width:none;display:grid;grid-template-columns:52% 1fr;gap:0 6mm;align-items:center}
+  .instrument .eyebrow{grid-column:1/-1}
+  .instrument .scope{grid-column:1;margin-top:1mm}
+  .instrument .axis-time{grid-column:1}
+  .instrument figcaption{grid-column:2;grid-row:2/4;font-size:9.5pt;margin:0}
+  .pair{display:block}
+  h2{font-size:26pt;line-height:1.12;margin:0 0 4mm}
+  h3{font-size:20pt}
+  p{margin-bottom:3.2mm;widows:3;orphans:3}
+  .opening,.detector,.tuning,.spatial,.coda{padding:6mm 0 0}
+  .opening{border:0}
+  .opening .story p:first-child:first-letter{font-size:inherit;float:none;margin:0;color:inherit;font-family:inherit}
+  .fact,.spectrum,#head-sweep,.coda,.notes{break-inside:avoid}
+  .fact{display:grid;grid-template-columns:54% 1fr;column-gap:5mm;align-items:center;max-width:none;font-size:11pt;margin:4mm 0 0;padding-top:4mm}
+  .fact .eyebrow{grid-column:1/-1;margin:0 0 2mm}
+  .string-schematic{margin:0}
+  .math{padding:4mm;margin:4mm 0}
+  .math p{margin:0}
+  .math p:last-child{grid-column:1/-1;margin-top:2mm}
+  .math .formula{margin:0;gap:2mm}
+  .formula b{font-size:12pt}
+  .detector,.spatial{break-before:page;padding-top:0}
+  .tuning{background:white}
+  .spectrum{margin:0 auto;width:95%;max-width:none;display:grid;grid-template-columns:47% 1fr;align-items:center;gap:1mm 5mm;padding:4mm}
+  .spectrum h3{grid-column:2;margin:0}
+  .spectrum svg{grid-column:1;grid-row:1/3}
+  .spectrum figcaption{margin:0;font-size:10pt}
+  .wide-text{max-width:none}
+  #head-sweep{padding:5mm;margin:4.5mm 0;box-shadow:none}
+  #head-sweep .range-head{padding-top:2.5mm}
+  .values{margin-top:1mm}
+  .lane,.lane.axis{grid-template-columns:37mm 1fr 22mm 21mm;gap:2mm;font-size:10pt;padding:2.9mm 0}
+  .lane .track,.lane .scale{grid-column:auto;grid-row:auto}
+  .track::after{height:11mm;top:-5mm}
+  #head-sweep figcaption{max-width:none;font-size:9.7pt;margin-top:2.5mm}
+  .coda{padding:6mm;margin:5mm 0 0}
+  footer{color:var(--ink);background:white}
+  footer h2,footer a{color:var(--blue)}
+  .notes{display:grid;grid-template-columns:1.65fr 1fr;gap:8mm;padding:5mm 0;font-size:9.7pt;line-height:1.4}
+  .notes h2{font-size:12pt;margin-bottom:2mm}
+  .notes li{margin-bottom:1mm}
+  .end{padding:3mm 0 0;font-size:8.6pt;gap:1mm;border-color:#a6b0c1}
+}
+@media print{
+  .tuning{break-before:page;padding-top:0}
+  .rail{display:flex;flex-direction:column-reverse;gap:1.5mm;align-items:stretch}
+  .rail .math,.rail .spectrum{max-width:none;margin:0}
+  .rail .spectrum{grid-template-columns:45% 1fr;padding:2.5mm 3mm;border:0}
+  .rail .spectrum figcaption{font-size:10pt}
+  .rail .math{padding:3mm}
+  .rail .spectrum h3{font-size:11pt}
+  #resonance{margin:6mm auto 0;grid-template-columns:54% 1fr;padding:5mm;gap:1mm 5mm}
+  #resonance .print-only{display:block}
+  #resonance>div.print-only{grid-column:1;grid-row:1/4}
+  #resonance h3,#resonance .range-head,#resonance figcaption{grid-column:2}
+  #resonance h3{font-size:20pt}
+  #resonance .response-header{font-size:9.5pt}
+  #resonance .response-header b{font-size:10pt}
+  #resonance .range-head{font-size:10pt}
+  #resonance .range-head label{font-weight:500}
+  #resonance .range-head span{font-weight:600}
+  #resonance figcaption{font-size:9.5pt}
+}
+@media print{.method{display:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Site"><a href="https://www.giulioruffini.com/">Giulio Ruffini</a><a href="https://www.giulioruffini.com/blog">All writing <span aria-hidden="true">↗</span></a></nav>
+    <div class="mast">
+      <div class="headline">
+        <p class="eyebrow">Neuroscience <span>·</span> BCOM Blog <span>·</span> WP0289</p>
+        <h1>The Beat Between <em>Two Currents</em></h1>
+        <p class="deck">When I tune a guitar by ear, I listen for the beat to disappear. In temporal interference stimulation, we want a circuit in the brain to pick it up.</p>
+        <p class="byline">By <strong>Giulio Ruffini</strong> with <strong>Kaiti</strong><span>December 18, 2026</span></p>
+      </div>
+      <figure id="strings" class="instrument" aria-labelledby="strings-label">
+        <div class="eyebrow"><h2 id="strings-label">Tune the guitar</h2><span class="live" data-description aria-live="polite">2 beats per second</span><span class="print-only">2 beats per second</span></div>
+        <div class="scope live" data-plot><svg viewBox="0 0 600 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One second of 110 and 112 hertz together. The coral lines trace the envelope.">
+      <path d="M0 90H600 M150 8V172 M300 8V172 M450 8V172" stroke="#ccd7e6" stroke-dasharray="4,5" stroke-width="1.5" />
+      <path d="M0 90L0.34 59.89L0.68 34.45L1.02 17.63L1.36 12.02L1.7 18.49L2.05 36.05L2.39 61.97L2.73 92.23L3.07 122.13L3.41 147.05L3.75 163.12L4.09 167.86L4.43 160.52L4.77 142.26L5.11 115.91L5.45 85.55L5.8 55.9L6.14 31.54L6.48 16.25L6.82 12.4L7.16 20.57L7.5 39.5L7.84 66.24L8.18 96.65L8.52 126.01L8.86 149.77L9.2 164.25L9.55 167.22L9.89 158.22L10.23 138.66L10.57 111.58L10.91 81.17L11.25 52.15L11.59 29.03L11.93 15.37L12.27 13.28L12.61 23.08L12.95 43.25L13.3 70.63L13.64 100.99L13.98 129.61L14.32 152.07L14.66 164.89L15 166.09L15.34 155.51L15.68 134.78L16.02 107.15L16.36 76.89L16.7 48.7L17.05 26.95L17.39 14.98L17.73 14.66L18.07 26L18.41 47.24L18.75 75.08L19.09 105.18L19.43 132.89L19.77 153.92L20.11 165.02L20.45 164.48L20.8 152.4L21.14 130.68L21.48 102.7L21.82 72.79L22.16 45.6L22.5 25.33L22.84 15.11L23.18 16.51L23.52 29.28L23.86 51.44L24.2 79.52L24.55 109.18L24.89 135.81L25.23 155.3L25.57 164.63L25.91 162.4L26.25 148.95L26.59 126.41L26.93 98.27L27.27 68.92L27.61 42.88L27.95 24.2L28.3 15.75L28.64 18.81L28.98 32.88L29.32 55.77L29.66 83.91L30 112.92L30.34 138.32L30.68 156.18L31.02 163.75L31.36 159.88L31.7 145.21L32.05 122.02L32.39 93.94L32.73 65.31L33.07 40.58L33.41 23.57L33.75 16.88L34.09 21.53L34.43 36.76L34.77 60.2L35.11 88.18L35.45 116.37L35.8 140.4L36.14 156.56L36.48 162.37L36.82 156.97L37.16 141.21L37.5 117.58L37.84 89.74L38.18 62.03L38.52 38.73L38.86 23.44L39.2 18.49L39.55 24.63L39.89 40.86L40.23 64.65L40.57 92.28L40.91 119.47L41.25 142.02L41.59 156.43L41.93 160.52L42.27 153.69L42.61 137.02L42.95 113.13L43.3 85.75L43.64 59.12L43.98 37.36L44.32 23.82L44.66 20.57L45 28.08L45.34 45.14L45.68 69.07L46.02 96.16L46.36 122.19L46.7 143.15L47.05 155.8L47.39 158.22L47.73 150.08L48.07 132.68L48.41 108.74L48.75 82L49.09 56.6L49.43 36.47L49.77 24.7L50.11 23.08L50.45 31.82L50.8 49.52L51.14 73.41L51.48 99.76L51.82 124.49L52.16 143.78L52.5 154.67L52.84 155.51L53.18 146.21L53.52 128.26L53.86 104.47L54.2 78.55L54.55 54.52L54.89 36.09L55.23 26.08L55.57 26L55.91 35.82L56.25 53.97L56.59 77.6L56.93 103.04L57.27 126.34L57.61 143.91L57.95 153.05L58.3 152.4L58.64 142.11L58.98 123.8L59.32 100.37L59.66 75.45L60 52.91L60.34 36.22L60.68 27.93L61.02 29.28L61.36 40.01L61.7 58.41L62.05 81.6L62.39 105.96L62.73 127.72L63.07 143.53L63.41 150.97L63.75 148.95L64.09 137.83L64.43 119.38L64.77 96.49L65.11 72.73L65.45 51.78L65.8 36.85L66.14 30.23L66.48 32.88L66.82 44.35L67.16 62.8L67.5 85.35L67.84 108.47L68.18 128.6L68.52 142.64L68.86 148.46L69.2 145.21L69.55 133.45L69.89 115.04L70.23 92.89L70.57 70.43L70.91 51.14L71.25 37.98L71.59 32.95L71.93 36.76L72.27 48.77L72.61 67.07L72.95 88.79L73.3 110.55L73.64 128.98L73.98 141.27L74.32 145.55L74.66 141.21L75 129L75.34 110.85L75.68 89.61L76.02 68.58L76.36 51.02L76.7 39.6L77.05 36.05L77.39 40.86L77.73 53.23L78.07 71.18L78.41 91.9L78.75 112.17L79.09 128.86L79.43 139.42L79.77 142.26L80.11 137.02L80.45 124.55L80.8 106.85L81.14 86.69L81.48 67.21L81.82 51.4L82.16 41.68L82.5 39.5L82.84 45.14L83.18 57.65L83.52 75.05L83.86 94.62L84.2 113.3L84.55 128.22L84.89 137.12L85.23 138.66L85.57 132.68L85.91 120.17L86.25 103.11L86.59 84.18L86.93 66.32L87.27 52.28L87.61 44.19L87.95 43.25L88.3 49.52L88.64 61.99L88.98 78.66L89.32 96.92L89.66 113.93L90 127.09L90.34 134.4L90.68 134.78L91.02 128.26L91.36 115.89L91.7 99.66L92.05 82.1L92.39 65.94L92.73 53.66L93.07 47.11L93.41 47.24L93.75 53.97L94.09 66.18L94.43 81.94L94.77 98.77L95.11 114.06L95.45 125.48L95.8 131.3L96.14 130.68L96.48 123.8L96.82 111.79L97.16 96.56L97.5 80.49L97.84 66.07L98.18 55.51L98.52 50.39L98.86 51.44L99.2 58.41L99.55 70.18L99.89 84.85L100.23 100.14L100.57 113.68L100.91 123.4L101.25 127.85L101.59 126.41L101.93 119.38L102.27 107.92L102.61 93.84L102.95 79.35L103.3 66.7L103.64 57.81L103.98 53.99L104.32 55.77L104.66 62.8L105 73.92L105.34 87.37L105.68 101.03L106.02 112.79L106.36 120.88L106.7 124.1L107.05 122.02L107.39 115.04L107.73 104.31L108.07 91.54L108.41 78.72L108.75 67.83L109.09 60.53L109.43 57.87L109.77 60.2L110.11 67.07L110.45 77.37L110.8 89.44L111.14 101.41L111.48 111.42L111.82 117.97L112.16 120.11L112.5 117.58L112.84 110.85L113.18 101.03L113.52 89.69L113.86 78.59L114.2 69.45L114.55 63.63L114.89 61.97L115.23 64.65L115.57 71.18L115.91 80.47L116.25 91.06L116.59 101.28L116.93 109.57L117.27 114.69L117.61 115.91L117.95 113.13L118.3 106.85L118.64 98.12L118.98 88.31L119.32 78.97L119.66 71.53L120 67.08L120.34 66.24L120.68 69.07L121.02 75.05L121.36 83.19L121.7 92.19L122.05 100.65L122.39 107.27L122.73 111.08L123.07 111.58L123.41 108.74L123.75 103.11L124.09 95.6L124.43 87.43L124.77 79.86L125.11 74.04L125.45 70.82L125.8 70.63L126.14 73.41L126.48 78.66L126.82 85.49L127.16 92.83L127.5 99.51L127.84 104.55L128.18 107.21L128.52 107.15L128.86 104.47L129.2 99.66L129.55 93.52L129.89 87.05L130.23 81.23L130.57 76.96L130.91 74.82L131.25 75.08L131.59 77.6L131.93 81.94L132.27 87.34L132.61 92.95L132.95 97.9L133.3 101.45L133.64 103.11L133.98 102.7L134.32 100.37L134.66 96.56L135 91.91L135.34 87.17L135.68 83.08L136.02 80.24L136.36 79.01L136.7 79.52L137.05 81.6L137.39 84.85L137.73 88.72L138.07 92.57L138.41 95.82L138.75 98L139.09 98.83L139.43 98.27L139.77 96.49L140.11 93.84L140.45 90.78L140.8 87.81L141.14 85.38L141.48 83.84L141.82 83.35L142.16 83.91L142.5 85.35L142.84 87.37L143.18 89.6L143.52 91.69L143.86 93.31L144.2 94.25L144.55 94.45L144.89 93.94L145.23 92.89L145.57 91.54L145.91 90.14L146.25 88.94L146.59 88.1L146.93 87.72L147.27 87.77L147.61 88.18L147.95 88.79L148.3 89.44L148.64 89.98L148.98 90.31L149.32 90.39L149.66 90.26L150 90L150.34 89.74L150.68 89.61L151.02 89.69L151.36 90.02L151.7 90.56L152.05 91.21L152.39 91.82L152.73 92.23L153.07 92.28L153.41 91.9L153.75 91.06L154.09 89.86L154.43 88.46L154.77 87.11L155.11 86.06L155.45 85.55L155.8 85.75L156.14 86.69L156.48 88.31L156.82 90.4L157.16 92.63L157.5 94.65L157.84 96.09L158.18 96.65L158.52 96.16L158.86 94.62L159.2 92.19L159.55 89.22L159.89 86.16L160.23 83.51L160.57 81.73L160.91 81.17L161.25 82L161.59 84.18L161.93 87.43L162.27 91.28L162.61 95.15L162.95 98.4L163.3 100.48L163.64 100.99L163.98 99.76L164.32 96.92L164.66 92.83L165 88.09L165.34 83.44L165.68 79.63L166.02 77.3L166.36 76.89L166.7 78.55L167.05 82.1L167.39 87.05L167.73 92.66L168.07 98.06L168.41 102.4L168.75 104.92L169.09 105.18L169.43 103.04L169.77 98.77L170.11 92.95L170.45 86.48L170.8 80.34L171.14 75.53L171.48 72.85L171.82 72.79L172.16 75.45L172.5 80.49L172.84 87.17L173.18 94.51L173.52 101.34L173.86 106.59L174.2 109.37L174.55 109.18L174.89 105.96L175.23 100.14L175.57 92.57L175.91 84.4L176.25 76.89L176.59 71.26L176.93 68.42L177.27 68.92L177.61 72.73L177.95 79.35L178.3 87.81L178.64 96.81L178.98 104.95L179.32 110.93L179.66 113.76L180 112.92L180.34 108.47L180.68 101.03L181.02 91.69L181.36 81.88L181.7 73.15L182.05 66.87L182.39 64.09L182.73 65.31L183.07 70.43L183.41 78.72L183.75 88.94L184.09 99.53L184.43 108.82L184.77 115.35L185.11 118.03L185.45 116.37L185.8 110.55L186.14 101.41L186.48 90.31L186.82 78.97L187.16 69.15L187.5 62.42L187.84 59.89L188.18 62.03L188.52 68.58L188.86 78.59L189.2 90.56L189.55 102.63L189.89 112.93L190.23 119.8L190.57 122.13L190.91 119.47L191.25 112.17L191.59 101.28L191.93 88.46L192.27 75.69L192.61 64.96L192.95 57.98L193.3 55.9L193.64 59.12L193.98 67.21L194.32 78.97L194.66 92.63L195 106.08L195.34 117.2L195.68 124.23L196.02 126.01L196.36 122.19L196.7 113.3L197.05 100.65L197.39 86.16L197.73 72.08L198.07 60.62L198.41 53.59L198.75 52.15L199.09 56.6L199.43 66.32L199.77 79.86L200.11 95.15L200.45 109.82L200.8 121.59L201.14 128.56L201.48 129.61L201.82 124.49L202.16 113.93L202.5 99.51L202.84 83.44L203.18 68.21L203.52 56.2L203.86 49.32L204.2 48.7L204.55 54.52L204.89 65.94L205.23 81.23L205.57 98.06L205.91 113.82L206.25 126.03L206.59 132.76L206.93 132.89L207.27 126.34L207.61 114.06L207.95 97.9L208.3 80.34L208.64 64.11L208.98 51.74L209.32 45.22L209.66 45.6L210 52.91L210.34 66.07L210.68 83.08L211.02 101.34L211.36 118.01L211.7 130.48L212.05 136.75L212.39 135.81L212.73 127.72L213.07 113.68L213.41 95.82L213.75 76.89L214.09 59.83L214.43 47.32L214.77 41.34L215.11 42.88L215.45 51.78L215.8 66.7L216.14 85.38L216.48 104.95L216.82 122.35L217.16 134.86L217.5 140.5L217.84 138.32L218.18 128.6L218.52 112.79L218.86 93.31L219.2 73.15L219.55 55.45L219.89 42.98L220.23 37.74L220.57 40.58L220.91 51.14L221.25 67.83L221.59 88.1L221.93 108.82L222.27 126.77L222.61 139.14L222.95 143.95L223.3 140.4L223.64 128.98L223.98 111.42L224.32 90.39L224.66 69.15L225 51L225.34 38.79L225.68 34.45L226.02 38.73L226.36 51.02L226.7 69.45L227.05 91.21L227.39 112.93L227.73 131.23L228.07 143.24L228.41 147.05L228.75 142.02L229.09 128.86L229.43 109.57L229.77 87.11L230.11 64.96L230.45 46.55L230.8 34.79L231.14 31.54L231.48 37.36L231.82 51.4L232.16 71.53L232.5 94.65L232.84 117.2L233.18 135.65L233.52 147.12L233.86 149.77L234.2 143.15L234.55 128.22L234.89 107.27L235.23 83.51L235.57 60.62L235.91 42.17L236.25 31.05L236.59 29.03L236.93 36.47L237.27 52.28L237.61 74.04L237.95 98.4L238.3 121.59L238.64 139.99L238.98 150.72L239.32 152.07L239.66 143.78L240 127.09L240.34 104.55L240.68 79.63L241.02 56.2L241.36 37.89L241.7 27.6L242.05 26.95L242.39 36.09L242.73 53.66L243.07 76.96L243.41 102.4L243.75 126.03L244.09 144.18L244.43 154L244.77 153.92L245.11 143.91L245.45 125.48L245.8 101.45L246.14 75.53L246.48 51.74L246.82 33.79L247.16 24.49L247.5 25.33L247.84 36.22L248.18 55.51L248.52 80.24L248.86 106.59L249.2 130.48L249.55 148.18L249.89 156.92L250.23 155.3L250.57 143.53L250.91 123.4L251.25 98L251.59 71.26L251.93 47.32L252.27 29.92L252.61 21.78L252.95 24.2L253.3 36.85L253.64 57.81L253.98 83.84L254.32 110.93L254.66 134.86L255 151.92L255.34 159.43L255.68 156.18L256.02 142.64L256.36 120.88L256.7 94.25L257.05 66.87L257.39 42.98L257.73 26.31L258.07 19.48L258.41 23.57L258.75 37.98L259.09 60.53L259.43 87.72L259.77 115.35L260.11 139.14L260.45 155.37L260.8 161.51L261.14 156.56L261.48 141.27L261.82 117.97L262.16 90.26L262.5 62.42L262.84 38.79L263.18 23.03L263.52 17.63L263.86 23.44L264.2 39.6L264.55 63.63L264.89 91.82L265.23 119.8L265.57 143.24L265.91 158.47L266.25 163.12L266.59 156.43L266.93 139.42L267.27 114.69L267.61 86.06L267.95 57.98L268.3 34.79L268.64 20.12L268.98 16.25L269.32 23.82L269.66 41.68L270 67.08L270.34 96.09L270.68 124.23L271.02 147.12L271.36 161.19L271.7 164.25L272.05 155.8L272.39 137.12L272.73 111.08L273.07 81.73L273.41 53.59L273.75 31.05L274.09 17.6L274.43 15.37L274.77 24.7L275.11 44.19L275.45 70.82L275.8 100.48L276.14 128.56L276.48 150.72L276.82 163.49L277.16 164.89L277.5 154.67L277.84 134.4L278.18 107.21L278.52 77.3L278.86 49.32L279.2 27.6L279.55 15.52L279.89 14.98L280.23 26.08L280.57 47.11L280.91 74.82L281.25 104.92L281.59 132.76L281.93 154L282.27 165.34L282.61 165.02L282.95 153.05L283.3 131.3L283.64 103.11L283.98 72.85L284.32 45.22L284.66 24.49L285 13.91L285.34 15.11L285.68 27.93L286.02 50.39L286.36 79.01L286.7 109.37L287.05 136.75L287.39 156.92L287.73 166.72L288.07 164.63L288.41 150.97L288.75 127.85L289.09 98.83L289.43 68.42L289.77 41.34L290.11 21.78L290.45 12.78L290.8 15.75L291.14 30.23L291.48 53.99L291.82 83.35L292.16 113.76L292.5 140.5L292.84 159.43L293.18 167.6L293.52 163.75L293.86 148.46L294.2 124.1L294.55 94.45L294.89 64.09L295.23 37.74L295.57 19.48L295.91 12.14L296.25 16.88L296.59 32.95L296.93 57.87L297.27 87.77L297.61 118.03L297.95 143.95L298.3 161.51L298.64 167.98L298.98 162.37L299.32 145.55L299.66 120.11L300 90L300.34 59.89L300.68 34.45L301.02 17.63L301.36 12.02L301.7 18.49L302.05 36.05L302.39 61.97L302.73 92.23L303.07 122.13L303.41 147.05L303.75 163.12L304.09 167.86L304.43 160.52L304.77 142.26L305.11 115.91L305.45 85.55L305.8 55.9L306.14 31.54L306.48 16.25L306.82 12.4L307.16 20.57L307.5 39.5L307.84 66.24L308.18 96.65L308.52 126.01L308.86 149.77L309.2 164.25L309.55 167.22L309.89 158.22L310.23 138.66L310.57 111.58L310.91 81.17L311.25 52.15L311.59 29.03L311.93 15.37L312.27 13.28L312.61 23.08L312.95 43.25L313.3 70.63L313.64 100.99L313.98 129.61L314.32 152.07L314.66 164.89L315 166.09L315.34 155.51L315.68 134.78L316.02 107.15L316.36 76.89L316.7 48.7L317.05 26.95L317.39 14.98L317.73 14.66L318.07 26L318.41 47.24L318.75 75.08L319.09 105.18L319.43 132.89L319.77 153.92L320.11 165.02L320.45 164.48L320.8 152.4L321.14 130.68L321.48 102.7L321.82 72.79L322.16 45.6L322.5 25.33L322.84 15.11L323.18 16.51L323.52 29.28L323.86 51.44L324.2 79.52L324.55 109.18L324.89 135.81L325.23 155.3L325.57 164.63L325.91 162.4L326.25 148.95L326.59 126.41L326.93 98.27L327.27 68.92L327.61 42.88L327.95 24.2L328.3 15.75L328.64 18.81L328.98 32.88L329.32 55.77L329.66 83.91L330 112.92L330.34 138.32L330.68 156.18L331.02 163.75L331.36 159.88L331.7 145.21L332.05 122.02L332.39 93.94L332.73 65.31L333.07 40.58L333.41 23.57L333.75 16.88L334.09 21.53L334.43 36.76L334.77 60.2L335.11 88.18L335.45 116.37L335.8 140.4L336.14 156.56L336.48 162.37L336.82 156.97L337.16 141.21L337.5 117.58L337.84 89.74L338.18 62.03L338.52 38.73L338.86 23.44L339.2 18.49L339.55 24.63L339.89 40.86L340.23 64.65L340.57 92.28L340.91 119.47L341.25 142.02L341.59 156.43L341.93 160.52L342.27 153.69L342.61 137.02L342.95 113.13L343.3 85.75L343.64 59.12L343.98 37.36L344.32 23.82L344.66 20.57L345 28.08L345.34 45.14L345.68 69.07L346.02 96.16L346.36 122.19L346.7 143.15L347.05 155.8L347.39 158.22L347.73 150.08L348.07 132.68L348.41 108.74L348.75 82L349.09 56.6L349.43 36.47L349.77 24.7L350.11 23.08L350.45 31.82L350.8 49.52L351.14 73.41L351.48 99.76L351.82 124.49L352.16 143.78L352.5 154.67L352.84 155.51L353.18 146.21L353.52 128.26L353.86 104.47L354.2 78.55L354.55 54.52L354.89 36.09L355.23 26.08L355.57 26L355.91 35.82L356.25 53.97L356.59 77.6L356.93 103.04L357.27 126.34L357.61 143.91L357.95 153.05L358.3 152.4L358.64 142.11L358.98 123.8L359.32 100.37L359.66 75.45L360 52.91L360.34 36.22L360.68 27.93L361.02 29.28L361.36 40.01L361.7 58.41L362.05 81.6L362.39 105.96L362.73 127.72L363.07 143.53L363.41 150.97L363.75 148.95L364.09 137.83L364.43 119.38L364.77 96.49L365.11 72.73L365.45 51.78L365.8 36.85L366.14 30.23L366.48 32.88L366.82 44.35L367.16 62.8L367.5 85.35L367.84 108.47L368.18 128.6L368.52 142.64L368.86 148.46L369.2 145.21L369.55 133.45L369.89 115.04L370.23 92.89L370.57 70.43L370.91 51.14L371.25 37.98L371.59 32.95L371.93 36.76L372.27 48.77L372.61 67.07L372.95 88.79L373.3 110.55L373.64 128.98L373.98 141.27L374.32 145.55L374.66 141.21L375 129L375.34 110.85L375.68 89.61L376.02 68.58L376.36 51.02L376.7 39.6L377.05 36.05L377.39 40.86L377.73 53.23L378.07 71.18L378.41 91.9L378.75 112.17L379.09 128.86L379.43 139.42L379.77 142.26L380.11 137.02L380.45 124.55L380.8 106.85L381.14 86.69L381.48 67.21L381.82 51.4L382.16 41.68L382.5 39.5L382.84 45.14L383.18 57.65L383.52 75.05L383.86 94.62L384.2 113.3L384.55 128.22L384.89 137.12L385.23 138.66L385.57 132.68L385.91 120.17L386.25 103.11L386.59 84.18L386.93 66.32L387.27 52.28L387.61 44.19L387.95 43.25L388.3 49.52L388.64 61.99L388.98 78.66L389.32 96.92L389.66 113.93L390 127.09L390.34 134.4L390.68 134.78L391.02 128.26L391.36 115.89L391.7 99.66L392.05 82.1L392.39 65.94L392.73 53.66L393.07 47.11L393.41 47.24L393.75 53.97L394.09 66.18L394.43 81.94L394.77 98.77L395.11 114.06L395.45 125.48L395.8 131.3L396.14 130.68L396.48 123.8L396.82 111.79L397.16 96.56L397.5 80.49L397.84 66.07L398.18 55.51L398.52 50.39L398.86 51.44L399.2 58.41L399.55 70.18L399.89 84.85L400.23 100.14L400.57 113.68L400.91 123.4L401.25 127.85L401.59 126.41L401.93 119.38L402.27 107.92L402.61 93.84L402.95 79.35L403.3 66.7L403.64 57.81L403.98 53.99L404.32 55.77L404.66 62.8L405 73.92L405.34 87.37L405.68 101.03L406.02 112.79L406.36 120.88L406.7 124.1L407.05 122.02L407.39 115.04L407.73 104.31L408.07 91.54L408.41 78.72L408.75 67.83L409.09 60.53L409.43 57.87L409.77 60.2L410.11 67.07L410.45 77.37L410.8 89.44L411.14 101.41L411.48 111.42L411.82 117.97L412.16 120.11L412.5 117.58L412.84 110.85L413.18 101.03L413.52 89.69L413.86 78.59L414.2 69.45L414.55 63.63L414.89 61.97L415.23 64.65L415.57 71.18L415.91 80.47L416.25 91.06L416.59 101.28L416.93 109.57L417.27 114.69L417.61 115.91L417.95 113.13L418.3 106.85L418.64 98.12L418.98 88.31L419.32 78.97L419.66 71.53L420 67.08L420.34 66.24L420.68 69.07L421.02 75.05L421.36 83.19L421.7 92.19L422.05 100.65L422.39 107.27L422.73 111.08L423.07 111.58L423.41 108.74L423.75 103.11L424.09 95.6L424.43 87.43L424.77 79.86L425.11 74.04L425.45 70.82L425.8 70.63L426.14 73.41L426.48 78.66L426.82 85.49L427.16 92.83L427.5 99.51L427.84 104.55L428.18 107.21L428.52 107.15L428.86 104.47L429.2 99.66L429.55 93.52L429.89 87.05L430.23 81.23L430.57 76.96L430.91 74.82L431.25 75.08L431.59 77.6L431.93 81.94L432.27 87.34L432.61 92.95L432.95 97.9L433.3 101.45L433.64 103.11L433.98 102.7L434.32 100.37L434.66 96.56L435 91.91L435.34 87.17L435.68 83.08L436.02 80.24L436.36 79.01L436.7 79.52L437.05 81.6L437.39 84.85L437.73 88.72L438.07 92.57L438.41 95.82L438.75 98L439.09 98.83L439.43 98.27L439.77 96.49L440.11 93.84L440.45 90.78L440.8 87.81L441.14 85.38L441.48 83.84L441.82 83.35L442.16 83.91L442.5 85.35L442.84 87.37L443.18 89.6L443.52 91.69L443.86 93.31L444.2 94.25L444.55 94.45L444.89 93.94L445.23 92.89L445.57 91.54L445.91 90.14L446.25 88.94L446.59 88.1L446.93 87.72L447.27 87.77L447.61 88.18L447.95 88.79L448.3 89.44L448.64 89.98L448.98 90.31L449.32 90.39L449.66 90.26L450 90L450.34 89.74L450.68 89.61L451.02 89.69L451.36 90.02L451.7 90.56L452.05 91.21L452.39 91.82L452.73 92.23L453.07 92.28L453.41 91.9L453.75 91.06L454.09 89.86L454.43 88.46L454.77 87.11L455.11 86.06L455.45 85.55L455.8 85.75L456.14 86.69L456.48 88.31L456.82 90.4L457.16 92.63L457.5 94.65L457.84 96.09L458.18 96.65L458.52 96.16L458.86 94.62L459.2 92.19L459.55 89.22L459.89 86.16L460.23 83.51L460.57 81.73L460.91 81.17L461.25 82L461.59 84.18L461.93 87.43L462.27 91.28L462.61 95.15L462.95 98.4L463.3 100.48L463.64 100.99L463.98 99.76L464.32 96.92L464.66 92.83L465 88.09L465.34 83.44L465.68 79.63L466.02 77.3L466.36 76.89L466.7 78.55L467.05 82.1L467.39 87.05L467.73 92.66L468.07 98.06L468.41 102.4L468.75 104.92L469.09 105.18L469.43 103.04L469.77 98.77L470.11 92.95L470.45 86.48L470.8 80.34L471.14 75.53L471.48 72.85L471.82 72.79L472.16 75.45L472.5 80.49L472.84 87.17L473.18 94.51L473.52 101.34L473.86 106.59L474.2 109.37L474.55 109.18L474.89 105.96L475.23 100.14L475.57 92.57L475.91 84.4L476.25 76.89L476.59 71.26L476.93 68.42L477.27 68.92L477.61 72.73L477.95 79.35L478.3 87.81L478.64 96.81L478.98 104.95L479.32 110.93L479.66 113.76L480 112.92L480.34 108.47L480.68 101.03L481.02 91.69L481.36 81.88L481.7 73.15L482.05 66.87L482.39 64.09L482.73 65.31L483.07 70.43L483.41 78.72L483.75 88.94L484.09 99.53L484.43 108.82L484.77 115.35L485.11 118.03L485.45 116.37L485.8 110.55L486.14 101.41L486.48 90.31L486.82 78.97L487.16 69.15L487.5 62.42L487.84 59.89L488.18 62.03L488.52 68.58L488.86 78.59L489.2 90.56L489.55 102.63L489.89 112.93L490.23 119.8L490.57 122.13L490.91 119.47L491.25 112.17L491.59 101.28L491.93 88.46L492.27 75.69L492.61 64.96L492.95 57.98L493.3 55.9L493.64 59.12L493.98 67.21L494.32 78.97L494.66 92.63L495 106.08L495.34 117.2L495.68 124.23L496.02 126.01L496.36 122.19L496.7 113.3L497.05 100.65L497.39 86.16L497.73 72.08L498.07 60.62L498.41 53.59L498.75 52.15L499.09 56.6L499.43 66.32L499.77 79.86L500.11 95.15L500.45 109.82L500.8 121.59L501.14 128.56L501.48 129.61L501.82 124.49L502.16 113.93L502.5 99.51L502.84 83.44L503.18 68.21L503.52 56.2L503.86 49.32L504.2 48.7L504.55 54.52L504.89 65.94L505.23 81.23L505.57 98.06L505.91 113.82L506.25 126.03L506.59 132.76L506.93 132.89L507.27 126.34L507.61 114.06L507.95 97.9L508.3 80.34L508.64 64.11L508.98 51.74L509.32 45.22L509.66 45.6L510 52.91L510.34 66.07L510.68 83.08L511.02 101.34L511.36 118.01L511.7 130.48L512.05 136.75L512.39 135.81L512.73 127.72L513.07 113.68L513.41 95.82L513.75 76.89L514.09 59.83L514.43 47.32L514.77 41.34L515.11 42.88L515.45 51.78L515.8 66.7L516.14 85.38L516.48 104.95L516.82 122.35L517.16 134.86L517.5 140.5L517.84 138.32L518.18 128.6L518.52 112.79L518.86 93.31L519.2 73.15L519.55 55.45L519.89 42.98L520.23 37.74L520.57 40.58L520.91 51.14L521.25 67.83L521.59 88.1L521.93 108.82L522.27 126.77L522.61 139.14L522.95 143.95L523.3 140.4L523.64 128.98L523.98 111.42L524.32 90.39L524.66 69.15L525 51L525.34 38.79L525.68 34.45L526.02 38.73L526.36 51.02L526.7 69.45L527.05 91.21L527.39 112.93L527.73 131.23L528.07 143.24L528.41 147.05L528.75 142.02L529.09 128.86L529.43 109.57L529.77 87.11L530.11 64.96L530.45 46.55L530.8 34.79L531.14 31.54L531.48 37.36L531.82 51.4L532.16 71.53L532.5 94.65L532.84 117.2L533.18 135.65L533.52 147.12L533.86 149.77L534.2 143.15L534.55 128.22L534.89 107.27L535.23 83.51L535.57 60.62L535.91 42.17L536.25 31.05L536.59 29.03L536.93 36.47L537.27 52.28L537.61 74.04L537.95 98.4L538.3 121.59L538.64 139.99L538.98 150.72L539.32 152.07L539.66 143.78L540 127.09L540.34 104.55L540.68 79.63L541.02 56.2L541.36 37.89L541.7 27.6L542.05 26.95L542.39 36.09L542.73 53.66L543.07 76.96L543.41 102.4L543.75 126.03L544.09 144.18L544.43 154L544.77 153.92L545.11 143.91L545.45 125.48L545.8 101.45L546.14 75.53L546.48 51.74L546.82 33.79L547.16 24.49L547.5 25.33L547.84 36.22L548.18 55.51L548.52 80.24L548.86 106.59L549.2 130.48L549.55 148.18L549.89 156.92L550.23 155.3L550.57 143.53L550.91 123.4L551.25 98L551.59 71.26L551.93 47.32L552.27 29.92L552.61 21.78L552.95 24.2L553.3 36.85L553.64 57.81L553.98 83.84L554.32 110.93L554.66 134.86L555 151.92L555.34 159.43L555.68 156.18L556.02 142.64L556.36 120.88L556.7 94.25L557.05 66.87L557.39 42.98L557.73 26.31L558.07 19.48L558.41 23.57L558.75 37.98L559.09 60.53L559.43 87.72L559.77 115.35L560.11 139.14L560.45 155.37L560.8 161.51L561.14 156.56L561.48 141.27L561.82 117.97L562.16 90.26L562.5 62.42L562.84 38.79L563.18 23.03L563.52 17.63L563.86 23.44L564.2 39.6L564.55 63.63L564.89 91.82L565.23 119.8L565.57 143.24L565.91 158.47L566.25 163.12L566.59 156.43L566.93 139.42L567.27 114.69L567.61 86.06L567.95 57.98L568.3 34.79L568.64 20.12L568.98 16.25L569.32 23.82L569.66 41.68L570 67.08L570.34 96.09L570.68 124.23L571.02 147.12L571.36 161.19L571.7 164.25L572.05 155.8L572.39 137.12L572.73 111.08L573.07 81.73L573.41 53.59L573.75 31.05L574.09 17.6L574.43 15.37L574.77 24.7L575.11 44.19L575.45 70.82L575.8 100.48L576.14 128.56L576.48 150.72L576.82 163.49L577.16 164.89L577.5 154.67L577.84 134.4L578.18 107.21L578.52 77.3L578.86 49.32L579.2 27.6L579.55 15.52L579.89 14.98L580.23 26.08L580.57 47.11L580.91 74.82L581.25 104.92L581.59 132.76L581.93 154L582.27 165.34L582.61 165.02L582.95 153.05L583.3 131.3L583.64 103.11L583.98 72.85L584.32 45.22L584.66 24.49L585 13.91L585.34 15.11L585.68 27.93L586.02 50.39L586.36 79.01L586.7 109.37L587.05 136.75L587.39 156.92L587.73 166.72L588.07 164.63L588.41 150.97L588.75 127.85L589.09 98.83L589.43 68.42L589.77 41.34L590.11 21.78L590.45 12.78L590.8 15.75L591.14 30.23L591.48 53.99L591.82 83.35L592.16 113.76L592.5 140.5L592.84 159.43L593.18 167.6L593.52 163.75L593.86 148.46L594.2 124.1L594.55 94.45L594.89 64.09L595.23 37.74L595.57 19.48L595.91 12.14L596.25 16.88L596.59 32.95L596.93 57.87L597.27 87.77L597.61 118.03L597.95 143.95L598.3 161.51L598.64 167.98L598.98 162.37L599.32 145.55L599.66 120.11L600 90" fill="none" stroke="#003891" stroke-width="1.9" stroke-linejoin="round"/>
+      <g fill="none" stroke="#d34a39" stroke-width="3.1" stroke-linejoin="round"><path d="M0 12L2.08 12.02L4.17 12.07L6.25 12.17L8.33 12.3L10.42 12.46L12.5 12.67L14.58 12.91L16.67 13.18L18.75 13.5L20.83 13.85L22.92 14.24L25 14.66L27.08 15.12L29.17 15.61L31.25 16.14L33.33 16.7L35.42 17.3L37.5 17.94L39.58 18.61L41.67 19.31L43.75 20.04L45.83 20.81L47.92 21.62L50 22.45L52.08 23.32L54.17 24.22L56.25 25.15L58.33 26.11L60.42 27.1L62.5 28.12L64.58 29.17L66.67 30.25L68.75 31.36L70.83 32.49L72.92 33.66L75 34.85L77.08 36.06L79.17 37.3L81.25 38.57L83.33 39.86L85.42 41.18L87.5 42.52L89.58 43.88L91.67 45.26L93.75 46.67L95.83 48.09L97.92 49.54L100 51L102.08 52.48L104.17 53.98L106.25 55.5L108.33 57.04L110.42 58.59L112.5 60.15L114.58 61.73L116.67 63.32L118.75 64.93L120.83 66.54L122.92 68.17L125 69.81L127.08 71.46L129.17 73.12L131.25 74.78L133.33 76.46L135.42 78.13L137.5 79.82L139.58 81.51L141.67 83.2L143.75 84.9L145.83 86.6L147.92 88.3L150 90L152.08 88.3L154.17 86.6L156.25 84.9L158.33 83.2L160.42 81.51L162.5 79.82L164.58 78.13L166.67 76.46L168.75 74.78L170.83 73.12L172.92 71.46L175 69.81L177.08 68.17L179.17 66.54L181.25 64.93L183.33 63.32L185.42 61.73L187.5 60.15L189.58 58.59L191.67 57.04L193.75 55.5L195.83 53.98L197.92 52.48L200 51L202.08 49.54L204.17 48.09L206.25 46.67L208.33 45.26L210.42 43.88L212.5 42.52L214.58 41.18L216.67 39.86L218.75 38.57L220.83 37.3L222.92 36.06L225 34.85L227.08 33.66L229.17 32.49L231.25 31.36L233.33 30.25L235.42 29.17L237.5 28.12L239.58 27.1L241.67 26.11L243.75 25.15L245.83 24.22L247.92 23.32L250 22.45L252.08 21.62L254.17 20.81L256.25 20.04L258.33 19.31L260.42 18.61L262.5 17.94L264.58 17.3L266.67 16.7L268.75 16.14L270.83 15.61L272.92 15.12L275 14.66L277.08 14.24L279.17 13.85L281.25 13.5L283.33 13.18L285.42 12.91L287.5 12.67L289.58 12.46L291.67 12.3L293.75 12.17L295.83 12.07L297.92 12.02L300 12L302.08 12.02L304.17 12.07L306.25 12.17L308.33 12.3L310.42 12.46L312.5 12.67L314.58 12.91L316.67 13.18L318.75 13.5L320.83 13.85L322.92 14.24L325 14.66L327.08 15.12L329.17 15.61L331.25 16.14L333.33 16.7L335.42 17.3L337.5 17.94L339.58 18.61L341.67 19.31L343.75 20.04L345.83 20.81L347.92 21.62L350 22.45L352.08 23.32L354.17 24.22L356.25 25.15L358.33 26.11L360.42 27.1L362.5 28.12L364.58 29.17L366.67 30.25L368.75 31.36L370.83 32.49L372.92 33.66L375 34.85L377.08 36.06L379.17 37.3L381.25 38.57L383.33 39.86L385.42 41.18L387.5 42.52L389.58 43.88L391.67 45.26L393.75 46.67L395.83 48.09L397.92 49.54L400 51L402.08 52.48L404.17 53.98L406.25 55.5L408.33 57.04L410.42 58.59L412.5 60.15L414.58 61.73L416.67 63.32L418.75 64.93L420.83 66.54L422.92 68.17L425 69.81L427.08 71.46L429.17 73.12L431.25 74.78L433.33 76.46L435.42 78.13L437.5 79.82L439.58 81.51L441.67 83.2L443.75 84.9L445.83 86.6L447.92 88.3L450 90L452.08 88.3L454.17 86.6L456.25 84.9L458.33 83.2L460.42 81.51L462.5 79.82L464.58 78.13L466.67 76.46L468.75 74.78L470.83 73.12L472.92 71.46L475 69.81L477.08 68.17L479.17 66.54L481.25 64.93L483.33 63.32L485.42 61.73L487.5 60.15L489.58 58.59L491.67 57.04L493.75 55.5L495.83 53.98L497.92 52.48L500 51L502.08 49.54L504.17 48.09L506.25 46.67L508.33 45.26L510.42 43.88L512.5 42.52L514.58 41.18L516.67 39.86L518.75 38.57L520.83 37.3L522.92 36.06L525 34.85L527.08 33.66L529.17 32.49L531.25 31.36L533.33 30.25L535.42 29.17L537.5 28.12L539.58 27.1L541.67 26.11L543.75 25.15L545.83 24.22L547.92 23.32L550 22.45L552.08 21.62L554.17 20.81L556.25 20.04L558.33 19.31L560.42 18.61L562.5 17.94L564.58 17.3L566.67 16.7L568.75 16.14L570.83 15.61L572.92 15.12L575 14.66L577.08 14.24L579.17 13.85L581.25 13.5L583.33 13.18L585.42 12.91L587.5 12.67L589.58 12.46L591.67 12.3L593.75 12.17L595.83 12.07L597.92 12.02L600 12"/><path d="M0 12L2.08 12.02L4.17 12.07L6.25 12.17L8.33 12.3L10.42 12.46L12.5 12.67L14.58 12.91L16.67 13.18L18.75 13.5L20.83 13.85L22.92 14.24L25 14.66L27.08 15.12L29.17 15.61L31.25 16.14L33.33 16.7L35.42 17.3L37.5 17.94L39.58 18.61L41.67 19.31L43.75 20.04L45.83 20.81L47.92 21.62L50 22.45L52.08 23.32L54.17 24.22L56.25 25.15L58.33 26.11L60.42 27.1L62.5 28.12L64.58 29.17L66.67 30.25L68.75 31.36L70.83 32.49L72.92 33.66L75 34.85L77.08 36.06L79.17 37.3L81.25 38.57L83.33 39.86L85.42 41.18L87.5 42.52L89.58 43.88L91.67 45.26L93.75 46.67L95.83 48.09L97.92 49.54L100 51L102.08 52.48L104.17 53.98L106.25 55.5L108.33 57.04L110.42 58.59L112.5 60.15L114.58 61.73L116.67 63.32L118.75 64.93L120.83 66.54L122.92 68.17L125 69.81L127.08 71.46L129.17 73.12L131.25 74.78L133.33 76.46L135.42 78.13L137.5 79.82L139.58 81.51L141.67 83.2L143.75 84.9L145.83 86.6L147.92 88.3L150 90L152.08 88.3L154.17 86.6L156.25 84.9L158.33 83.2L160.42 81.51L162.5 79.82L164.58 78.13L166.67 76.46L168.75 74.78L170.83 73.12L172.92 71.46L175 69.81L177.08 68.17L179.17 66.54L181.25 64.93L183.33 63.32L185.42 61.73L187.5 60.15L189.58 58.59L191.67 57.04L193.75 55.5L195.83 53.98L197.92 52.48L200 51L202.08 49.54L204.17 48.09L206.25 46.67L208.33 45.26L210.42 43.88L212.5 42.52L214.58 41.18L216.67 39.86L218.75 38.57L220.83 37.3L222.92 36.06L225 34.85L227.08 33.66L229.17 32.49L231.25 31.36L233.33 30.25L235.42 29.17L237.5 28.12L239.58 27.1L241.67 26.11L243.75 25.15L245.83 24.22L247.92 23.32L250 22.45L252.08 21.62L254.17 20.81L256.25 20.04L258.33 19.31L260.42 18.61L262.5 17.94L264.58 17.3L266.67 16.7L268.75 16.14L270.83 15.61L272.92 15.12L275 14.66L277.08 14.24L279.17 13.85L281.25 13.5L283.33 13.18L285.42 12.91L287.5 12.67L289.58 12.46L291.67 12.3L293.75 12.17L295.83 12.07L297.92 12.02L300 12L302.08 12.02L304.17 12.07L306.25 12.17L308.33 12.3L310.42 12.46L312.5 12.67L314.58 12.91L316.67 13.18L318.75 13.5L320.83 13.85L322.92 14.24L325 14.66L327.08 15.12L329.17 15.61L331.25 16.14L333.33 16.7L335.42 17.3L337.5 17.94L339.58 18.61L341.67 19.31L343.75 20.04L345.83 20.81L347.92 21.62L350 22.45L352.08 23.32L354.17 24.22L356.25 25.15L358.33 26.11L360.42 27.1L362.5 28.12L364.58 29.17L366.67 30.25L368.75 31.36L370.83 32.49L372.92 33.66L375 34.85L377.08 36.06L379.17 37.3L381.25 38.57L383.33 39.86L385.42 41.18L387.5 42.52L389.58 43.88L391.67 45.26L393.75 46.67L395.83 48.09L397.92 49.54L400 51L402.08 52.48L404.17 53.98L406.25 55.5L408.33 57.04L410.42 58.59L412.5 60.15L414.58 61.73L416.67 63.32L418.75 64.93L420.83 66.54L422.92 68.17L425 69.81L427.08 71.46L429.17 73.12L431.25 74.78L433.33 76.46L435.42 78.13L437.5 79.82L439.58 81.51L441.67 83.2L443.75 84.9L445.83 86.6L447.92 88.3L450 90L452.08 88.3L454.17 86.6L456.25 84.9L458.33 83.2L460.42 81.51L462.5 79.82L464.58 78.13L466.67 76.46L468.75 74.78L470.83 73.12L472.92 71.46L475 69.81L477.08 68.17L479.17 66.54L481.25 64.93L483.33 63.32L485.42 61.73L487.5 60.15L489.58 58.59L491.67 57.04L493.75 55.5L495.83 53.98L497.92 52.48L500 51L502.08 49.54L504.17 48.09L506.25 46.67L508.33 45.26L510.42 43.88L512.5 42.52L514.58 41.18L516.67 39.86L518.75 38.57L520.83 37.3L522.92 36.06L525 34.85L527.08 33.66L529.17 32.49L531.25 31.36L533.33 30.25L535.42 29.17L537.5 28.12L539.58 27.1L541.67 26.11L543.75 25.15L545.83 24.22L547.92 23.32L550 22.45L552.08 21.62L554.17 20.81L556.25 20.04L558.33 19.31L560.42 18.61L562.5 17.94L564.58 17.3L566.67 16.7L568.75 16.14L570.83 15.61L572.92 15.12L575 14.66L577.08 14.24L579.17 13.85L581.25 13.5L583.33 13.18L585.42 12.91L587.5 12.67L589.58 12.46L591.67 12.3L593.75 12.17L595.83 12.07L597.92 12.02L600 12" transform="translate(0 180) scale(1 -1)"/></g></svg></div><div class="scope print-only"><svg viewBox="0 0 600 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One second of 110 and 112 hertz together. The coral lines trace the envelope.">
+      <path d="M0 90H600 M150 8V172 M300 8V172 M450 8V172" stroke="#ccd7e6" stroke-dasharray="4,5" stroke-width="1.5" />
+      <path d="M0 90L0.34 59.89L0.68 34.45L1.02 17.63L1.36 12.02L1.7 18.49L2.05 36.05L2.39 61.97L2.73 92.23L3.07 122.13L3.41 147.05L3.75 163.12L4.09 167.86L4.43 160.52L4.77 142.26L5.11 115.91L5.45 85.55L5.8 55.9L6.14 31.54L6.48 16.25L6.82 12.4L7.16 20.57L7.5 39.5L7.84 66.24L8.18 96.65L8.52 126.01L8.86 149.77L9.2 164.25L9.55 167.22L9.89 158.22L10.23 138.66L10.57 111.58L10.91 81.17L11.25 52.15L11.59 29.03L11.93 15.37L12.27 13.28L12.61 23.08L12.95 43.25L13.3 70.63L13.64 100.99L13.98 129.61L14.32 152.07L14.66 164.89L15 166.09L15.34 155.51L15.68 134.78L16.02 107.15L16.36 76.89L16.7 48.7L17.05 26.95L17.39 14.98L17.73 14.66L18.07 26L18.41 47.24L18.75 75.08L19.09 105.18L19.43 132.89L19.77 153.92L20.11 165.02L20.45 164.48L20.8 152.4L21.14 130.68L21.48 102.7L21.82 72.79L22.16 45.6L22.5 25.33L22.84 15.11L23.18 16.51L23.52 29.28L23.86 51.44L24.2 79.52L24.55 109.18L24.89 135.81L25.23 155.3L25.57 164.63L25.91 162.4L26.25 148.95L26.59 126.41L26.93 98.27L27.27 68.92L27.61 42.88L27.95 24.2L28.3 15.75L28.64 18.81L28.98 32.88L29.32 55.77L29.66 83.91L30 112.92L30.34 138.32L30.68 156.18L31.02 163.75L31.36 159.88L31.7 145.21L32.05 122.02L32.39 93.94L32.73 65.31L33.07 40.58L33.41 23.57L33.75 16.88L34.09 21.53L34.43 36.76L34.77 60.2L35.11 88.18L35.45 116.37L35.8 140.4L36.14 156.56L36.48 162.37L36.82 156.97L37.16 141.21L37.5 117.58L37.84 89.74L38.18 62.03L38.52 38.73L38.86 23.44L39.2 18.49L39.55 24.63L39.89 40.86L40.23 64.65L40.57 92.28L40.91 119.47L41.25 142.02L41.59 156.43L41.93 160.52L42.27 153.69L42.61 137.02L42.95 113.13L43.3 85.75L43.64 59.12L43.98 37.36L44.32 23.82L44.66 20.57L45 28.08L45.34 45.14L45.68 69.07L46.02 96.16L46.36 122.19L46.7 143.15L47.05 155.8L47.39 158.22L47.73 150.08L48.07 132.68L48.41 108.74L48.75 82L49.09 56.6L49.43 36.47L49.77 24.7L50.11 23.08L50.45 31.82L50.8 49.52L51.14 73.41L51.48 99.76L51.82 124.49L52.16 143.78L52.5 154.67L52.84 155.51L53.18 146.21L53.52 128.26L53.86 104.47L54.2 78.55L54.55 54.52L54.89 36.09L55.23 26.08L55.57 26L55.91 35.82L56.25 53.97L56.59 77.6L56.93 103.04L57.27 126.34L57.61 143.91L57.95 153.05L58.3 152.4L58.64 142.11L58.98 123.8L59.32 100.37L59.66 75.45L60 52.91L60.34 36.22L60.68 27.93L61.02 29.28L61.36 40.01L61.7 58.41L62.05 81.6L62.39 105.96L62.73 127.72L63.07 143.53L63.41 150.97L63.75 148.95L64.09 137.83L64.43 119.38L64.77 96.49L65.11 72.73L65.45 51.78L65.8 36.85L66.14 30.23L66.48 32.88L66.82 44.35L67.16 62.8L67.5 85.35L67.84 108.47L68.18 128.6L68.52 142.64L68.86 148.46L69.2 145.21L69.55 133.45L69.89 115.04L70.23 92.89L70.57 70.43L70.91 51.14L71.25 37.98L71.59 32.95L71.93 36.76L72.27 48.77L72.61 67.07L72.95 88.79L73.3 110.55L73.64 128.98L73.98 141.27L74.32 145.55L74.66 141.21L75 129L75.34 110.85L75.68 89.61L76.02 68.58L76.36 51.02L76.7 39.6L77.05 36.05L77.39 40.86L77.73 53.23L78.07 71.18L78.41 91.9L78.75 112.17L79.09 128.86L79.43 139.42L79.77 142.26L80.11 137.02L80.45 124.55L80.8 106.85L81.14 86.69L81.48 67.21L81.82 51.4L82.16 41.68L82.5 39.5L82.84 45.14L83.18 57.65L83.52 75.05L83.86 94.62L84.2 113.3L84.55 128.22L84.89 137.12L85.23 138.66L85.57 132.68L85.91 120.17L86.25 103.11L86.59 84.18L86.93 66.32L87.27 52.28L87.61 44.19L87.95 43.25L88.3 49.52L88.64 61.99L88.98 78.66L89.32 96.92L89.66 113.93L90 127.09L90.34 134.4L90.68 134.78L91.02 128.26L91.36 115.89L91.7 99.66L92.05 82.1L92.39 65.94L92.73 53.66L93.07 47.11L93.41 47.24L93.75 53.97L94.09 66.18L94.43 81.94L94.77 98.77L95.11 114.06L95.45 125.48L95.8 131.3L96.14 130.68L96.48 123.8L96.82 111.79L97.16 96.56L97.5 80.49L97.84 66.07L98.18 55.51L98.52 50.39L98.86 51.44L99.2 58.41L99.55 70.18L99.89 84.85L100.23 100.14L100.57 113.68L100.91 123.4L101.25 127.85L101.59 126.41L101.93 119.38L102.27 107.92L102.61 93.84L102.95 79.35L103.3 66.7L103.64 57.81L103.98 53.99L104.32 55.77L104.66 62.8L105 73.92L105.34 87.37L105.68 101.03L106.02 112.79L106.36 120.88L106.7 124.1L107.05 122.02L107.39 115.04L107.73 104.31L108.07 91.54L108.41 78.72L108.75 67.83L109.09 60.53L109.43 57.87L109.77 60.2L110.11 67.07L110.45 77.37L110.8 89.44L111.14 101.41L111.48 111.42L111.82 117.97L112.16 120.11L112.5 117.58L112.84 110.85L113.18 101.03L113.52 89.69L113.86 78.59L114.2 69.45L114.55 63.63L114.89 61.97L115.23 64.65L115.57 71.18L115.91 80.47L116.25 91.06L116.59 101.28L116.93 109.57L117.27 114.69L117.61 115.91L117.95 113.13L118.3 106.85L118.64 98.12L118.98 88.31L119.32 78.97L119.66 71.53L120 67.08L120.34 66.24L120.68 69.07L121.02 75.05L121.36 83.19L121.7 92.19L122.05 100.65L122.39 107.27L122.73 111.08L123.07 111.58L123.41 108.74L123.75 103.11L124.09 95.6L124.43 87.43L124.77 79.86L125.11 74.04L125.45 70.82L125.8 70.63L126.14 73.41L126.48 78.66L126.82 85.49L127.16 92.83L127.5 99.51L127.84 104.55L128.18 107.21L128.52 107.15L128.86 104.47L129.2 99.66L129.55 93.52L129.89 87.05L130.23 81.23L130.57 76.96L130.91 74.82L131.25 75.08L131.59 77.6L131.93 81.94L132.27 87.34L132.61 92.95L132.95 97.9L133.3 101.45L133.64 103.11L133.98 102.7L134.32 100.37L134.66 96.56L135 91.91L135.34 87.17L135.68 83.08L136.02 80.24L136.36 79.01L136.7 79.52L137.05 81.6L137.39 84.85L137.73 88.72L138.07 92.57L138.41 95.82L138.75 98L139.09 98.83L139.43 98.27L139.77 96.49L140.11 93.84L140.45 90.78L140.8 87.81L141.14 85.38L141.48 83.84L141.82 83.35L142.16 83.91L142.5 85.35L142.84 87.37L143.18 89.6L143.52 91.69L143.86 93.31L144.2 94.25L144.55 94.45L144.89 93.94L145.23 92.89L145.57 91.54L145.91 90.14L146.25 88.94L146.59 88.1L146.93 87.72L147.27 87.77L147.61 88.18L147.95 88.79L148.3 89.44L148.64 89.98L148.98 90.31L149.32 90.39L149.66 90.26L150 90L150.34 89.74L150.68 89.61L151.02 89.69L151.36 90.02L151.7 90.56L152.05 91.21L152.39 91.82L152.73 92.23L153.07 92.28L153.41 91.9L153.75 91.06L154.09 89.86L154.43 88.46L154.77 87.11L155.11 86.06L155.45 85.55L155.8 85.75L156.14 86.69L156.48 88.31L156.82 90.4L157.16 92.63L157.5 94.65L157.84 96.09L158.18 96.65L158.52 96.16L158.86 94.62L159.2 92.19L159.55 89.22L159.89 86.16L160.23 83.51L160.57 81.73L160.91 81.17L161.25 82L161.59 84.18L161.93 87.43L162.27 91.28L162.61 95.15L162.95 98.4L163.3 100.48L163.64 100.99L163.98 99.76L164.32 96.92L164.66 92.83L165 88.09L165.34 83.44L165.68 79.63L166.02 77.3L166.36 76.89L166.7 78.55L167.05 82.1L167.39 87.05L167.73 92.66L168.07 98.06L168.41 102.4L168.75 104.92L169.09 105.18L169.43 103.04L169.77 98.77L170.11 92.95L170.45 86.48L170.8 80.34L171.14 75.53L171.48 72.85L171.82 72.79L172.16 75.45L172.5 80.49L172.84 87.17L173.18 94.51L173.52 101.34L173.86 106.59L174.2 109.37L174.55 109.18L174.89 105.96L175.23 100.14L175.57 92.57L175.91 84.4L176.25 76.89L176.59 71.26L176.93 68.42L177.27 68.92L177.61 72.73L177.95 79.35L178.3 87.81L178.64 96.81L178.98 104.95L179.32 110.93L179.66 113.76L180 112.92L180.34 108.47L180.68 101.03L181.02 91.69L181.36 81.88L181.7 73.15L182.05 66.87L182.39 64.09L182.73 65.31L183.07 70.43L183.41 78.72L183.75 88.94L184.09 99.53L184.43 108.82L184.77 115.35L185.11 118.03L185.45 116.37L185.8 110.55L186.14 101.41L186.48 90.31L186.82 78.97L187.16 69.15L187.5 62.42L187.84 59.89L188.18 62.03L188.52 68.58L188.86 78.59L189.2 90.56L189.55 102.63L189.89 112.93L190.23 119.8L190.57 122.13L190.91 119.47L191.25 112.17L191.59 101.28L191.93 88.46L192.27 75.69L192.61 64.96L192.95 57.98L193.3 55.9L193.64 59.12L193.98 67.21L194.32 78.97L194.66 92.63L195 106.08L195.34 117.2L195.68 124.23L196.02 126.01L196.36 122.19L196.7 113.3L197.05 100.65L197.39 86.16L197.73 72.08L198.07 60.62L198.41 53.59L198.75 52.15L199.09 56.6L199.43 66.32L199.77 79.86L200.11 95.15L200.45 109.82L200.8 121.59L201.14 128.56L201.48 129.61L201.82 124.49L202.16 113.93L202.5 99.51L202.84 83.44L203.18 68.21L203.52 56.2L203.86 49.32L204.2 48.7L204.55 54.52L204.89 65.94L205.23 81.23L205.57 98.06L205.91 113.82L206.25 126.03L206.59 132.76L206.93 132.89L207.27 126.34L207.61 114.06L207.95 97.9L208.3 80.34L208.64 64.11L208.98 51.74L209.32 45.22L209.66 45.6L210 52.91L210.34 66.07L210.68 83.08L211.02 101.34L211.36 118.01L211.7 130.48L212.05 136.75L212.39 135.81L212.73 127.72L213.07 113.68L213.41 95.82L213.75 76.89L214.09 59.83L214.43 47.32L214.77 41.34L215.11 42.88L215.45 51.78L215.8 66.7L216.14 85.38L216.48 104.95L216.82 122.35L217.16 134.86L217.5 140.5L217.84 138.32L218.18 128.6L218.52 112.79L218.86 93.31L219.2 73.15L219.55 55.45L219.89 42.98L220.23 37.74L220.57 40.58L220.91 51.14L221.25 67.83L221.59 88.1L221.93 108.82L222.27 126.77L222.61 139.14L222.95 143.95L223.3 140.4L223.64 128.98L223.98 111.42L224.32 90.39L224.66 69.15L225 51L225.34 38.79L225.68 34.45L226.02 38.73L226.36 51.02L226.7 69.45L227.05 91.21L227.39 112.93L227.73 131.23L228.07 143.24L228.41 147.05L228.75 142.02L229.09 128.86L229.43 109.57L229.77 87.11L230.11 64.96L230.45 46.55L230.8 34.79L231.14 31.54L231.48 37.36L231.82 51.4L232.16 71.53L232.5 94.65L232.84 117.2L233.18 135.65L233.52 147.12L233.86 149.77L234.2 143.15L234.55 128.22L234.89 107.27L235.23 83.51L235.57 60.62L235.91 42.17L236.25 31.05L236.59 29.03L236.93 36.47L237.27 52.28L237.61 74.04L237.95 98.4L238.3 121.59L238.64 139.99L238.98 150.72L239.32 152.07L239.66 143.78L240 127.09L240.34 104.55L240.68 79.63L241.02 56.2L241.36 37.89L241.7 27.6L242.05 26.95L242.39 36.09L242.73 53.66L243.07 76.96L243.41 102.4L243.75 126.03L244.09 144.18L244.43 154L244.77 153.92L245.11 143.91L245.45 125.48L245.8 101.45L246.14 75.53L246.48 51.74L246.82 33.79L247.16 24.49L247.5 25.33L247.84 36.22L248.18 55.51L248.52 80.24L248.86 106.59L249.2 130.48L249.55 148.18L249.89 156.92L250.23 155.3L250.57 143.53L250.91 123.4L251.25 98L251.59 71.26L251.93 47.32L252.27 29.92L252.61 21.78L252.95 24.2L253.3 36.85L253.64 57.81L253.98 83.84L254.32 110.93L254.66 134.86L255 151.92L255.34 159.43L255.68 156.18L256.02 142.64L256.36 120.88L256.7 94.25L257.05 66.87L257.39 42.98L257.73 26.31L258.07 19.48L258.41 23.57L258.75 37.98L259.09 60.53L259.43 87.72L259.77 115.35L260.11 139.14L260.45 155.37L260.8 161.51L261.14 156.56L261.48 141.27L261.82 117.97L262.16 90.26L262.5 62.42L262.84 38.79L263.18 23.03L263.52 17.63L263.86 23.44L264.2 39.6L264.55 63.63L264.89 91.82L265.23 119.8L265.57 143.24L265.91 158.47L266.25 163.12L266.59 156.43L266.93 139.42L267.27 114.69L267.61 86.06L267.95 57.98L268.3 34.79L268.64 20.12L268.98 16.25L269.32 23.82L269.66 41.68L270 67.08L270.34 96.09L270.68 124.23L271.02 147.12L271.36 161.19L271.7 164.25L272.05 155.8L272.39 137.12L272.73 111.08L273.07 81.73L273.41 53.59L273.75 31.05L274.09 17.6L274.43 15.37L274.77 24.7L275.11 44.19L275.45 70.82L275.8 100.48L276.14 128.56L276.48 150.72L276.82 163.49L277.16 164.89L277.5 154.67L277.84 134.4L278.18 107.21L278.52 77.3L278.86 49.32L279.2 27.6L279.55 15.52L279.89 14.98L280.23 26.08L280.57 47.11L280.91 74.82L281.25 104.92L281.59 132.76L281.93 154L282.27 165.34L282.61 165.02L282.95 153.05L283.3 131.3L283.64 103.11L283.98 72.85L284.32 45.22L284.66 24.49L285 13.91L285.34 15.11L285.68 27.93L286.02 50.39L286.36 79.01L286.7 109.37L287.05 136.75L287.39 156.92L287.73 166.72L288.07 164.63L288.41 150.97L288.75 127.85L289.09 98.83L289.43 68.42L289.77 41.34L290.11 21.78L290.45 12.78L290.8 15.75L291.14 30.23L291.48 53.99L291.82 83.35L292.16 113.76L292.5 140.5L292.84 159.43L293.18 167.6L293.52 163.75L293.86 148.46L294.2 124.1L294.55 94.45L294.89 64.09L295.23 37.74L295.57 19.48L295.91 12.14L296.25 16.88L296.59 32.95L296.93 57.87L297.27 87.77L297.61 118.03L297.95 143.95L298.3 161.51L298.64 167.98L298.98 162.37L299.32 145.55L299.66 120.11L300 90L300.34 59.89L300.68 34.45L301.02 17.63L301.36 12.02L301.7 18.49L302.05 36.05L302.39 61.97L302.73 92.23L303.07 122.13L303.41 147.05L303.75 163.12L304.09 167.86L304.43 160.52L304.77 142.26L305.11 115.91L305.45 85.55L305.8 55.9L306.14 31.54L306.48 16.25L306.82 12.4L307.16 20.57L307.5 39.5L307.84 66.24L308.18 96.65L308.52 126.01L308.86 149.77L309.2 164.25L309.55 167.22L309.89 158.22L310.23 138.66L310.57 111.58L310.91 81.17L311.25 52.15L311.59 29.03L311.93 15.37L312.27 13.28L312.61 23.08L312.95 43.25L313.3 70.63L313.64 100.99L313.98 129.61L314.32 152.07L314.66 164.89L315 166.09L315.34 155.51L315.68 134.78L316.02 107.15L316.36 76.89L316.7 48.7L317.05 26.95L317.39 14.98L317.73 14.66L318.07 26L318.41 47.24L318.75 75.08L319.09 105.18L319.43 132.89L319.77 153.92L320.11 165.02L320.45 164.48L320.8 152.4L321.14 130.68L321.48 102.7L321.82 72.79L322.16 45.6L322.5 25.33L322.84 15.11L323.18 16.51L323.52 29.28L323.86 51.44L324.2 79.52L324.55 109.18L324.89 135.81L325.23 155.3L325.57 164.63L325.91 162.4L326.25 148.95L326.59 126.41L326.93 98.27L327.27 68.92L327.61 42.88L327.95 24.2L328.3 15.75L328.64 18.81L328.98 32.88L329.32 55.77L329.66 83.91L330 112.92L330.34 138.32L330.68 156.18L331.02 163.75L331.36 159.88L331.7 145.21L332.05 122.02L332.39 93.94L332.73 65.31L333.07 40.58L333.41 23.57L333.75 16.88L334.09 21.53L334.43 36.76L334.77 60.2L335.11 88.18L335.45 116.37L335.8 140.4L336.14 156.56L336.48 162.37L336.82 156.97L337.16 141.21L337.5 117.58L337.84 89.74L338.18 62.03L338.52 38.73L338.86 23.44L339.2 18.49L339.55 24.63L339.89 40.86L340.23 64.65L340.57 92.28L340.91 119.47L341.25 142.02L341.59 156.43L341.93 160.52L342.27 153.69L342.61 137.02L342.95 113.13L343.3 85.75L343.64 59.12L343.98 37.36L344.32 23.82L344.66 20.57L345 28.08L345.34 45.14L345.68 69.07L346.02 96.16L346.36 122.19L346.7 143.15L347.05 155.8L347.39 158.22L347.73 150.08L348.07 132.68L348.41 108.74L348.75 82L349.09 56.6L349.43 36.47L349.77 24.7L350.11 23.08L350.45 31.82L350.8 49.52L351.14 73.41L351.48 99.76L351.82 124.49L352.16 143.78L352.5 154.67L352.84 155.51L353.18 146.21L353.52 128.26L353.86 104.47L354.2 78.55L354.55 54.52L354.89 36.09L355.23 26.08L355.57 26L355.91 35.82L356.25 53.97L356.59 77.6L356.93 103.04L357.27 126.34L357.61 143.91L357.95 153.05L358.3 152.4L358.64 142.11L358.98 123.8L359.32 100.37L359.66 75.45L360 52.91L360.34 36.22L360.68 27.93L361.02 29.28L361.36 40.01L361.7 58.41L362.05 81.6L362.39 105.96L362.73 127.72L363.07 143.53L363.41 150.97L363.75 148.95L364.09 137.83L364.43 119.38L364.77 96.49L365.11 72.73L365.45 51.78L365.8 36.85L366.14 30.23L366.48 32.88L366.82 44.35L367.16 62.8L367.5 85.35L367.84 108.47L368.18 128.6L368.52 142.64L368.86 148.46L369.2 145.21L369.55 133.45L369.89 115.04L370.23 92.89L370.57 70.43L370.91 51.14L371.25 37.98L371.59 32.95L371.93 36.76L372.27 48.77L372.61 67.07L372.95 88.79L373.3 110.55L373.64 128.98L373.98 141.27L374.32 145.55L374.66 141.21L375 129L375.34 110.85L375.68 89.61L376.02 68.58L376.36 51.02L376.7 39.6L377.05 36.05L377.39 40.86L377.73 53.23L378.07 71.18L378.41 91.9L378.75 112.17L379.09 128.86L379.43 139.42L379.77 142.26L380.11 137.02L380.45 124.55L380.8 106.85L381.14 86.69L381.48 67.21L381.82 51.4L382.16 41.68L382.5 39.5L382.84 45.14L383.18 57.65L383.52 75.05L383.86 94.62L384.2 113.3L384.55 128.22L384.89 137.12L385.23 138.66L385.57 132.68L385.91 120.17L386.25 103.11L386.59 84.18L386.93 66.32L387.27 52.28L387.61 44.19L387.95 43.25L388.3 49.52L388.64 61.99L388.98 78.66L389.32 96.92L389.66 113.93L390 127.09L390.34 134.4L390.68 134.78L391.02 128.26L391.36 115.89L391.7 99.66L392.05 82.1L392.39 65.94L392.73 53.66L393.07 47.11L393.41 47.24L393.75 53.97L394.09 66.18L394.43 81.94L394.77 98.77L395.11 114.06L395.45 125.48L395.8 131.3L396.14 130.68L396.48 123.8L396.82 111.79L397.16 96.56L397.5 80.49L397.84 66.07L398.18 55.51L398.52 50.39L398.86 51.44L399.2 58.41L399.55 70.18L399.89 84.85L400.23 100.14L400.57 113.68L400.91 123.4L401.25 127.85L401.59 126.41L401.93 119.38L402.27 107.92L402.61 93.84L402.95 79.35L403.3 66.7L403.64 57.81L403.98 53.99L404.32 55.77L404.66 62.8L405 73.92L405.34 87.37L405.68 101.03L406.02 112.79L406.36 120.88L406.7 124.1L407.05 122.02L407.39 115.04L407.73 104.31L408.07 91.54L408.41 78.72L408.75 67.83L409.09 60.53L409.43 57.87L409.77 60.2L410.11 67.07L410.45 77.37L410.8 89.44L411.14 101.41L411.48 111.42L411.82 117.97L412.16 120.11L412.5 117.58L412.84 110.85L413.18 101.03L413.52 89.69L413.86 78.59L414.2 69.45L414.55 63.63L414.89 61.97L415.23 64.65L415.57 71.18L415.91 80.47L416.25 91.06L416.59 101.28L416.93 109.57L417.27 114.69L417.61 115.91L417.95 113.13L418.3 106.85L418.64 98.12L418.98 88.31L419.32 78.97L419.66 71.53L420 67.08L420.34 66.24L420.68 69.07L421.02 75.05L421.36 83.19L421.7 92.19L422.05 100.65L422.39 107.27L422.73 111.08L423.07 111.58L423.41 108.74L423.75 103.11L424.09 95.6L424.43 87.43L424.77 79.86L425.11 74.04L425.45 70.82L425.8 70.63L426.14 73.41L426.48 78.66L426.82 85.49L427.16 92.83L427.5 99.51L427.84 104.55L428.18 107.21L428.52 107.15L428.86 104.47L429.2 99.66L429.55 93.52L429.89 87.05L430.23 81.23L430.57 76.96L430.91 74.82L431.25 75.08L431.59 77.6L431.93 81.94L432.27 87.34L432.61 92.95L432.95 97.9L433.3 101.45L433.64 103.11L433.98 102.7L434.32 100.37L434.66 96.56L435 91.91L435.34 87.17L435.68 83.08L436.02 80.24L436.36 79.01L436.7 79.52L437.05 81.6L437.39 84.85L437.73 88.72L438.07 92.57L438.41 95.82L438.75 98L439.09 98.83L439.43 98.27L439.77 96.49L440.11 93.84L440.45 90.78L440.8 87.81L441.14 85.38L441.48 83.84L441.82 83.35L442.16 83.91L442.5 85.35L442.84 87.37L443.18 89.6L443.52 91.69L443.86 93.31L444.2 94.25L444.55 94.45L444.89 93.94L445.23 92.89L445.57 91.54L445.91 90.14L446.25 88.94L446.59 88.1L446.93 87.72L447.27 87.77L447.61 88.18L447.95 88.79L448.3 89.44L448.64 89.98L448.98 90.31L449.32 90.39L449.66 90.26L450 90L450.34 89.74L450.68 89.61L451.02 89.69L451.36 90.02L451.7 90.56L452.05 91.21L452.39 91.82L452.73 92.23L453.07 92.28L453.41 91.9L453.75 91.06L454.09 89.86L454.43 88.46L454.77 87.11L455.11 86.06L455.45 85.55L455.8 85.75L456.14 86.69L456.48 88.31L456.82 90.4L457.16 92.63L457.5 94.65L457.84 96.09L458.18 96.65L458.52 96.16L458.86 94.62L459.2 92.19L459.55 89.22L459.89 86.16L460.23 83.51L460.57 81.73L460.91 81.17L461.25 82L461.59 84.18L461.93 87.43L462.27 91.28L462.61 95.15L462.95 98.4L463.3 100.48L463.64 100.99L463.98 99.76L464.32 96.92L464.66 92.83L465 88.09L465.34 83.44L465.68 79.63L466.02 77.3L466.36 76.89L466.7 78.55L467.05 82.1L467.39 87.05L467.73 92.66L468.07 98.06L468.41 102.4L468.75 104.92L469.09 105.18L469.43 103.04L469.77 98.77L470.11 92.95L470.45 86.48L470.8 80.34L471.14 75.53L471.48 72.85L471.82 72.79L472.16 75.45L472.5 80.49L472.84 87.17L473.18 94.51L473.52 101.34L473.86 106.59L474.2 109.37L474.55 109.18L474.89 105.96L475.23 100.14L475.57 92.57L475.91 84.4L476.25 76.89L476.59 71.26L476.93 68.42L477.27 68.92L477.61 72.73L477.95 79.35L478.3 87.81L478.64 96.81L478.98 104.95L479.32 110.93L479.66 113.76L480 112.92L480.34 108.47L480.68 101.03L481.02 91.69L481.36 81.88L481.7 73.15L482.05 66.87L482.39 64.09L482.73 65.31L483.07 70.43L483.41 78.72L483.75 88.94L484.09 99.53L484.43 108.82L484.77 115.35L485.11 118.03L485.45 116.37L485.8 110.55L486.14 101.41L486.48 90.31L486.82 78.97L487.16 69.15L487.5 62.42L487.84 59.89L488.18 62.03L488.52 68.58L488.86 78.59L489.2 90.56L489.55 102.63L489.89 112.93L490.23 119.8L490.57 122.13L490.91 119.47L491.25 112.17L491.59 101.28L491.93 88.46L492.27 75.69L492.61 64.96L492.95 57.98L493.3 55.9L493.64 59.12L493.98 67.21L494.32 78.97L494.66 92.63L495 106.08L495.34 117.2L495.68 124.23L496.02 126.01L496.36 122.19L496.7 113.3L497.05 100.65L497.39 86.16L497.73 72.08L498.07 60.62L498.41 53.59L498.75 52.15L499.09 56.6L499.43 66.32L499.77 79.86L500.11 95.15L500.45 109.82L500.8 121.59L501.14 128.56L501.48 129.61L501.82 124.49L502.16 113.93L502.5 99.51L502.84 83.44L503.18 68.21L503.52 56.2L503.86 49.32L504.2 48.7L504.55 54.52L504.89 65.94L505.23 81.23L505.57 98.06L505.91 113.82L506.25 126.03L506.59 132.76L506.93 132.89L507.27 126.34L507.61 114.06L507.95 97.9L508.3 80.34L508.64 64.11L508.98 51.74L509.32 45.22L509.66 45.6L510 52.91L510.34 66.07L510.68 83.08L511.02 101.34L511.36 118.01L511.7 130.48L512.05 136.75L512.39 135.81L512.73 127.72L513.07 113.68L513.41 95.82L513.75 76.89L514.09 59.83L514.43 47.32L514.77 41.34L515.11 42.88L515.45 51.78L515.8 66.7L516.14 85.38L516.48 104.95L516.82 122.35L517.16 134.86L517.5 140.5L517.84 138.32L518.18 128.6L518.52 112.79L518.86 93.31L519.2 73.15L519.55 55.45L519.89 42.98L520.23 37.74L520.57 40.58L520.91 51.14L521.25 67.83L521.59 88.1L521.93 108.82L522.27 126.77L522.61 139.14L522.95 143.95L523.3 140.4L523.64 128.98L523.98 111.42L524.32 90.39L524.66 69.15L525 51L525.34 38.79L525.68 34.45L526.02 38.73L526.36 51.02L526.7 69.45L527.05 91.21L527.39 112.93L527.73 131.23L528.07 143.24L528.41 147.05L528.75 142.02L529.09 128.86L529.43 109.57L529.77 87.11L530.11 64.96L530.45 46.55L530.8 34.79L531.14 31.54L531.48 37.36L531.82 51.4L532.16 71.53L532.5 94.65L532.84 117.2L533.18 135.65L533.52 147.12L533.86 149.77L534.2 143.15L534.55 128.22L534.89 107.27L535.23 83.51L535.57 60.62L535.91 42.17L536.25 31.05L536.59 29.03L536.93 36.47L537.27 52.28L537.61 74.04L537.95 98.4L538.3 121.59L538.64 139.99L538.98 150.72L539.32 152.07L539.66 143.78L540 127.09L540.34 104.55L540.68 79.63L541.02 56.2L541.36 37.89L541.7 27.6L542.05 26.95L542.39 36.09L542.73 53.66L543.07 76.96L543.41 102.4L543.75 126.03L544.09 144.18L544.43 154L544.77 153.92L545.11 143.91L545.45 125.48L545.8 101.45L546.14 75.53L546.48 51.74L546.82 33.79L547.16 24.49L547.5 25.33L547.84 36.22L548.18 55.51L548.52 80.24L548.86 106.59L549.2 130.48L549.55 148.18L549.89 156.92L550.23 155.3L550.57 143.53L550.91 123.4L551.25 98L551.59 71.26L551.93 47.32L552.27 29.92L552.61 21.78L552.95 24.2L553.3 36.85L553.64 57.81L553.98 83.84L554.32 110.93L554.66 134.86L555 151.92L555.34 159.43L555.68 156.18L556.02 142.64L556.36 120.88L556.7 94.25L557.05 66.87L557.39 42.98L557.73 26.31L558.07 19.48L558.41 23.57L558.75 37.98L559.09 60.53L559.43 87.72L559.77 115.35L560.11 139.14L560.45 155.37L560.8 161.51L561.14 156.56L561.48 141.27L561.82 117.97L562.16 90.26L562.5 62.42L562.84 38.79L563.18 23.03L563.52 17.63L563.86 23.44L564.2 39.6L564.55 63.63L564.89 91.82L565.23 119.8L565.57 143.24L565.91 158.47L566.25 163.12L566.59 156.43L566.93 139.42L567.27 114.69L567.61 86.06L567.95 57.98L568.3 34.79L568.64 20.12L568.98 16.25L569.32 23.82L569.66 41.68L570 67.08L570.34 96.09L570.68 124.23L571.02 147.12L571.36 161.19L571.7 164.25L572.05 155.8L572.39 137.12L572.73 111.08L573.07 81.73L573.41 53.59L573.75 31.05L574.09 17.6L574.43 15.37L574.77 24.7L575.11 44.19L575.45 70.82L575.8 100.48L576.14 128.56L576.48 150.72L576.82 163.49L577.16 164.89L577.5 154.67L577.84 134.4L578.18 107.21L578.52 77.3L578.86 49.32L579.2 27.6L579.55 15.52L579.89 14.98L580.23 26.08L580.57 47.11L580.91 74.82L581.25 104.92L581.59 132.76L581.93 154L582.27 165.34L582.61 165.02L582.95 153.05L583.3 131.3L583.64 103.11L583.98 72.85L584.32 45.22L584.66 24.49L585 13.91L585.34 15.11L585.68 27.93L586.02 50.39L586.36 79.01L586.7 109.37L587.05 136.75L587.39 156.92L587.73 166.72L588.07 164.63L588.41 150.97L588.75 127.85L589.09 98.83L589.43 68.42L589.77 41.34L590.11 21.78L590.45 12.78L590.8 15.75L591.14 30.23L591.48 53.99L591.82 83.35L592.16 113.76L592.5 140.5L592.84 159.43L593.18 167.6L593.52 163.75L593.86 148.46L594.2 124.1L594.55 94.45L594.89 64.09L595.23 37.74L595.57 19.48L595.91 12.14L596.25 16.88L596.59 32.95L596.93 57.87L597.27 87.77L597.61 118.03L597.95 143.95L598.3 161.51L598.64 167.98L598.98 162.37L599.32 145.55L599.66 120.11L600 90" fill="none" stroke="#003891" stroke-width="1.9" stroke-linejoin="round"/>
+      <g fill="none" stroke="#d34a39" stroke-width="3.1" stroke-linejoin="round"><path d="M0 12L2.08 12.02L4.17 12.07L6.25 12.17L8.33 12.3L10.42 12.46L12.5 12.67L14.58 12.91L16.67 13.18L18.75 13.5L20.83 13.85L22.92 14.24L25 14.66L27.08 15.12L29.17 15.61L31.25 16.14L33.33 16.7L35.42 17.3L37.5 17.94L39.58 18.61L41.67 19.31L43.75 20.04L45.83 20.81L47.92 21.62L50 22.45L52.08 23.32L54.17 24.22L56.25 25.15L58.33 26.11L60.42 27.1L62.5 28.12L64.58 29.17L66.67 30.25L68.75 31.36L70.83 32.49L72.92 33.66L75 34.85L77.08 36.06L79.17 37.3L81.25 38.57L83.33 39.86L85.42 41.18L87.5 42.52L89.58 43.88L91.67 45.26L93.75 46.67L95.83 48.09L97.92 49.54L100 51L102.08 52.48L104.17 53.98L106.25 55.5L108.33 57.04L110.42 58.59L112.5 60.15L114.58 61.73L116.67 63.32L118.75 64.93L120.83 66.54L122.92 68.17L125 69.81L127.08 71.46L129.17 73.12L131.25 74.78L133.33 76.46L135.42 78.13L137.5 79.82L139.58 81.51L141.67 83.2L143.75 84.9L145.83 86.6L147.92 88.3L150 90L152.08 88.3L154.17 86.6L156.25 84.9L158.33 83.2L160.42 81.51L162.5 79.82L164.58 78.13L166.67 76.46L168.75 74.78L170.83 73.12L172.92 71.46L175 69.81L177.08 68.17L179.17 66.54L181.25 64.93L183.33 63.32L185.42 61.73L187.5 60.15L189.58 58.59L191.67 57.04L193.75 55.5L195.83 53.98L197.92 52.48L200 51L202.08 49.54L204.17 48.09L206.25 46.67L208.33 45.26L210.42 43.88L212.5 42.52L214.58 41.18L216.67 39.86L218.75 38.57L220.83 37.3L222.92 36.06L225 34.85L227.08 33.66L229.17 32.49L231.25 31.36L233.33 30.25L235.42 29.17L237.5 28.12L239.58 27.1L241.67 26.11L243.75 25.15L245.83 24.22L247.92 23.32L250 22.45L252.08 21.62L254.17 20.81L256.25 20.04L258.33 19.31L260.42 18.61L262.5 17.94L264.58 17.3L266.67 16.7L268.75 16.14L270.83 15.61L272.92 15.12L275 14.66L277.08 14.24L279.17 13.85L281.25 13.5L283.33 13.18L285.42 12.91L287.5 12.67L289.58 12.46L291.67 12.3L293.75 12.17L295.83 12.07L297.92 12.02L300 12L302.08 12.02L304.17 12.07L306.25 12.17L308.33 12.3L310.42 12.46L312.5 12.67L314.58 12.91L316.67 13.18L318.75 13.5L320.83 13.85L322.92 14.24L325 14.66L327.08 15.12L329.17 15.61L331.25 16.14L333.33 16.7L335.42 17.3L337.5 17.94L339.58 18.61L341.67 19.31L343.75 20.04L345.83 20.81L347.92 21.62L350 22.45L352.08 23.32L354.17 24.22L356.25 25.15L358.33 26.11L360.42 27.1L362.5 28.12L364.58 29.17L366.67 30.25L368.75 31.36L370.83 32.49L372.92 33.66L375 34.85L377.08 36.06L379.17 37.3L381.25 38.57L383.33 39.86L385.42 41.18L387.5 42.52L389.58 43.88L391.67 45.26L393.75 46.67L395.83 48.09L397.92 49.54L400 51L402.08 52.48L404.17 53.98L406.25 55.5L408.33 57.04L410.42 58.59L412.5 60.15L414.58 61.73L416.67 63.32L418.75 64.93L420.83 66.54L422.92 68.17L425 69.81L427.08 71.46L429.17 73.12L431.25 74.78L433.33 76.46L435.42 78.13L437.5 79.82L439.58 81.51L441.67 83.2L443.75 84.9L445.83 86.6L447.92 88.3L450 90L452.08 88.3L454.17 86.6L456.25 84.9L458.33 83.2L460.42 81.51L462.5 79.82L464.58 78.13L466.67 76.46L468.75 74.78L470.83 73.12L472.92 71.46L475 69.81L477.08 68.17L479.17 66.54L481.25 64.93L483.33 63.32L485.42 61.73L487.5 60.15L489.58 58.59L491.67 57.04L493.75 55.5L495.83 53.98L497.92 52.48L500 51L502.08 49.54L504.17 48.09L506.25 46.67L508.33 45.26L510.42 43.88L512.5 42.52L514.58 41.18L516.67 39.86L518.75 38.57L520.83 37.3L522.92 36.06L525 34.85L527.08 33.66L529.17 32.49L531.25 31.36L533.33 30.25L535.42 29.17L537.5 28.12L539.58 27.1L541.67 26.11L543.75 25.15L545.83 24.22L547.92 23.32L550 22.45L552.08 21.62L554.17 20.81L556.25 20.04L558.33 19.31L560.42 18.61L562.5 17.94L564.58 17.3L566.67 16.7L568.75 16.14L570.83 15.61L572.92 15.12L575 14.66L577.08 14.24L579.17 13.85L581.25 13.5L583.33 13.18L585.42 12.91L587.5 12.67L589.58 12.46L591.67 12.3L593.75 12.17L595.83 12.07L597.92 12.02L600 12"/><path d="M0 12L2.08 12.02L4.17 12.07L6.25 12.17L8.33 12.3L10.42 12.46L12.5 12.67L14.58 12.91L16.67 13.18L18.75 13.5L20.83 13.85L22.92 14.24L25 14.66L27.08 15.12L29.17 15.61L31.25 16.14L33.33 16.7L35.42 17.3L37.5 17.94L39.58 18.61L41.67 19.31L43.75 20.04L45.83 20.81L47.92 21.62L50 22.45L52.08 23.32L54.17 24.22L56.25 25.15L58.33 26.11L60.42 27.1L62.5 28.12L64.58 29.17L66.67 30.25L68.75 31.36L70.83 32.49L72.92 33.66L75 34.85L77.08 36.06L79.17 37.3L81.25 38.57L83.33 39.86L85.42 41.18L87.5 42.52L89.58 43.88L91.67 45.26L93.75 46.67L95.83 48.09L97.92 49.54L100 51L102.08 52.48L104.17 53.98L106.25 55.5L108.33 57.04L110.42 58.59L112.5 60.15L114.58 61.73L116.67 63.32L118.75 64.93L120.83 66.54L122.92 68.17L125 69.81L127.08 71.46L129.17 73.12L131.25 74.78L133.33 76.46L135.42 78.13L137.5 79.82L139.58 81.51L141.67 83.2L143.75 84.9L145.83 86.6L147.92 88.3L150 90L152.08 88.3L154.17 86.6L156.25 84.9L158.33 83.2L160.42 81.51L162.5 79.82L164.58 78.13L166.67 76.46L168.75 74.78L170.83 73.12L172.92 71.46L175 69.81L177.08 68.17L179.17 66.54L181.25 64.93L183.33 63.32L185.42 61.73L187.5 60.15L189.58 58.59L191.67 57.04L193.75 55.5L195.83 53.98L197.92 52.48L200 51L202.08 49.54L204.17 48.09L206.25 46.67L208.33 45.26L210.42 43.88L212.5 42.52L214.58 41.18L216.67 39.86L218.75 38.57L220.83 37.3L222.92 36.06L225 34.85L227.08 33.66L229.17 32.49L231.25 31.36L233.33 30.25L235.42 29.17L237.5 28.12L239.58 27.1L241.67 26.11L243.75 25.15L245.83 24.22L247.92 23.32L250 22.45L252.08 21.62L254.17 20.81L256.25 20.04L258.33 19.31L260.42 18.61L262.5 17.94L264.58 17.3L266.67 16.7L268.75 16.14L270.83 15.61L272.92 15.12L275 14.66L277.08 14.24L279.17 13.85L281.25 13.5L283.33 13.18L285.42 12.91L287.5 12.67L289.58 12.46L291.67 12.3L293.75 12.17L295.83 12.07L297.92 12.02L300 12L302.08 12.02L304.17 12.07L306.25 12.17L308.33 12.3L310.42 12.46L312.5 12.67L314.58 12.91L316.67 13.18L318.75 13.5L320.83 13.85L322.92 14.24L325 14.66L327.08 15.12L329.17 15.61L331.25 16.14L333.33 16.7L335.42 17.3L337.5 17.94L339.58 18.61L341.67 19.31L343.75 20.04L345.83 20.81L347.92 21.62L350 22.45L352.08 23.32L354.17 24.22L356.25 25.15L358.33 26.11L360.42 27.1L362.5 28.12L364.58 29.17L366.67 30.25L368.75 31.36L370.83 32.49L372.92 33.66L375 34.85L377.08 36.06L379.17 37.3L381.25 38.57L383.33 39.86L385.42 41.18L387.5 42.52L389.58 43.88L391.67 45.26L393.75 46.67L395.83 48.09L397.92 49.54L400 51L402.08 52.48L404.17 53.98L406.25 55.5L408.33 57.04L410.42 58.59L412.5 60.15L414.58 61.73L416.67 63.32L418.75 64.93L420.83 66.54L422.92 68.17L425 69.81L427.08 71.46L429.17 73.12L431.25 74.78L433.33 76.46L435.42 78.13L437.5 79.82L439.58 81.51L441.67 83.2L443.75 84.9L445.83 86.6L447.92 88.3L450 90L452.08 88.3L454.17 86.6L456.25 84.9L458.33 83.2L460.42 81.51L462.5 79.82L464.58 78.13L466.67 76.46L468.75 74.78L470.83 73.12L472.92 71.46L475 69.81L477.08 68.17L479.17 66.54L481.25 64.93L483.33 63.32L485.42 61.73L487.5 60.15L489.58 58.59L491.67 57.04L493.75 55.5L495.83 53.98L497.92 52.48L500 51L502.08 49.54L504.17 48.09L506.25 46.67L508.33 45.26L510.42 43.88L512.5 42.52L514.58 41.18L516.67 39.86L518.75 38.57L520.83 37.3L522.92 36.06L525 34.85L527.08 33.66L529.17 32.49L531.25 31.36L533.33 30.25L535.42 29.17L537.5 28.12L539.58 27.1L541.67 26.11L543.75 25.15L545.83 24.22L547.92 23.32L550 22.45L552.08 21.62L554.17 20.81L556.25 20.04L558.33 19.31L560.42 18.61L562.5 17.94L564.58 17.3L566.67 16.7L568.75 16.14L570.83 15.61L572.92 15.12L575 14.66L577.08 14.24L579.17 13.85L581.25 13.5L583.33 13.18L585.42 12.91L587.5 12.67L589.58 12.46L591.67 12.3L593.75 12.17L595.83 12.07L597.92 12.02L600 12" transform="translate(0 180) scale(1 -1)"/></g></svg></div>
+        <div class="axis-time" aria-hidden="true"><span>0</span><span>¼</span><span>½</span><span>¾</span><span>1 s</span></div>
+        <div class="enhance">
+          <div class="audio-bar">
+            <button type="button" class="play" id="play" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1L15 8L3 15Z"/><rect x="2" y="2" width="12" height="12" rx="1"/></svg><span>Play</span></button>
+            <div class="options" role="radiogroup" aria-label="Strings sounding">
+              <label><input type="radio" name="strings" value="both" checked><span>Both</span></label>
+              <label><input type="radio" name="strings" value="e"><span>Fretted E</span></label>
+              <label><input type="radio" name="strings" value="a"><span>Open A</span></label>
+            </div>
+          </div>
+          <div class="range-head"><label for="pitch">Open A string</label><output for="pitch" data-reading>112 Hz</output></div>
+          <input type="range" min="106" max="114" step="0.1" value="112" id="pitch" aria-describedby="hint">
+          <div class="ticks" aria-hidden="true"><span>106 Hz</span><span>110</span><span>114 Hz</span></div>
+          <div class="shortcuts"><button type="button" data-set="110">In tune</button><button type="button" data-set="112">Two beats per second</button></div>
+        </div>
+        <figcaption id="hint"><span class="enhance" data-audio-status>Play both pure tones and slide the open A toward unison. Audio stops after 12 seconds.</span><span class="fallback">The two tones are 110 and 112 Hz. Their sum swells twice a second.</span> The fretted E stays at 110 Hz. The coral lines trace the envelope for tones that start in phase.</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+<main>
+ <article>
+  <div class="wrap">
+    <section class="pair opening">
+      <div class="story"><p>I press the low E string of my guitar at the fifth fret and pluck it together with the open A. If the A is a little sharp, I hear a soft <em>wah-wah-wah</em>. As I loosen the string, the pulses get farther apart. If the pulses speed up, I’ve turned the peg the wrong way. I can tune the strings even when I can barely tell the two pitches apart.</p>
+<p>Suppose the fretted string vibrates 110 times a second and the open string 112. Start them together. A quarter of a second later the faster string has gained half a cycle. One pushes the air as the other pulls. After half a second the faster string has gained a whole cycle and the two reinforce each other again. I hear two beats a second.</p>
+<p>Now take the pure tones in the example and look at the frequencies in their sum. You’ll find a line in the spectrum at 110 hertz and another at 112. At 2 hertz, the frequency I used to tune my guitar, there is nothing.</p></div>
+      <aside class="fact" aria-label="The guitar frequencies">
+        <p class="eyebrow">Two strings, one second</p>
+        <div class="string-schematic"><svg viewBox="0 0 380 155" role="img" aria-label="The two waves start in step, oppose one another after a quarter of a second and are back in step after half a second." xmlns="http://www.w3.org/2000/svg">
+<g fill="#364561" font-family="DM Sans, sans-serif" font-size="14">
+<path d="M75 10h21" stroke="#003891" stroke-width="3"/><text x="103" y="15">110 Hz</text>
+<path d="M208 10h21" stroke="#ce4533" stroke-width="3" stroke-dasharray="6 3"/><text x="236" y="15">112 Hz</text>
+<g transform="translate(4,0)">
+    <path d="M0 69h105 M52.5 31V105" stroke="#c1ccdc" stroke-dasharray="3 3"/>
+    <path d="M0 48.59L0.66 49.96L1.31 51.42L1.97 52.97L2.63 54.6L3.28 56.29L3.94 58.04L4.59 59.85L5.25 61.7L5.91 63.58L6.56 65.49L7.22 67.42L7.88 69.35L8.53 71.28L9.19 73.21L9.84 75.11L10.5 76.98L11.16 78.81L11.81 80.6L12.47 82.33L13.13 84L13.78 85.6L14.44 87.12L15.09 88.55L15.75 89.89L16.41 91.12L17.06 92.26L17.72 93.28L18.38 94.18L19.03 94.97L19.69 95.63L20.34 96.16L21 96.57L21.66 96.84L22.31 96.98L22.97 96.99L23.63 96.86L24.28 96.6L24.94 96.21L25.59 95.68L26.25 95.03L26.91 94.26L27.56 93.37L28.22 92.35L28.88 91.23L29.53 90L30.19 88.67L30.84 87.25L31.5 85.74L32.16 84.15L32.81 82.49L33.47 80.76L34.13 78.98L34.78 77.15L35.44 75.28L36.09 73.38L36.75 71.46L37.41 69.53L38.06 67.59L38.72 65.67L39.38 63.75L40.03 61.87L40.69 60.01L41.34 58.2L42 56.45L42.66 54.75L43.31 53.12L43.97 51.56L44.63 50.09L45.28 48.71L45.94 47.43L46.59 46.24L47.25 45.17L47.91 44.21L48.56 43.37L49.22 42.66L49.88 42.06L50.53 41.6L51.19 41.27L51.84 41.07L52.5 41L53.16 41.07L53.81 41.27L54.47 41.6L55.13 42.06L55.78 42.66L56.44 43.37L57.09 44.21L57.75 45.17L58.41 46.24L59.06 47.43L59.72 48.71L60.37 50.09L61.03 51.56L61.69 53.12L62.34 54.75L63 56.45L63.66 58.2L64.31 60.01L64.97 61.87L65.63 63.75L66.28 65.67L66.94 67.59L67.59 69.53L68.25 71.46L68.91 73.38L69.56 75.28L70.22 77.15L70.88 78.98L71.53 80.76L72.19 82.49L72.84 84.15L73.5 85.74L74.16 87.25L74.81 88.67L75.47 90L76.13 91.23L76.78 92.35L77.44 93.37L78.09 94.26L78.75 95.03L79.41 95.68L80.06 96.21L80.72 96.6L81.38 96.86L82.03 96.99L82.69 96.98L83.34 96.84L84 96.57L84.66 96.16L85.31 95.63L85.97 94.97L86.63 94.18L87.28 93.28L87.94 92.26L88.59 91.12L89.25 89.89L89.91 88.55L90.56 87.12L91.22 85.6L91.88 84L92.53 82.33L93.19 80.6L93.84 78.81L94.5 76.98L95.16 75.11L95.81 73.21L96.47 71.28L97.13 69.35L97.78 67.42L98.44 65.49L99.09 63.58L99.75 61.7L100.41 59.85L101.06 58.04L101.72 56.29L102.38 54.6L103.03 52.97L103.69 51.42L104.34 49.96L105 48.59" fill="none" stroke="#003891" stroke-width="3.5"/>
+    <path d="M0 46.77L0.66 48.02L1.31 49.38L1.97 50.83L2.63 52.37L3.28 54L3.94 55.7L4.59 57.46L5.25 59.28L5.91 61.15L6.56 63.06L7.22 65L7.88 66.96L8.53 68.93L9.19 70.9L9.84 72.86L10.5 74.8L11.16 76.71L11.81 78.58L12.47 80.41L13.13 82.18L13.78 83.88L14.44 85.51L15.09 87.06L15.75 88.52L16.41 89.89L17.06 91.15L17.72 92.3L18.38 93.33L19.03 94.24L19.69 95.03L20.34 95.69L21 96.22L21.66 96.62L22.31 96.87L22.97 96.99L23.63 96.97L24.28 96.81L24.94 96.52L25.59 96.08L26.25 95.52L26.91 94.82L27.56 94L28.22 93.05L28.88 91.98L29.53 90.8L30.19 89.51L30.84 88.12L31.5 86.63L32.16 85.06L32.81 83.4L33.47 81.68L34.13 79.89L34.78 78.05L35.44 76.17L36.09 74.25L36.75 72.3L37.41 70.34L38.06 68.37L38.72 66.4L39.38 64.45L40.03 62.51L40.69 60.62L41.34 58.76L42 56.95L42.66 55.2L43.31 53.52L43.97 51.92L44.63 50.4L45.28 48.98L45.94 47.65L46.59 46.43L47.25 45.32L47.91 44.33L48.56 43.46L49.22 42.72L49.88 42.1L50.53 41.62L51.19 41.28L51.84 41.07L52.5 41L53.16 41.07L53.81 41.28L54.47 41.62L55.13 42.1L55.78 42.72L56.44 43.46L57.09 44.33L57.75 45.32L58.41 46.43L59.06 47.65L59.72 48.98L60.37 50.4L61.03 51.92L61.69 53.52L62.34 55.2L63 56.95L63.66 58.76L64.31 60.62L64.97 62.51L65.63 64.45L66.28 66.4L66.94 68.37L67.59 70.34L68.25 72.3L68.91 74.25L69.56 76.17L70.22 78.05L70.88 79.89L71.53 81.68L72.19 83.4L72.84 85.06L73.5 86.63L74.16 88.12L74.81 89.51L75.47 90.8L76.13 91.98L76.78 93.05L77.44 94L78.09 94.82L78.75 95.52L79.41 96.08L80.06 96.52L80.72 96.81L81.38 96.97L82.03 96.99L82.69 96.87L83.34 96.62L84 96.22L84.66 95.69L85.31 95.03L85.97 94.24L86.63 93.33L87.28 92.3L87.94 91.15L88.59 89.89L89.25 88.52L89.91 87.06L90.56 85.51L91.22 83.88L91.88 82.18L92.53 80.41L93.19 78.58L93.84 76.71L94.5 74.8L95.16 72.86L95.81 70.9L96.47 68.93L97.13 66.96L97.78 65L98.44 63.06L99.09 61.15L99.75 59.28L100.41 57.46L101.06 55.7L101.72 54L102.38 52.37L103.03 50.83L103.69 49.38L104.34 48.02L105 46.77" fill="none" stroke="#ce4533" stroke-width="2.6" stroke-dasharray="6 4"/>
+    <g text-anchor="middle"><text x="52.5" y="124" font-weight="600">Start</text><text x="52.5" y="146">In step</text></g></g><g transform="translate(135,0)">
+    <path d="M0 69h105 M52.5 31V105" stroke="#c1ccdc" stroke-dasharray="3 3"/>
+    <path d="M0 89.41L0.66 88.04L1.31 86.58L1.97 85.03L2.63 83.4L3.28 81.71L3.94 79.96L4.59 78.15L5.25 76.3L5.91 74.42L6.56 72.51L7.22 70.58L7.88 68.65L8.53 66.72L9.19 64.79L9.84 62.89L10.5 61.02L11.16 59.19L11.81 57.4L12.47 55.67L13.13 54L13.78 52.4L14.44 50.88L15.09 49.45L15.75 48.11L16.41 46.88L17.06 45.74L17.72 44.72L18.38 43.82L19.03 43.03L19.69 42.37L20.34 41.84L21 41.43L21.66 41.16L22.31 41.02L22.97 41.01L23.63 41.14L24.28 41.4L24.94 41.79L25.59 42.32L26.25 42.97L26.91 43.74L27.56 44.63L28.22 45.65L28.88 46.77L29.53 48L30.19 49.33L30.84 50.75L31.5 52.26L32.16 53.85L32.81 55.51L33.47 57.24L34.13 59.02L34.78 60.85L35.44 62.72L36.09 64.62L36.75 66.54L37.41 68.47L38.06 70.41L38.72 72.33L39.38 74.25L40.03 76.13L40.69 77.99L41.34 79.8L42 81.55L42.66 83.25L43.31 84.88L43.97 86.44L44.63 87.91L45.28 89.29L45.94 90.57L46.59 91.76L47.25 92.83L47.91 93.79L48.56 94.63L49.22 95.34L49.88 95.94L50.53 96.4L51.19 96.73L51.84 96.93L52.5 97L53.16 96.93L53.81 96.73L54.47 96.4L55.13 95.94L55.78 95.34L56.44 94.63L57.09 93.79L57.75 92.83L58.41 91.76L59.06 90.57L59.72 89.29L60.37 87.91L61.03 86.44L61.69 84.88L62.34 83.25L63 81.55L63.66 79.8L64.31 77.99L64.97 76.13L65.63 74.25L66.28 72.33L66.94 70.41L67.59 68.47L68.25 66.54L68.91 64.62L69.56 62.72L70.22 60.85L70.88 59.02L71.53 57.24L72.19 55.51L72.84 53.85L73.5 52.26L74.16 50.75L74.81 49.33L75.47 48L76.13 46.77L76.78 45.65L77.44 44.63L78.09 43.74L78.75 42.97L79.41 42.32L80.06 41.79L80.72 41.4L81.38 41.14L82.03 41.01L82.69 41.02L83.34 41.16L84 41.43L84.66 41.84L85.31 42.37L85.97 43.03L86.63 43.82L87.28 44.72L87.94 45.74L88.59 46.88L89.25 48.11L89.91 49.45L90.56 50.88L91.22 52.4L91.88 54L92.53 55.67L93.19 57.4L93.84 59.19L94.5 61.02L95.16 62.89L95.81 64.79L96.47 66.72L97.13 68.65L97.78 70.58L98.44 72.51L99.09 74.42L99.75 76.3L100.41 78.15L101.06 79.96L101.72 81.71L102.38 83.4L103.03 85.03L103.69 86.58L104.34 88.04L105 89.41" fill="none" stroke="#003891" stroke-width="3.5"/>
+    <path d="M0 46.77L0.66 48.02L1.31 49.38L1.97 50.83L2.63 52.37L3.28 54L3.94 55.7L4.59 57.46L5.25 59.28L5.91 61.15L6.56 63.06L7.22 65L7.88 66.96L8.53 68.93L9.19 70.9L9.84 72.86L10.5 74.8L11.16 76.71L11.81 78.58L12.47 80.41L13.13 82.18L13.78 83.88L14.44 85.51L15.09 87.06L15.75 88.52L16.41 89.89L17.06 91.15L17.72 92.3L18.38 93.33L19.03 94.24L19.69 95.03L20.34 95.69L21 96.22L21.66 96.62L22.31 96.87L22.97 96.99L23.63 96.97L24.28 96.81L24.94 96.52L25.59 96.08L26.25 95.52L26.91 94.82L27.56 94L28.22 93.05L28.88 91.98L29.53 90.8L30.19 89.51L30.84 88.12L31.5 86.63L32.16 85.06L32.81 83.4L33.47 81.68L34.13 79.89L34.78 78.05L35.44 76.17L36.09 74.25L36.75 72.3L37.41 70.34L38.06 68.37L38.72 66.4L39.38 64.45L40.03 62.51L40.69 60.62L41.34 58.76L42 56.95L42.66 55.2L43.31 53.52L43.97 51.92L44.63 50.4L45.28 48.98L45.94 47.65L46.59 46.43L47.25 45.32L47.91 44.33L48.56 43.46L49.22 42.72L49.88 42.1L50.53 41.62L51.19 41.28L51.84 41.07L52.5 41L53.16 41.07L53.81 41.28L54.47 41.62L55.13 42.1L55.78 42.72L56.44 43.46L57.09 44.33L57.75 45.32L58.41 46.43L59.06 47.65L59.72 48.98L60.37 50.4L61.03 51.92L61.69 53.52L62.34 55.2L63 56.95L63.66 58.76L64.31 60.62L64.97 62.51L65.63 64.45L66.28 66.4L66.94 68.37L67.59 70.34L68.25 72.3L68.91 74.25L69.56 76.17L70.22 78.05L70.88 79.89L71.53 81.68L72.19 83.4L72.84 85.06L73.5 86.63L74.16 88.12L74.81 89.51L75.47 90.8L76.13 91.98L76.78 93.05L77.44 94L78.09 94.82L78.75 95.52L79.41 96.08L80.06 96.52L80.72 96.81L81.38 96.97L82.03 96.99L82.69 96.87L83.34 96.62L84 96.22L84.66 95.69L85.31 95.03L85.97 94.24L86.63 93.33L87.28 92.3L87.94 91.15L88.59 89.89L89.25 88.52L89.91 87.06L90.56 85.51L91.22 83.88L91.88 82.18L92.53 80.41L93.19 78.58L93.84 76.71L94.5 74.8L95.16 72.86L95.81 70.9L96.47 68.93L97.13 66.96L97.78 65L98.44 63.06L99.09 61.15L99.75 59.28L100.41 57.46L101.06 55.7L101.72 54L102.38 52.37L103.03 50.83L103.69 49.38L104.34 48.02L105 46.77" fill="none" stroke="#ce4533" stroke-width="2.6" stroke-dasharray="6 4"/>
+    <g text-anchor="middle"><text x="52.5" y="124" font-weight="600">¼ second</text><text x="52.5" y="146">Opposite</text></g></g><g transform="translate(266,0)">
+    <path d="M0 69h105 M52.5 31V105" stroke="#c1ccdc" stroke-dasharray="3 3"/>
+    <path d="M0 48.59L0.66 49.96L1.31 51.42L1.97 52.97L2.63 54.6L3.28 56.29L3.94 58.04L4.59 59.85L5.25 61.7L5.91 63.58L6.56 65.49L7.22 67.42L7.88 69.35L8.53 71.28L9.19 73.21L9.84 75.11L10.5 76.98L11.16 78.81L11.81 80.6L12.47 82.33L13.13 84L13.78 85.6L14.44 87.12L15.09 88.55L15.75 89.89L16.41 91.12L17.06 92.26L17.72 93.28L18.38 94.18L19.03 94.97L19.69 95.63L20.34 96.16L21 96.57L21.66 96.84L22.31 96.98L22.97 96.99L23.63 96.86L24.28 96.6L24.94 96.21L25.59 95.68L26.25 95.03L26.91 94.26L27.56 93.37L28.22 92.35L28.88 91.23L29.53 90L30.19 88.67L30.84 87.25L31.5 85.74L32.16 84.15L32.81 82.49L33.47 80.76L34.13 78.98L34.78 77.15L35.44 75.28L36.09 73.38L36.75 71.46L37.41 69.53L38.06 67.59L38.72 65.67L39.38 63.75L40.03 61.87L40.69 60.01L41.34 58.2L42 56.45L42.66 54.75L43.31 53.12L43.97 51.56L44.63 50.09L45.28 48.71L45.94 47.43L46.59 46.24L47.25 45.17L47.91 44.21L48.56 43.37L49.22 42.66L49.88 42.06L50.53 41.6L51.19 41.27L51.84 41.07L52.5 41L53.16 41.07L53.81 41.27L54.47 41.6L55.13 42.06L55.78 42.66L56.44 43.37L57.09 44.21L57.75 45.17L58.41 46.24L59.06 47.43L59.72 48.71L60.37 50.09L61.03 51.56L61.69 53.12L62.34 54.75L63 56.45L63.66 58.2L64.31 60.01L64.97 61.87L65.63 63.75L66.28 65.67L66.94 67.59L67.59 69.53L68.25 71.46L68.91 73.38L69.56 75.28L70.22 77.15L70.88 78.98L71.53 80.76L72.19 82.49L72.84 84.15L73.5 85.74L74.16 87.25L74.81 88.67L75.47 90L76.13 91.23L76.78 92.35L77.44 93.37L78.09 94.26L78.75 95.03L79.41 95.68L80.06 96.21L80.72 96.6L81.38 96.86L82.03 96.99L82.69 96.98L83.34 96.84L84 96.57L84.66 96.16L85.31 95.63L85.97 94.97L86.63 94.18L87.28 93.28L87.94 92.26L88.59 91.12L89.25 89.89L89.91 88.55L90.56 87.12L91.22 85.6L91.88 84L92.53 82.33L93.19 80.6L93.84 78.81L94.5 76.98L95.16 75.11L95.81 73.21L96.47 71.28L97.13 69.35L97.78 67.42L98.44 65.49L99.09 63.58L99.75 61.7L100.41 59.85L101.06 58.04L101.72 56.29L102.38 54.6L103.03 52.97L103.69 51.42L104.34 49.96L105 48.59" fill="none" stroke="#003891" stroke-width="3.5"/>
+    <path d="M0 46.77L0.66 48.02L1.31 49.38L1.97 50.83L2.63 52.37L3.28 54L3.94 55.7L4.59 57.46L5.25 59.28L5.91 61.15L6.56 63.06L7.22 65L7.88 66.96L8.53 68.93L9.19 70.9L9.84 72.86L10.5 74.8L11.16 76.71L11.81 78.58L12.47 80.41L13.13 82.18L13.78 83.88L14.44 85.51L15.09 87.06L15.75 88.52L16.41 89.89L17.06 91.15L17.72 92.3L18.38 93.33L19.03 94.24L19.69 95.03L20.34 95.69L21 96.22L21.66 96.62L22.31 96.87L22.97 96.99L23.63 96.97L24.28 96.81L24.94 96.52L25.59 96.08L26.25 95.52L26.91 94.82L27.56 94L28.22 93.05L28.88 91.98L29.53 90.8L30.19 89.51L30.84 88.12L31.5 86.63L32.16 85.06L32.81 83.4L33.47 81.68L34.13 79.89L34.78 78.05L35.44 76.17L36.09 74.25L36.75 72.3L37.41 70.34L38.06 68.37L38.72 66.4L39.38 64.45L40.03 62.51L40.69 60.62L41.34 58.76L42 56.95L42.66 55.2L43.31 53.52L43.97 51.92L44.63 50.4L45.28 48.98L45.94 47.65L46.59 46.43L47.25 45.32L47.91 44.33L48.56 43.46L49.22 42.72L49.88 42.1L50.53 41.62L51.19 41.28L51.84 41.07L52.5 41L53.16 41.07L53.81 41.28L54.47 41.62L55.13 42.1L55.78 42.72L56.44 43.46L57.09 44.33L57.75 45.32L58.41 46.43L59.06 47.65L59.72 48.98L60.37 50.4L61.03 51.92L61.69 53.52L62.34 55.2L63 56.95L63.66 58.76L64.31 60.62L64.97 62.51L65.63 64.45L66.28 66.4L66.94 68.37L67.59 70.34L68.25 72.3L68.91 74.25L69.56 76.17L70.22 78.05L70.88 79.89L71.53 81.68L72.19 83.4L72.84 85.06L73.5 86.63L74.16 88.12L74.81 89.51L75.47 90.8L76.13 91.98L76.78 93.05L77.44 94L78.09 94.82L78.75 95.52L79.41 96.08L80.06 96.52L80.72 96.81L81.38 96.97L82.03 96.99L82.69 96.87L83.34 96.62L84 96.22L84.66 95.69L85.31 95.03L85.97 94.24L86.63 93.33L87.28 92.3L87.94 91.15L88.59 89.89L89.25 88.52L89.91 87.06L90.56 85.51L91.22 83.88L91.88 82.18L92.53 80.41L93.19 78.58L93.84 76.71L94.5 74.8L95.16 72.86L95.81 70.9L96.47 68.93L97.13 66.96L97.78 65L98.44 63.06L99.09 61.15L99.75 59.28L100.41 57.46L101.06 55.7L101.72 54L102.38 52.37L103.03 50.83L103.69 49.38L104.34 48.02L105 46.77" fill="none" stroke="#ce4533" stroke-width="2.6" stroke-dasharray="6 4"/>
+    <g text-anchor="middle"><text x="52.5" y="124" font-weight="600">½ second</text><text x="52.5" y="146">In step</text></g></g></g></svg></div>
+        <p>In the time it takes one string to complete 110 cycles, the other completes 112. They slip past each other twice.</p>
+      </aside>
+    </section>
+    <section class="pair detector">
+      <div class="story"><h2 id="a-slow-rhythm-in-a-fast-field">A slow rhythm in a fast field</h2>
+<p>The same puzzle turns up when we try to reach deep structures in the brain with electrodes on the scalp. In <a href="https://doi.org/10.1016/j.cell.2017.05.024">temporal interference stimulation</a>, two pairs of electrodes carry alternating currents at slightly different frequencies, say 2,000 and 2,010 hertz. Where the fields overlap, their sum along a given direction can swell and fade ten times a second. The outline of this fast oscillation is called its <em>envelope</em>.</p>
+<p>Near one electrode pair, its field may dominate. Deeper in the brain the two fields can be comparable, and the modulation can be more pronounced. If neurons respond to that modulation, we might be able to favor a deep target. Much depends on what the neurons measure.</p>
+<p>The membrane of a neuron smooths out rapid voltage fluctuations. You might expect it to average away the fast oscillations and leave the beat. Try that on the guitar signal. Filter out everything above 20 hertz and both notes are gone. So is the beating. A fixed linear filter can attenuate the frequencies it receives. To get a new frequency, something has to mix the two.</p> <p>In <a href="https://doi.org/10.5281/zenodo.24145177">our study</a> we asked whether the mixing could take place in a cortical column, a small circuit of interconnected neurons. In the model, the curve relating membrane voltage to firing rate has a bend. For example, a small rise in voltage increases firing more than an equal fall decreases it. Where the fast waves reinforce each other, the voltage swings are larger and so is the imbalance. Where they cancel, the imbalance shrinks. Average the firing rate over a few fast cycles and it now rises and falls ten times a second.</p>
+<p>For weak signals we can capture the effect of the bend by squaring the sum of the two waves. Each wave multiplied by itself contributes a steady term. Multiplying one by the other gives a term at the difference frequency. The direction of the bend determines whether the average firing rate shifts up or down.</p></div>
+      <div class="rail">
+      <figure class="spectrum">
+        <h3>Mixing two frequencies</h3>
+        <svg viewBox="0 0 370 193" role="img" aria-label="The field has two fast components at 2,000 and 2,010 hertz. Squaring it produces a steady component and a ten-hertz beat as well as fast components." xmlns="http://www.w3.org/2000/svg">
+  <g font-family="DM Sans, sans-serif" font-size="14.5">
+    <g fill="#edf2fc"><rect x="10" y="34" width="350" height="46" rx="4"/><rect x="10" y="133" width="350" height="46" rx="4"/></g>
+    <path d="M10 80H360 M10 179H360" stroke="#7186a8"/>
+    <g font-weight="600" fill="#33465f">
+      <text x="10" y="20">Electric field</text>
+      <text x="10" y="119">Slow part after squaring</text>
+    </g>
+    <g stroke="#003891" stroke-width="3"><path d="M98 80V42 M272 80V42"/></g>
+    <g fill="#003891"><circle cx="98" cy="42" r="4"/><circle cx="272" cy="42" r="4"/></g>
+    <g stroke="#b73425" stroke-width="3"><path d="M12 179V141 M186 179V141"/></g>
+    <g fill="#b73425"><circle cx="12" cy="141" r="4"/><circle cx="186" cy="141" r="4"/></g>
+    <g font-weight="700" fill="#003891"><text x="109" y="61">2,000 Hz</text><text x="283" y="61">2,010 Hz</text></g>
+    <g font-weight="700" fill="#a83324"><text x="24" y="161">0 Hz · steady</text><text x="198" y="161">10 Hz · beat</text></g>
+  </g>
+</svg>
+
+        <figcaption>The upper strip shows the fast input. The lower strip shows only the slow components of its square. Heights are schematic.</figcaption>
+      </figure>
+      <aside class="fact math">
+        <p class="eyebrow">The slow part of the square</p>
+        <p>Let <i>a</i> and <i>b</i> be the peak voltages of the two waves. If they start in phase at 2,000 and 2,010 Hz, the slow part of their squared sum at time <i>t</i> (in seconds) is</p>
+        <div class="formula" role="img" aria-label="The steady term is a squared plus b squared divided by two. The oscillating term is a times b times the cosine of two pi times ten times t.">
+          <span><b>(<i>a</i>² + <i>b</i>²) / 2</b><small>Steady</small></span><i>+</i>
+          <span><b><i>ab</i> cos(2π · 10<i>t</i>)</b><small>10 Hz beat</small></span>
+        </div>
+        <p>Mute either tone and the product vanishes. The square of the remaining tone still has a nonzero average.</p>
+      </aside>
+      </div>
+    </section>
+  </div>
+  <section class="tuning">
+    <div class="wrap pair">
+      <div class="story"><h2 id="the-circuit-is-tuned-to-the-beat">The circuit is tuned to the beat</h2>
+<p>In a cortical column, excitatory cells recruit inhibitory cells, which in turn quiet the excitatory cells. The timing and strength of this feedback give the circuit a preferred rhythm. A small disturbance can make it ring for several cycles.</p>
+<p>In one simulation we drove the column with two lower frequencies, 94.45 and 105.55 hertz. The voltage produced by the excitatory and inhibitory inputs showed a peak at their difference, 11.1 hertz. Now try a gap of 8 hertz and widen it toward 14. As the beat approaches the circuit’s preferred rhythm, the response grows. Beyond it, the response falls again.</p>
+<p>On an AM radio, I tune to the carrier frequency of the broadcasting station. The cortical column is also a tuned receiver. Its circuit resonates at the low frequency recovered by the detector. Strengthening the feedback in the model amplified the beat even when we held the bend in the firing curve fixed. A weak signal fed directly into the same circuit at the beat frequency gets the same amplification.</p>
+<p>The signal reaching the amplifier can be small. In one state of the model we varied the peak voltage of each fast wave at the membrane from 0.1 to 0.3 millivolts. The beat supplied about 2% to 5% of the drive produced by a slow wave of the same amplitude as either fast one. The comparison starts at the membrane. How much voltage a kilohertz field produces in the relevant part of a real neuron is still an open experimental question.</p></div>
+      <figure class="spectrum" id="resonance" aria-labelledby="response-title">
+        <h3 id="response-title">Tune the beat</h3>
+        <div class="live" data-plot aria-live="polite"><div class="response-header"><span>94.45 + 105.55 Hz</span><b>1.34 mV</b></div>
+    <svg viewBox="0 0 370 234" role="img" aria-label="For inputs at 94.45 + 105.55 Hz, the model’s synaptic voltage oscillates at the 11.1 hertz beat with amplitude 1.34 millivolts. The largest sampled response is at 10.7 hertz." xmlns="http://www.w3.org/2000/svg">
+     <g font-size="13" fill="#435574" font-family="DM Sans, sans-serif">
+      <path d="M42 195h306" stroke="#d8dfeb"/><text x="34" y="199" text-anchor="end">0</text><path d="M42 149.5h306" stroke="#d8dfeb"/><text x="34" y="153.5" text-anchor="end">0.5</text><path d="M42 104h306" stroke="#d8dfeb"/><text x="34" y="108" text-anchor="end">1</text><path d="M42 58.5h306" stroke="#d8dfeb"/><text x="34" y="62.5" text-anchor="end">1.5</text>
+      <text x="42" y="16">Beat amplitude (mV)</text>
+      <text x="42" y="216" text-anchor="middle">8</text><text x="93" y="216" text-anchor="middle">9</text><text x="144" y="216" text-anchor="middle">10</text><text x="195" y="216" text-anchor="middle">11</text><text x="246" y="216" text-anchor="middle">12</text><text x="297" y="216" text-anchor="middle">13</text><text x="348" y="216" text-anchor="middle">14</text>
+      <path d="M42 173.52L47.1 172.93L52.2 172.3L57.3 171.62L62.4 170.88L67.5 170.09L72.6 169.23L77.7 168.3L82.8 167.28L87.9 166.16L93 164.92L98.1 163.56L103.2 162.04L108.3 160.35L113.4 158.44L118.5 156.27L123.6 153.79L128.7 150.93L133.8 147.58L138.9 143.61L144 138.82L149.1 132.92L154.2 125.44L159.3 115.58L164.4 101.89L169.5 81.78L174.6 57.27L179.7 46.38L184.8 47.48L189.9 53.85L195 62.9L200.1 73.46L205.2 84.74L210.3 96.05L215.4 106.81L220.5 116.6L225.6 125.22L230.7 132.65L235.8 138.99L240.9 144.39L246 149L251.1 152.94L256.2 156.35L261.3 159.3L266.4 161.89L271.5 164.16L276.6 166.18L281.7 167.97L286.8 169.58L291.9 171.03L297 172.34L302.1 173.53L307.2 174.62L312.3 175.61L317.4 176.52L322.5 177.36L327.6 178.14L332.7 178.86L337.8 179.53L342.9 180.16L348 180.74L348 195H42Z" fill="#edf3fb"/>
+      <path d="M42 173.52L47.1 172.93L52.2 172.3L57.3 171.62L62.4 170.88L67.5 170.09L72.6 169.23L77.7 168.3L82.8 167.28L87.9 166.16L93 164.92L98.1 163.56L103.2 162.04L108.3 160.35L113.4 158.44L118.5 156.27L123.6 153.79L128.7 150.93L133.8 147.58L138.9 143.61L144 138.82L149.1 132.92L154.2 125.44L159.3 115.58L164.4 101.89L169.5 81.78L174.6 57.27L179.7 46.38L184.8 47.48L189.9 53.85L195 62.9L200.1 73.46L205.2 84.74L210.3 96.05L215.4 106.81L220.5 116.6L225.6 125.22L230.7 132.65L235.8 138.99L240.9 144.39L246 149L251.1 152.94L256.2 156.35L261.3 159.3L266.4 161.89L271.5 164.16L276.6 166.18L281.7 167.97L286.8 169.58L291.9 171.03L297 172.34L302.1 173.53L307.2 174.62L312.3 175.61L317.4 176.52L322.5 177.36L327.6 178.14L332.7 178.86L337.8 179.53L342.9 180.16L348 180.74" fill="none" stroke="#093b92" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+      <path d="M200.1 195V73.4597175" stroke="#c43929" stroke-dasharray="4 3" stroke-width="1.8"/>
+      <circle cx="200.1" cy="73.4597175" r="6.3" stroke="white" stroke-width="2.5" fill="#c43929"/>
+     </g>
+    </svg></div>
+        <div class="print-only"><div class="response-header"><span>94.45 + 105.55 Hz</span><b>1.34 mV</b></div>
+    <svg viewBox="0 0 370 234" role="img" aria-label="For inputs at 94.45 + 105.55 Hz, the model’s synaptic voltage oscillates at the 11.1 hertz beat with amplitude 1.34 millivolts. The largest sampled response is at 10.7 hertz." xmlns="http://www.w3.org/2000/svg">
+     <g font-size="13" fill="#435574" font-family="DM Sans, sans-serif">
+      <path d="M42 195h306" stroke="#d8dfeb"/><text x="34" y="199" text-anchor="end">0</text><path d="M42 149.5h306" stroke="#d8dfeb"/><text x="34" y="153.5" text-anchor="end">0.5</text><path d="M42 104h306" stroke="#d8dfeb"/><text x="34" y="108" text-anchor="end">1</text><path d="M42 58.5h306" stroke="#d8dfeb"/><text x="34" y="62.5" text-anchor="end">1.5</text>
+      <text x="42" y="16">Beat amplitude (mV)</text>
+      <text x="42" y="216" text-anchor="middle">8</text><text x="93" y="216" text-anchor="middle">9</text><text x="144" y="216" text-anchor="middle">10</text><text x="195" y="216" text-anchor="middle">11</text><text x="246" y="216" text-anchor="middle">12</text><text x="297" y="216" text-anchor="middle">13</text><text x="348" y="216" text-anchor="middle">14</text>
+      <path d="M42 173.52L47.1 172.93L52.2 172.3L57.3 171.62L62.4 170.88L67.5 170.09L72.6 169.23L77.7 168.3L82.8 167.28L87.9 166.16L93 164.92L98.1 163.56L103.2 162.04L108.3 160.35L113.4 158.44L118.5 156.27L123.6 153.79L128.7 150.93L133.8 147.58L138.9 143.61L144 138.82L149.1 132.92L154.2 125.44L159.3 115.58L164.4 101.89L169.5 81.78L174.6 57.27L179.7 46.38L184.8 47.48L189.9 53.85L195 62.9L200.1 73.46L205.2 84.74L210.3 96.05L215.4 106.81L220.5 116.6L225.6 125.22L230.7 132.65L235.8 138.99L240.9 144.39L246 149L251.1 152.94L256.2 156.35L261.3 159.3L266.4 161.89L271.5 164.16L276.6 166.18L281.7 167.97L286.8 169.58L291.9 171.03L297 172.34L302.1 173.53L307.2 174.62L312.3 175.61L317.4 176.52L322.5 177.36L327.6 178.14L332.7 178.86L337.8 179.53L342.9 180.16L348 180.74L348 195H42Z" fill="#edf3fb"/>
+      <path d="M42 173.52L47.1 172.93L52.2 172.3L57.3 171.62L62.4 170.88L67.5 170.09L72.6 169.23L77.7 168.3L82.8 167.28L87.9 166.16L93 164.92L98.1 163.56L103.2 162.04L108.3 160.35L113.4 158.44L118.5 156.27L123.6 153.79L128.7 150.93L133.8 147.58L138.9 143.61L144 138.82L149.1 132.92L154.2 125.44L159.3 115.58L164.4 101.89L169.5 81.78L174.6 57.27L179.7 46.38L184.8 47.48L189.9 53.85L195 62.9L200.1 73.46L205.2 84.74L210.3 96.05L215.4 106.81L220.5 116.6L225.6 125.22L230.7 132.65L235.8 138.99L240.9 144.39L246 149L251.1 152.94L256.2 156.35L261.3 159.3L266.4 161.89L271.5 164.16L276.6 166.18L281.7 167.97L286.8 169.58L291.9 171.03L297 172.34L302.1 173.53L307.2 174.62L312.3 175.61L317.4 176.52L322.5 177.36L327.6 178.14L332.7 178.86L337.8 179.53L342.9 180.16L348 180.74" fill="none" stroke="#093b92" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+      <path d="M200.1 195V73.4597175" stroke="#c43929" stroke-dasharray="4 3" stroke-width="1.8"/>
+      <circle cx="200.1" cy="73.4597175" r="6.3" stroke="white" stroke-width="2.5" fill="#c43929"/>
+     </g>
+    </svg></div>
+        <div class="range-head"><label for="gap">Frequency gap</label><output class="live" for="gap" data-reading>11.1 Hz</output><span class="print-only">11.1 Hz</span></div>
+        <div class="enhance">
+          <input type="range" min="8" max="14" step="0.1" value="11.1" id="gap" aria-describedby="gap-note">
+          <div class="shortcuts"><button type="button" data-set="10.7">Strongest response</button><button type="button" data-set="11.1">11.1 Hz</button></div>
+        </div>
+        <figcaption id="gap-note">We varied the gap between the two tones, keeping their midpoint at 100 Hz and each peak voltage at 1 mV. The curve shows the synaptic voltage at the beat frequency. Of the 61 gaps tested, 10.7 Hz gave the largest response.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap spatial">
+    <div class="wide-text"><h2 id="the-target-depends-on-the-detector">The target depends on the detector</h2>
+<p>Consider two places in the brain. At the first, the voltage oscillations have amplitudes of 1 and 1 in arbitrary units. The envelope swings from 0 to 2. At the second, the amplitudes are 1 and 2. The envelope swings from 1 to 3. It changes by two units in both places. Yet the product of the amplitudes, which sets the beat in the squaring calculation, has doubled.</p>
+<p>Ricardo Salvador and our colleagues calculated the fields in a model of one person’s head, using the electrode arrangement from <a href="https://doi.org/10.1038/s41593-023-01456-8">a study of the human hippocampus</a>. We kept the electrodes in place and the total current fixed. We then changed the split between the two pairs from half and half to one quarter and three quarters.</p></div>
+    <figure id="head-sweep" aria-labelledby="map-title">
+      <div class="sweep-title">
+        <div><p class="eyebrow">Left hippocampus · one head model</p><h3 id="map-title">Where the center moves</h3></div>
+        <div class="enhance shortcuts"><button type="button" data-set="50">Equal split</button><button type="button" data-set="75">25% / 75%</button></div>
+      </div>
+      <div class="range-head"><label for="share">Current split <span>· front / back pair</span></label><output class="live" for="share" data-reading>25% / 75%</output><span class="print-only">25% / 75%</span></div>
+      <div class="enhance">
+        <input type="range" id="share" min="10" max="90" value="75" step="2.5" aria-label="Percentage of current in the back pair" aria-describedby="split-note">
+        <div class="ticks" aria-hidden="true"><span>More in front</span><span>Equal</span><span>More in back</span></div>
+      </div>
+      <div class="values live" data-plot aria-live="polite" aria-atomic="true"><div class="lane axis" aria-hidden="true"><span>Measure</span><div class="scale"><span>← Back</span><b>0</b><span>Front →</span></div><b>Shift</b><b>Mean</b></div><div class="lane" style="--tint:#cb4937">
+       <span class="lane-label">Envelope swing</span>
+       <div class="track" aria-hidden="true"><i style="left:50%;width:18.16827142857143%"></i><b style="left:68.16827142857143%"></b></div>
+       <strong>+2.5 mm<span class="sr"> Front</span></strong>
+       <span class="mean">−44.7%</span>
+       </div><div class="lane" style="--tint:#0a419f">
+       <span class="lane-label">Quadratic beat</span>
+       <div class="track" aria-hidden="true"><i style="left:50%;width:0%"></i><b style="left:50%"></b></div>
+       <strong>0 mm<span class="sr"> </span></strong>
+       <span class="mean">−25%</span>
+       </div><div class="lane" style="--tint:#087870">
+       <span class="lane-label">Mean square</span>
+       <div class="track" aria-hidden="true"><i style="left:17.912300000000002%;width:32.0877%"></i><b style="left:17.912300000000002%"></b></div>
+       <strong>−4.5 mm<span class="sr"> Back</span></strong>
+       <span class="mean">+24.4%</span>
+       </div></div><div class="values print-only"><div class="lane axis" aria-hidden="true"><span>Measure</span><div class="scale"><span>← Back</span><b>0</b><span>Front →</span></div><b>Shift</b><b>Mean</b></div><div class="lane" style="--tint:#cb4937">
+       <span class="lane-label">Envelope swing</span>
+       <div class="track" aria-hidden="true"><i style="left:50%;width:18.16827142857143%"></i><b style="left:68.16827142857143%"></b></div>
+       <strong>+2.5 mm<span class="sr"> Front</span></strong>
+       <span class="mean">−44.7%</span>
+       </div><div class="lane" style="--tint:#0a419f">
+       <span class="lane-label">Quadratic beat</span>
+       <div class="track" aria-hidden="true"><i style="left:50%;width:0%"></i><b style="left:50%"></b></div>
+       <strong>0 mm<span class="sr"> </span></strong>
+       <span class="mean">−25%</span>
+       </div><div class="lane" style="--tint:#087870">
+       <span class="lane-label">Mean square</span>
+       <div class="track" aria-hidden="true"><i style="left:17.912300000000002%;width:32.0877%"></i><b style="left:17.912300000000002%"></b></div>
+       <strong>−4.5 mm<span class="sr"> Back</span></strong>
+       <span class="mean">+24.4%</span>
+       </div></div>
+      <figcaption id="split-note">Each dot tracks the center of the top 10% of points for one measure. Zero marks its position at equal currents. The last column gives the change in the average value across the left hippocampus.</figcaption>
+    </figure>
+    <div class="wide-text"><p>For each measure we took the top 10% of points in the left hippocampus and marked their center. The center for envelope modulation moved about 2.5 millimeters toward the front. For the mean square of the voltage it moved about 4.5 millimeters toward the back. For the beat predicted by the squaring calculation it stayed put.</p>
+<p>The last result follows from arithmetic. At each point, keep the direction of measurement fixed and assume the voltage is proportional to the current. Halving one current halves its contribution everywhere. Raising the other by half multiplies its contribution by 1.5. Their product falls to three quarters of its old value at every point. As long as the circuit stays in the same state, the predicted beat map grows fainter without moving. The other two displacements depend on this particular head and electrode arrangement.</p></div>
+  </section>
+  <section class="coda"><div class="wrap"><div class="wide-text"><h2 id="one-string-keeps-sounding">One string keeps sounding</h2>
+<p>When I mute one string, the beating stops. The other string goes on vibrating. In the squaring calculation, the product vanishes, but the steady term survives.</p>
+<p>We tried the equivalent experiment in a second model. We replaced both tones with a single tone halfway between them, matching the root-mean-square input, a measure of overall strength. At a sufficiently strong input, the steady shift alone could set the circuit oscillating at a rhythm of its own.</p>
+<p>So if I saw a rhythm appear during stimulation, I would reach for the tuning peg again. I would move the two frequencies apart and see whether the rhythm followed their difference. Then I would mute one string.</p></div></div></section>
+  <footer>
+    <div class="wrap">
+      <div class="pair notes"><div><h2 id="the-paper-and-the-data">The paper and the data</h2>
+<p>I wrote the December manuscript with Ricardo Salvador, Borja Mercadal, Raul de Palma Aristides, Francesca Castaldo, Santiago Canals and Claudio Mirasso. The <a href="https://doi.org/10.5281/zenodo.24145177">November preprint</a> of <em>The cortical column as a tuned receiver</em> and the <a href="https://github.com/giulioruffini/TI-demodulation-paper/blob/954f6bd2999905d44aaf374e9ea96f46bed7b814/README_AI.md">December code and reader’s guide</a> are freely available.</p>
+<p>For this essay we ran the <a href="https://github.com/giulioruffini/TI-demodulation-paper/blob/3ba903387719e62483de251f302cfe4cb03b78d2/code/jr_demod.py">Jansen–Rit model</a> at 61 frequency gaps from 8 to 14 hertz. With two 1 mV tones centered on 100 hertz, the largest response in this sweep occurred at a gap of 10.7 hertz.</p>
+<p>The hippocampus figure replots <a href="https://github.com/giulioruffini/TI-demodulation-paper/blob/3ba903387719e62483de251f302cfe4cb03b78d2/code/fem_quadmaps.json">the published current sweep</a> from Ruffini and colleagues for the <a href="https://github.com/giulioruffini/TI-demodulation-paper/blob/3ba903387719e62483de251f302cfe4cb03b78d2/docs/fem_ixi002_violante.md">IXI002 head model</a>. These maps describe the modeled voltage at the membrane. The location of the largest change in neural activity remains an experimental question.</p><details class="method"><summary>Reproduce the tuning curve</summary>
+<p>From the <a href="https://github.com/giulioruffini/TI-demodulation-paper/tree/3ba903387719e62483de251f302cfe4cb03b78d2">public code</a> directory <code>code/</code>, use the two-tone input with a background rate of 330 per second. Allow 10 seconds for settling, then measure the beat for 3 seconds. The time step is 0.2 milliseconds.</p>
+<pre tabindex="0"><code>import numpy as np
+from jr_demod import integrate
+
+gap = np.arange(80, 141) / 10
+mv = integrate(
+    np.full_like(gap, 330.0),
+    2 * np.pi * gap, eps=1.0,
+    m=1.0, fc=100.0,
+    t_settle=10.0, t_meas=3.0,
+    dt=2e-4, wave='twotone'
+)
+print(gap[mv.argmax()], mv.max())</code></pre>
+<p>Largest sampled amplitude ≈ 1.63 mV at 10.7 Hz. <a href="data:text/csv;charset=utf-8,gap_hz%2Clow_hz%2Chigh_hz%2Cbeat_amplitude_mv%0A8%2C96.00%2C104.00%2C0.2360933%0A8.1%2C95.95%2C104.05%2C0.2425568%0A8.2%2C95.90%2C104.10%2C0.2494947%0A8.3%2C95.85%2C104.15%2C0.2569586%0A8.4%2C95.80%2C104.20%2C0.2650081%0A8.5%2C95.75%2C104.25%2C0.2737148%0A8.6%2C95.70%2C104.30%2C0.2831579%0A8.7%2C95.65%2C104.35%2C0.2934352%0A8.8%2C95.60%2C104.40%2C0.3046587%0A8.9%2C95.55%2C104.45%2C0.3169627%0A9%2C95.50%2C104.50%2C0.3305106%0A9.1%2C95.45%2C104.55%2C0.3454958%0A9.2%2C95.40%2C104.60%2C0.3621601%0A9.3%2C95.35%2C104.65%2C0.380799%0A9.4%2C95.30%2C104.70%2C0.401784%0A9.5%2C95.25%2C104.75%2C0.4255894%0A9.6%2C95.20%2C104.80%2C0.452824%0A9.7%2C95.15%2C104.85%2C0.484296%0A9.8%2C95.10%2C104.90%2C0.5210909%0A9.9%2C95.05%2C104.95%2C0.5647165%0A10%2C95.00%2C105.00%2C0.6173378%0A10.1%2C94.95%2C105.05%2C0.682193%0A10.2%2C94.90%2C105.10%2C0.7644157%0A10.3%2C94.85%2C105.15%2C0.8727233%0A10.4%2C94.80%2C105.20%2C1.0231823%0A10.5%2C94.75%2C105.25%2C1.2441865%0A10.6%2C94.70%2C105.30%2C1.5135248%0A10.7%2C94.65%2C105.35%2C1.6331918%0A10.8%2C94.60%2C105.40%2C1.6210577%0A10.9%2C94.55%2C105.45%2C1.5511473%0A11%2C94.50%2C105.50%2C1.4516647%0A11.1%2C94.45%2C105.55%2C1.3356075%0A11.2%2C94.40%2C105.60%2C1.2116885%0A11.3%2C94.35%2C105.65%2C1.0873932%0A11.4%2C94.30%2C105.70%2C0.9691573%0A11.5%2C94.25%2C105.75%2C0.8615684%0A11.6%2C94.20%2C105.80%2C0.766845%0A11.7%2C94.15%2C105.85%2C0.6851675%0A11.8%2C94.10%2C105.90%2C0.6154611%0A11.9%2C94.05%2C105.95%2C0.556131%0A12%2C94.00%2C106.00%2C0.5055263%0A12.1%2C93.95%2C106.05%2C0.4621514%0A12.2%2C93.90%2C106.10%2C0.424741%0A12.3%2C93.85%2C106.15%2C0.3922548%0A12.4%2C93.80%2C106.20%2C0.3638507%0A12.5%2C93.75%2C106.25%2C0.3388512%0A12.6%2C93.70%2C106.30%2C0.3167086%0A12.7%2C93.65%2C106.35%2C0.2969813%0A12.8%2C93.60%2C106.40%2C0.279309%0A12.9%2C93.55%2C106.45%2C0.2633971%0A13%2C93.50%2C106.50%2C0.2490034%0A13.1%2C93.45%2C106.55%2C0.2359258%0A13.2%2C93.40%2C106.60%2C0.2239968%0A13.3%2C93.35%2C106.65%2C0.2130747%0A13.4%2C93.30%2C106.70%2C0.2030402%0A13.5%2C93.25%2C106.75%2C0.1937918%0A13.6%2C93.20%2C106.80%2C0.1852423%0A13.7%2C93.15%2C106.85%2C0.1773174%0A13.8%2C93.10%2C106.90%2C0.169952%0A13.9%2C93.05%2C106.95%2C0.1630904%0A14%2C93.00%2C107.00%2C0.1566836%0A" download="WP0289-beat-response.csv">Download the 61 values (CSV)</a>.</p></details></div>
+<div><h2 id="related-essays">Related essays</h2>
+<ul>
+<li><a href="https://www.giulioruffini.com/blogs/linear-operators-green-laplace-ei-oscillations.html">Synapses as Springs</a></li>
+<li><a href="https://www.giulioruffini.com/blogs/rosetta-stone-neural-mass-models.html">The Rosetta Stone of Neural Mass Models</a></li>
+<li><a href="https://www.giulioruffini.com/blogs/oscillations-topology-and-simplicity.html">What Is an Oscillation, Really?</a></li>
+</ul></div></div>
+      <div class="end"><p>BCOM Blog · WP0289 · Written by Giulio Ruffini with Kaiti (GPT-6, OpenAI) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p><a class="online" href="https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html">Interactive edition ↗</a><a class="top-link" href="#">Back to top ↑</a></div>
+    </div>
+  </footer>
+ </article>
+</main>
+<script>'use strict';
+function figureKit() {
+  // The same pure renderers run at build time and in a browser. Controls enhance a
+  // complete initial figure. The print copy always uses the initial values.
+  const fixed = (x, places=1) => Number(x.toFixed(places)).toString().replace('-', '−')
+  function seriesPath(series, {x=i=>i, y=v=>v} = {}) {
+    return series.map((v,i)=>`${i?'L':'M'}${+x(i).toFixed(2)} ${+y(v,i).toFixed(2)}`).join('')
+  }
+  function bindFigure({root, format, render, onUpdate}) {
+    const slider=root.querySelector('input[type="range"]')
+    const plot=root.querySelector('[data-plot]')
+    const reading=root.querySelector('[data-reading]')
+    const description=root.querySelector('[data-description]')
+    const presets=[...root.querySelectorAll('button[data-set]')]
+    function update() {
+      const n = slider.valueAsNumber
+      const {reading:out,description:desc,aria} = format(n)
+      slider.setAttribute('aria-valuetext',aria || out)
+      reading.textContent=out
+      if(description) description.textContent=desc
+      plot.innerHTML=render(n)
+      presets.forEach(button => button.setAttribute('aria-pressed',String(Number(button.dataset.set)===n)))
+      if(onUpdate) onUpdate(n)
+    }
+    slider.addEventListener('input',update)
+    for (const button of presets) button.addEventListener('click',()=>{
+      slider.value=button.dataset.set
+      update()
+    })
+    update()
+    root.classList.add('ready')
+  }
+  // Draw one lane per measured value. The reference line is shared by all
+  // lanes. Use only author-supplied labels and colors, never external HTML.
+  function lanes(rows,{limit,unit='mm',reference='0',low='Back',high='Front',metric='Shift',summary='Mean'}) {
+    const header=`<div class="lane axis" aria-hidden="true"><span>Measure</span><div class="scale"><span>← ${low}</span><b>${reference}</b><span>${high} →</span></div><b>${metric}</b><b>${summary}</b></div>`
+    return header + rows.map(({label,value,extra,color})=>{
+      const position=50+value/limit*50
+      if (!Number.isFinite(position)||position<0||position>100) throw Error('Value beyond the labeled scale')
+      const shift=Math.abs(value)<.05?0:value
+      const sign=shift>0?'+':''
+      const direction=shift>0?high:shift<0?low:''
+      return `<div class="lane" style="--tint:${color}">
+       <span class="lane-label">${label}</span>
+       <div class="track" aria-hidden="true"><i style="left:${Math.min(50,position)}%;width:${Math.abs(position-50)}%"></i><b style="left:${position}%"></b></div>
+       <strong>${sign}${fixed(shift)} ${unit}<span class="sr"> ${direction}</span></strong>
+       <span class="mean">${extra}</span>
+       </div>`
+    }).join('')
+  }
+  return {fixed,seriesPath,bindFigure,lanes}
+}
+function essayCharts(kit,data) {
+  const {fixed,seriesPath,lanes}=kit
+  function wave(hz,mode='both') {
+    // First second of two sinusoids started in phase, normalized to the largest
+    // possible instantaneous sum. The two outer curves give the exact envelope.
+    const u=mode==='a'?0:1, v=mode==='e'?0:1
+    const sample=(n,fn)=>seriesPath(Array.from({length:n+1},(_,i)=>fn(i/n)),{x:i=>i*600/n,y:value=>90-39*value})
+    const tone=sample(1760,t=>u*Math.sin(2*Math.PI*110*t)+v*Math.sin(2*Math.PI*hz*t))
+    const outline=sample(288,t=>Math.sqrt(Math.max(0,u+v+2*u*v*Math.cos(2*Math.PI*(hz-110)*t))))
+    const label=mode==='both'?`110 and ${fixed(hz)} hertz together`:`${mode==='a'?fixed(hz):110} hertz alone`
+    return `<svg viewBox="0 0 600 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One second of ${label}. The coral lines trace the envelope.">
+      <path d="M0 90H600 M150 8V172 M300 8V172 M450 8V172" stroke="#ccd7e6" stroke-dasharray="4,5" stroke-width="1.5" />
+      <path d="${tone}" fill="none" stroke="#003891" stroke-width="1.9" stroke-linejoin="round"/>
+      <g fill="none" stroke="#d34a39" stroke-width="3.1" stroke-linejoin="round"><path d="${outline}"/><path d="${outline}" transform="translate(0 180) scale(1 -1)"/></g></svg>`
+  }
+  function tune(hz,mode='both'){
+    const diff=Math.abs(hz-110)
+    const value=diff<.01?'In tune':`${fixed(diff)} ${diff===1?'beat':'beats'} per second`
+    return {reading:fixed(hz)+' Hz',description:mode==='both'?value:'One tone · no beating',aria:`${fixed(hz)} hertz. ${value} together.`}
+  }
+  const measures=[
+    ['env','Envelope swing','#cb4937'],['quad','Quadratic beat','#0a419f'],['msp','Mean square','#087870']
+  ]
+  function map(value) {
+    const index=data.share.indexOf(value)
+    if(index<0) throw Error('Choose a measured current split')
+    const rows=measures.map(([key,label,color])=>{
+      const [mm,change]=data[key][index]
+      const extra=(change>=.05?'+':'')+fixed(change)+'%'
+      return {color,label,value:mm,extra}
+    })
+    return lanes(rows,{limit:7,metric:'Shift',summary:'Mean'})
+  }
+  function split(value){
+    const summary=data.env[data.share.indexOf(value)][0]
+    return {reading:`${fixed(100-value)}% / ${fixed(value)}%`,aria:`${fixed(value)} percent to the posterior pair. Envelope shift ${fixed(summary)} millimeters.`}
+  }
+  function resonance(hz) {
+    const {gap,mv}=data.tuning, slot=gap.indexOf(hz)
+    if(slot<0) throw Error('Use a simulated gap')
+    const x=v=>42+(v-8)*51
+    const y=v=>195-91*v
+    const path=seriesPath(mv,{x:i=>x(gap[i]),y})
+    const tones=`${fixed(100-hz/2,2)} + ${fixed(100+hz/2,2)} Hz`
+    const strength=mv[slot].toFixed(2)
+    return `<div class="response-header"><span>${tones}</span><b>${strength} mV</b></div>
+    <svg viewBox="0 0 370 234" role="img" aria-label="For inputs at ${tones}, the model’s synaptic voltage oscillates at the ${fixed(hz)} hertz beat with amplitude ${strength} millivolts. The largest sampled response is at 10.7 hertz." xmlns="http://www.w3.org/2000/svg">
+     <g font-size="13" fill="#435574" font-family="DM Sans, sans-serif">
+      ${[0,.5,1,1.5].map(v=>`<path d="M42 ${y(v)}h306" stroke="#d8dfeb"/><text x="34" y="${y(v)+4}" text-anchor="end">${v}</text>`).join('')}
+      <text x="42" y="16">Beat amplitude (mV)</text>
+      ${[8,9,10,11,12,13,14].map(v=>`<text x="${x(v)}" y="216" text-anchor="middle">${v}</text>`).join('')}
+      <path d="${path}L348 195H42Z" fill="#edf3fb"/>
+      <path d="${path}" fill="none" stroke="#093b92" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+      <path d="M${x(hz)} 195V${y(mv[slot])}" stroke="#c43929" stroke-dasharray="4 3" stroke-width="1.8"/>
+      <circle cx="${x(hz)}" cy="${y(mv[slot])}" r="6.3" stroke="white" stroke-width="2.5" fill="#c43929"/>
+     </g>
+    </svg>`
+  }
+  function gapInfo(hz) {
+    const mv=data.tuning.mv[data.tuning.gap.indexOf(hz)]
+    return {reading:fixed(hz)+' Hz',aria:`${fixed(hz)} hertz, response ${mv.toFixed(2)} millivolts`}
+  }
+  return {wave,tune,map,split,resonance,gapInfo}
+}
+function bindBeatPage(kit,charts) {
+  const guitar=document.querySelector('#strings'), head=document.querySelector('#head-sweep')
+  let mode='both', context=null, sound=null
+  const play=guitar.querySelector('#play')
+  const label=play.querySelector('span')
+  const pitch=guitar.querySelector('#pitch')
+  const status=guitar.querySelector('[data-audio-status]')
+  const options=[...guitar.querySelectorAll('input[name="strings"]')]
+  function adjust(hz){
+    if (!sound) return
+    const now=context.currentTime
+    sound.notes.forEach(({osc,gain},i)=>{
+      const active=mode==='both'||mode===(i?'a':'e')
+      // After a pitch slide the two oscillators can land in opposite phases.
+      // At unison crossfade to two copies of the reference in phase.
+      const amplitude=mode==='both'&&hz===110 ? (i?0:.124) : (active ? .062 : 0)
+      gain.gain.setTargetAtTime(amplitude,now,.009)
+      osc.frequency.setTargetAtTime(i?hz:110,now,.009)
+    })
+  }
+  function reset(){
+    if(!sound) return
+    const last=sound
+    sound=null
+    play.setAttribute('aria-pressed','false')
+    label.textContent='Play'
+    const t=context.currentTime
+    last.master.gain.cancelScheduledValues(t)
+    last.master.gain.setTargetAtTime(0,t,.008)
+    for(const n of last.notes) n.osc.stop(t+.06)
+  }
+  async function listen(){
+    if (sound) {reset();return}
+    if(play.disabled) return
+    play.disabled=true
+    try {
+      if(!context) context=new (window.AudioContext||window.webkitAudioContext)()
+      await context.resume()
+      if(document.hidden) return
+      const t=context.currentTime+.015
+      const master=context.createGain()
+      master.gain.setValueAtTime(1,t)
+      master.gain.setTargetAtTime(0,t+11.92,.013)
+      master.connect(context.destination)
+      const notes=[110,pitch.valueAsNumber].map(hz=>{
+        const osc=context.createOscillator(),gain=context.createGain()
+        osc.type='sine'
+        osc.frequency.value=hz
+        gain.gain.value=0
+        osc.connect(gain);gain.connect(master)
+        osc.start(t);osc.stop(t+12)
+        return {osc,gain}
+      })
+      sound={notes,master}
+      notes[0].osc.onended=()=>{
+        master.disconnect()
+        for (const {osc,gain} of notes) {osc.disconnect();gain.disconnect()}
+        if(sound?.master===master){
+          sound=null
+          label.textContent='Play'
+          play.setAttribute('aria-pressed','false')
+        }
+      }
+      adjust(pitch.valueAsNumber)
+      play.setAttribute('aria-pressed','true')
+      label.textContent='Stop'
+    } catch {
+      reset()
+      status.textContent='Audio is unavailable here. The graph still shows the beats.'
+    } finally {play.disabled=false}
+  }
+  kit.bindFigure({root:head,format:charts.split,render:charts.map})
+  kit.bindFigure({root:document.querySelector('#resonance'),format:charts.gapInfo,render:charts.resonance})
+  kit.bindFigure({root:guitar,format:n=>charts.tune(n,mode),render:n=>charts.wave(n,mode),onUpdate:adjust})
+  for(const opt of options) opt.addEventListener('change',()=>{
+    mode=opt.value
+    pitch.dispatchEvent(new Event('input'))
+  })
+  play.addEventListener('click',listen)
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)reset()})
+  window.addEventListener('pagehide',reset)
+}
+const kit=figureKit();
+bindBeatPage(kit,essayCharts(kit,{"share":[10,12.5,15,17.5,20,22.5,25,27.5,30,32.5,35,37.5,40,42.5,45,47.5,50,52.5,55,57.5,60,62.5,65,67.5,70,72.5,75,77.5,80,82.5,85,87.5,90],"env":[[-5.591729,-77.306246],[-5.591729,-71.632808],[-5.591729,-65.959369],[-5.591729,-60.285931],[-5.591729,-54.612492],[-5.591729,-48.939823],[-5.591729,-43.269147],[-5.591729,-37.598471],[-5.591729,-31.927795],[-5.591729,-26.257119],[-5.591729,-20.587298],[-5.591729,-14.924758],[-5.49427,-9.346318],[-4.051477,-4.557758],[-1.669485,-1.843195],[-0.77029,-0.493024],[0,0],[0.621518,-0.993218],[1.750139,-3.268695],[2.413796,-6.942657],[2.680573,-11.716393],[2.649482,-17.080837],[2.664528,-22.588699],[2.657369,-28.106628],[2.543558,-33.630421],[2.543558,-39.154214],[2.543558,-44.681472],[2.543558,-50.213324],[2.543558,-55.745177],[2.543558,-61.27703],[2.543558,-66.808883],[2.543558,-72.340736],[2.543558,-77.872589]],"quad":[[0,-64],[0,-56.25],[0,-49],[0,-42.25],[0,-36],[0,-30.25],[0,-25],[0,-20.25],[0,-16],[0,-12.25],[0,-9],[0,-6.25],[0,-4],[0,-2.25],[0,-1],[0,-0.25],[0,0],[0,-0.25],[0,-1],[0,-2.25],[0,-4],[0,-6.25],[0,-9],[0,-12.25],[0,-16],[0,-20.25],[0,-25],[0,-30.25],[0,-36],[0,-42.25],[0,-49],[0,-56.25],[0,-64]],"msp":[[1.481504,64.939467],[1.481504,57.13075],[1.429677,49.822033],[1.429677,43.013317],[1.318858,36.7046],[1.332218,30.895883],[1.332218,25.587167],[1.254505,20.77845],[0.994604,16.469733],[0.963467,12.661017],[0.912887,9.3523],[0.695088,6.543583],[0.721053,4.234867],[0.505415,2.42615],[0.42289,1.117433],[0.21398,0.308717],[0,0],[-0.114591,0.191283],[-0.270324,0.882567],[-0.507841,2.07385],[-0.932235,3.765133],[-1.72234,5.956417],[-2.298071,8.6477],[-2.821757,11.838983],[-3.365534,15.530267],[-3.712881,19.72155],[-4.492278,24.412833],[-5.061564,29.604117],[-5.380621,35.2954],[-5.555021,41.486683],[-5.917605,48.177967],[-6.307263,55.36925],[-6.307263,63.060533]],"tuning":{"gap":[8,8.1,8.2,8.3,8.4,8.5,8.6,8.7,8.8,8.9,9,9.1,9.2,9.3,9.4,9.5,9.6,9.7,9.8,9.9,10,10.1,10.2,10.3,10.4,10.5,10.6,10.7,10.8,10.9,11,11.1,11.2,11.3,11.4,11.5,11.6,11.7,11.8,11.9,12,12.1,12.2,12.3,12.4,12.5,12.6,12.7,12.8,12.9,13,13.1,13.2,13.3,13.4,13.5,13.6,13.7,13.8,13.9,14],"mv":[0.2360933,0.2425568,0.2494947,0.2569586,0.2650081,0.2737148,0.2831579,0.2934352,0.3046587,0.3169627,0.3305106,0.3454958,0.3621601,0.380799,0.401784,0.4255894,0.452824,0.484296,0.5210909,0.5647165,0.6173378,0.682193,0.7644157,0.8727233,1.0231823,1.2441865,1.5135248,1.6331918,1.6210577,1.5511473,1.4516647,1.3356075,1.2116885,1.0873932,0.9691573,0.8615684,0.766845,0.6851675,0.6154611,0.556131,0.5055263,0.4621514,0.424741,0.3922548,0.3638507,0.3388512,0.3167086,0.2969813,0.279309,0.2633971,0.2490034,0.2359258,0.2239968,0.2130747,0.2030402,0.1937918,0.1852423,0.1773174,0.169952,0.1630904,0.1566836]}}));</script>
+</body>
+</html>
