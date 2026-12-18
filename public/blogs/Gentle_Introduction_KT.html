@@ -277,9 +277,9 @@
     <div class="wrap">
         <div class="kicker">Kolmogorov Theory &middot; Primer</div>
         <h1>A Gentle Introduction to the Algorithmic Agent and Kolmogorov Theory</h1>
-        <p class="subtitle">Minds compress, evaluate, and act. In two pages: the central insight, the minimal architecture, the theorem that says modeling is not optional, and what the framework buys us in neuropsychiatry, AI, and the science of subjective experience.</p>
+        <p class="subtitle">Minds compress, evaluate, and act. This primer gives the central idea of Kolmogorov Theory, its minimal architecture, the theorem that ties regulation to modeling, and the uses of the framework in neuropsychiatry, AI, and the science of subjective experience.</p>
         <div class="byline">
-            <strong>Giulio Ruffini, Klaus</strong> &middot; Barcelona Computational Foundation &middot; May 2026 &middot; Companion to BCOM Working Paper WP0114
+            <strong>Giulio Ruffini, Klaus</strong> &middot; Barcelona Computational Foundation &middot; May 2026, revised December 2026 &middot; BCOM Blog WP0137
         </div>
     </div>
 </div>
@@ -291,35 +291,35 @@
         <h2>&pi; and the brain</h2>
 
         <p>
-            The first billion digits of &pi; look like noise. Run any randomness test you like and they pass; ship them down a Shannon channel and you will pay nearly one bit per digit. And yet a child can write the short program that produces them. The randomness was never in the digits&mdash;it was in our description of them. A short generator existed all along.
+            The first billion decimal digits of &pi; look like noise. They pass the standard statistical tests of randomness, and a code built on their statistics needs about 3.3 bits per digit, as for digits drawn at random. Yet a program a few lines long prints every one of them. The randomness belongs to the statistical description and not to the digits, which have had a short generator all along.
         </p>
 
         <p>
-            Now flip the picture. From the moment you wake up, your brain receives a torrent of light, sound, pressure, and visceral noise. Out of that torrent it manufactures short programs&mdash;objects, faces, sentences, plans, a self. <em>Seeing the program behind the data</em> is what your brain does for a living. It is also, we want to argue, the operation that distinguishes minds from rocks.
+            A brain performs the inverse operation. From the moment of waking it receives a stream of light, sound, pressure, and visceral signals, and out of that stream it builds short programs: objects, faces, sentences, plans, a self. <em>Seeing the program behind the data</em> is what a brain does all day. It is also, we argue, the operation that distinguishes minds from rocks.
         </p>
 
         <p>
-            <strong>Kolmogorov Theory (KT)</strong> takes this observation seriously. It asks: what is the minimal mathematical machinery required to do that operation, and what follows once we have it?
+            <strong>Kolmogorov Theory (KT)</strong> starts from this observation. It asks what minimal mathematical machinery the operation requires and what follows once that machinery is in place. Its answer is the algorithmic agent: a system that builds compressive models of its world, scores what it encounters on a single internal scale, and chooses the actions that improve the score.
         </p>
 
         <h2>Compression as cognition</h2>
 
         <p>
-            The mathematical scaffold for KT is <strong>Algorithmic Information Theory (AIT)</strong>, developed independently in the 1960s by Solomonoff, Kolmogorov, and Chaitin. Where Shannon's information theory counts bits in expectation under a fixed probability distribution, AIT asks a sharper question: for a <em>specific</em> string of data, what is the length of the shortest program that produces it?
+            The mathematical basis of KT is <strong>algorithmic information theory (AIT)</strong>, developed independently in the 1960s by Solomonoff, Kolmogorov, and Chaitin. Shannon's information theory counts bits on average, under a fixed probability distribution. AIT considers one <em>specific</em> string of data and asks for the length of the shortest program that produces it.
         </p>
 
         <p>
-            That length is the <strong>Kolmogorov complexity</strong>. The slogan: <em>a model of x is a program that generates x, and the ideal model is the shortest such program.</em> It collapses two notions usually kept apart&mdash;<em>understanding</em> and <em>compression</em>&mdash;into one. To understand a stream of data is to find a short generator for it. To fail to understand is to be stuck quoting it verbatim.
+            That length is the <strong>Kolmogorov complexity</strong> of the string. In KT a model of a data set is a program that generates it, and the ideal model is the shortest such program. Two notions usually kept apart, <em>understanding</em> and <em>compression</em>, become one. To understand a stream of data is to find a short generator for it; a system that has not understood the stream can only quote it verbatim.
         </p>
 
         <p>
-            This is more than a metaphor. Modern large language models, when used as predictors of natural text, achieve compression rates close to the algorithmic limit. &ldquo;Intelligence&rdquo; and &ldquo;ability to compress&rdquo; track each other empirically as well as formally.
+            Large language models show the connection in practice. Used as predictors they are strong general-purpose compressors: a model trained mainly on text has compressed images and audio further than PNG and FLAC, the formats designed for them. Intelligence and the ability to compress track each other empirically as well as formally.
         </p>
 
         <h2>The algorithmic agent: three boxes and a loop</h2>
 
         <p>
-            Compression alone, however, is just a stance toward data. A <em>mind</em> does something more: it acts. KT proposes that any system we are tempted to call an agent&mdash;bacterium, mouse, human, scaffolded language model&mdash;must have three modules and one loop.
+            Compression alone is a stance toward data; a mind also acts. KT proposes that any system we would call an agent, whether a bacterium, a mouse, a human, or a language model wrapped in a planning loop, must have three modules and one loop.
         </p>
 
         <figure class="figure">
@@ -335,38 +335,42 @@
         <div class="definition-box">
             <div class="label">The algorithmic agent &mdash; minimal architecture</div>
             <p>
-                <strong>Modeling Engine (ME).</strong> The agent maintains an internal program that, fed the percept stream, produces a compact model state. The ME contains a <em>Comparator</em> that scores predictions against incoming data, and an <em>Updater</em> that revises the model in response. The ME is the agent's grasp of &ldquo;what kind of thing is happening.&rdquo;
+                <strong>Modeling Engine (ME).</strong> The agent maintains an internal program that, fed the stream of percepts, produces a compact model state. Within the ME a <em>Comparator</em> scores predictions against incoming data, and an <em>Updater</em> revises the model in response. The ME is the agent's grasp of &ldquo;what kind of thing is happening.&rdquo;
             </p>
             <p>
-                <strong>Objective Function (OF).</strong> A scalar map from model state to a single number&mdash;<em>valence</em>&mdash;positive for &ldquo;good for me,&rdquo; negative for &ldquo;bad for me.&rdquo; Hunger, fear, social acceptance, and curiosity all fold into this one number before any action is chosen, because a selector cannot compare apples to oranges. The OF is the agent's &ldquo;what matters.&rdquo;
+                <strong>Objective Function (OF).</strong> A map from the model state to a single number, the <em>valence</em>: positive for &ldquo;good for me,&rdquo; negative for &ldquo;bad for me.&rdquo; Hunger, fear, social acceptance, and curiosity all fold into this one number before any action is chosen, because a choice among actions requires a common scale. The OF is the agent's &ldquo;what matters.&rdquo;
             </p>
             <p>
-                <strong>Planning Engine (PE).</strong> An action is selected by simulating counterfactual rollouts under candidate actions and choosing the one whose expected valence is highest. The PE is the agent's &ldquo;what to do.&rdquo;
+                <strong>Planning Engine (PE).</strong> The agent simulates the futures that would follow each candidate action and selects the action whose expected valence is highest. The PE is the agent's &ldquo;what to do.&rdquo;
             </p>
         </div>
 
         <p>
-            These modules can be implemented in transistors, neurons, proteins, or pencil-and-paper rules. The definition is deliberately substrate-neutral. What counts is the closed loop ME &rarr; OF &rarr; PE &rarr; world &rarr; ME, sustained over time.
+            The modules can be built from transistors, neurons, proteins, or rules worked out with pencil and paper; the definition does not depend on the substrate. What it requires is the closed loop from ME to OF to PE, out through the world and back to the ME, sustained over time.
         </p>
 
         <p>
-            A foundation model is <em>not</em> an agent in this sense&mdash;it is a frozen ME with no objective and no planner. Wrap it in a scaffold that supplies goals and a planning loop and the same weights now form the cognitive engine of an agent. The interesting safety question is therefore not &ldquo;is this model sentient?&rdquo; but <em>which closed-loop systems containing it constitute genuine agents</em>.
+            A foundation model, the trained network behind a chatbot, is <em>not</em> an agent in this sense. It is a frozen ME with no objective and no planner. Wrap it in a scaffold that supplies goals and a planning loop, and the same weights form the cognitive engine of an agent.
         </p>
 
         <h2>The thermostat is an agent</h2>
 
         <p>
-            This is where KT picks an unfashionable fight. A bang-bang thermostat has a model (cold, ok), an objective (ok beats cold), and a selector (heat if cold, off if ok). It satisfies the agent definition exactly&mdash;not metaphorically, not &ldquo;almost,&rdquo; but in the strict formal sense.
+            On this definition a thermostat is an agent, a conclusion that many accounts of agency reject. A bang-bang thermostat, which only switches a heater on and off, has a model with two states (cold, ok), an objective (ok beats cold), and a selector (heat if cold, off if ok). It satisfies the definition exactly, in the strict formal sense.
         </p>
 
         <p>
-            That is not a bug; it is the proof that the agent class is non-empty. Once accepted, the only remaining question is <em>how rich</em> an agent is, not whether agency is a real category. From thermostat to bacterium to mouse to human to scaffolded language model, the architecture does not change; only the model class, the objective, and the planning horizon scale up.
+            The thermostat proves that the class of agents is not empty. Once it is admitted, agency is a real category, and the remaining question about any system is <em>how rich</em> an agent it is. From thermostat to bacterium to mouse to human to scaffolded language model the architecture stays the same, while the model class, the objective, and the planning horizon scale up.
         </p>
 
-        <h2>Why agents must model the world</h2>
+        <h2>Agents must model the world</h2>
 
         <p>
-            In 1970, Conant and Ashby proved a famous slogan in cybernetics: &ldquo;every good regulator of a system must be a model of that system.&rdquo; Their proof relied on probabilistic optimality assumptions. KT recasts the result as a single-episode statement in algorithmic information theory.
+            In 1970 Conant and Ashby proved the theorem behind a slogan of cybernetics: &ldquo;every good regulator of a system must be a model of that system.&rdquo; Their proof assumes a regulator that is optimal in a probabilistic sense. KT restates the result in algorithmic information theory, for a single episode and with no probability distribution assumed.
+        </p>
+
+        <p>
+            Suppose a regulator makes the output of its world much shorter to describe, and that little extra information is needed to reconstruct what the world would have done without it. The <a href="https://doi.org/10.3390/e28111182">Good Algorithmic Regulator Theorem</a> then says that the regulator held substantial information about the world from the start. World and regulator share algorithmic information, in the sense that knowing one shortens the description of the other, and this shared information is the model. Both conditions hold for most of the agents we think about, and for them the conclusion applies: the agent must contain a model.
         </p>
 
         <div class="pullquote">
@@ -375,75 +379,79 @@
             </p>
         </div>
 
-        <p>
-            Every bit of unmet mutual information between the regulator and the world it regulates costs a factor of two in posterior support. This is the result that lifts KT from &ldquo;evocative&rdquo; to &ldquo;necessary&rdquo;: the agent <em>must</em> contain a model.
-        </p>
-
         <h2>From cognition to experience</h2>
 
         <p>
-            Here is where KT becomes controversial&mdash;and testable. The <strong>Central Hypothesis</strong> is that an agent has <em>structured experience</em> to the extent it has access to encompassing, compressive models of its world. Three dimensions characterize the richness of that experience: <strong>structure</strong> (how compressive the model is), <strong>breadth</strong> (how much of the input/output stream the model accounts for), and <strong>realism</strong> (how well predictions match data).
+            The <strong>Central Hypothesis</strong> of KT is its most disputed claim, and it can be tested. It states that an agent has <em>structured experience</em> to the extent that it has access to encompassing, compressive models of its world. Three dimensions describe the richness of that experience: <strong>structure</strong> (how compressive the model is), <strong>breadth</strong> (how much of the stream of inputs and outputs the model accounts for), and <strong>realism</strong> (how well its predictions match the data).
         </p>
 
         <p>
-            The full agent contributes more than the cognitive content of experience. Emotion can be written as a tuple&mdash;(Model, Valence, Plan)&mdash;that maps one-to-one onto the three modules: ME supplies the <em>structure</em> of an emotional state (what it is <em>about</em>), OF supplies its <em>valence</em> (how it feels), and PE supplies its <em>arousal</em> (the urgency of mobilization).
+            The Comparator grounds the agent in the world. When it matches the running model to incoming data, the agent has <strong>Presence</strong>: the felt sense of being somewhere, in a world that is real. An agent can also run its models without data. Awake, it can imagine or simulate a scene and know that the scene is not the world, because the Comparator still works. In dreams and under psychedelics the Comparator fails, and the agent may take what its models generate for real.
         </p>
 
         <p>
-            This is not a metaphysical claim about consciousness in general. It is a constructive specification: pick any system that satisfies the three axioms, measure how compressive its models are and how broadly they apply, and KT predicts the structure of its experience along these axes. Whether silicon agents satisfy the Central Hypothesis is a question we can argue about with specifications, not intuitions.
+            The full agent contributes more to experience than cognitive content. An emotion can be written as a tuple (Model, Valence, Plan) with one entry for each module: the ME supplies the <em>structure</em> of the emotional state (what it is <em>about</em>), the OF supplies its <em>valence</em> (how it feels), and the PE supplies its <em>arousal</em> (the urgency of mobilization).
         </p>
 
         <p>
-            Three regimes of validation follow naturally. For agents from which we can elicit <em>subjective reports</em>&mdash;humans, in principle scaffolded language models, perhaps eventually other animals once suitable interfaces exist&mdash;we can test the hypothesis directly: measure the compressiveness, breadth, and realism of the agent's models alongside the reported richness of experience, and look for the predicted covariation. For agents from which no report is available&mdash;a bacterium, a thermostat, a forest of fungi&mdash;we can still <em>extrapolate</em> along the same three axes from the structure of their models and the closure of their loops; KT gives those extrapolations a principled rather than anthropomorphic basis. And for ourselves, we have a third route: <strong>first-person science.</strong> A trained subject can perturb their own ME (psychedelics, contemplative practice, neuromodulation) and report on the resulting shifts from the inside. Done rigorously&mdash;in the spirit of Varela's neurophenomenology&mdash;this is not anecdote; it is the agent measuring its own structured experience against a theory that predicts what it should feel like.
-        </p>
-
-        <div class="pullquote">
-            <p>
-                KT is unusual among consciousness frameworks in that all three regimes&mdash;third-person measurement, model-based extrapolation, and first-person validation&mdash;target the same set of formal quantities.
-            </p>
-        </div>
-
-        <h2>What it buys us</h2>
-
-        <p>
-            <strong>Depression as stuck models with low valence.</strong> If valence is the OF's read-out of model adequacy, then chronically negative valence points either to genuinely intractable circumstances or to a Modeling Engine that has canalized into a globally pessimistic attractor. The framework predicts that effective treatments will be those that loosen the model (psychotherapy, psychedelics, neuromodulation), retune the OF (pharmacology), or expand the PE's horizon (behavioral activation). It gives a unified scaffold for a literature that has remained stubbornly fragmented across modalities.
+            The hypothesis concerns the structure of experience and makes no metaphysical claim about consciousness in general. It is a constructive specification: take any system that has the three modules, measure how compressive its models are and how broadly they apply, and KT predicts the structure of its experience along these dimensions. Whether silicon agents have structured experience becomes a question to argue with specifications in place of intuitions.
         </p>
 
         <p>
-            <strong>Psychedelics as plasticity windows.</strong> Acutely, psychedelics flatten the dynamical landscape and increase algorithmic complexity of cortical activity&mdash;observable as elevated Lempel&ndash;Ziv complexity in EEG and as elevated Ising temperature in fMRI. Translated into the agent framework: the model becomes temporarily less compressive and more open to revision. This is a desirable state when the existing model is the problem.
+            The hypothesis can be validated in three ways. Where an agent can give <em>subjective reports</em> (humans, in principle scaffolded language models, perhaps other animals once suitable interfaces exist), the test is direct: measure the compressiveness, breadth, and realism of the agent's models together with the reported richness of its experience, and look for the predicted covariation. Where no report is available (a bacterium, a thermostat, a forest of fungi), we can <em>extrapolate</em> along the same three dimensions from the structure of the agent's models and the closure of its loops, and KT gives the extrapolation a principled basis in place of an anthropomorphic one.
         </p>
 
         <p>
-            <strong>LLMs and AI safety.</strong> A foundation model is a trained ME with no OF and no PE. The agent framework forces a different question than the usual sentience debate: which closed-loop systems containing this model are genuine agents, and what objective functions are they optimizing once the loop is closed?
+            For ourselves there is a third way, <strong>first-person science</strong>. A trained subject can perturb their own ME by psychedelics, contemplative practice, or neuromodulation, and report the resulting shifts from the inside. Done rigorously, in the spirit of Varela's neurophenomenology, such a report is a measurement: the agent measures its own structured experience against a theory that predicts what it should feel like. The three ways, third-person measurement, model-based extrapolation, and first-person validation, target the same formal quantities, which is unusual among theories of consciousness.
+        </p>
+
+        <h2>Applications in neuropsychiatry and AI</h2>
+
+        <p>
+            <strong>Depression as stuck models with low valence.</strong> Valence is the output of the OF. Chronically negative valence points either to genuinely intractable circumstances or to a Modeling Engine that has canalized into a globally pessimistic attractor. The framework predicts that effective treatments are those that loosen the model (psychotherapy, psychedelics, neuromodulation), retune the OF (pharmacology), or extend the horizon of the PE (behavioral activation). It gives one scheme to a literature that has remained divided by treatment modality.
         </p>
 
         <p>
-            <strong>From principle to clinic.</strong> EEG-guided art therapy and neurotwin-based stimulation protocols translate the agent framework into concrete interventions: modulate the model's plasticity, retune the objective function, and measure the result through both behavioral and neural read-outs. The loop from theorem to therapy is short.
-        </p>
-
-        <h2>The view from here</h2>
-
-        <p>
-            Kolmogorov Theory is a research program, not a finished theory. Its definition is narrow enough to refute (the thermostat passes; a Putnam-style &ldquo;rock that implements every program&rdquo; does not) and broad enough to span thermostats, bacteria, cortices, and Transformers. The bet is that the same three boxes&mdash;ME, OF, PE&mdash;and the same loop will continue to clarify problems across cognitive science, AI, and clinical neuropsychiatry, in the way that &ldquo;force = mass times acceleration&rdquo; once organized mechanics.
+            <strong>Psychedelics as plasticity windows.</strong> In the acute phase psychedelics flatten the dynamical landscape and raise the algorithmic complexity of cortical activity, observed as higher Lempel&ndash;Ziv complexity in EEG and as a higher Ising temperature in fMRI. In terms of the agent, the model becomes temporarily less compressive and more open to revision, a desirable state when the existing model is the problem.
         </p>
 
         <p>
-            Readers who want the formal version can start with the mathematical foundations (BCOM Working Paper WP0062) and the algorithmic regulator theorem (P13). The full state-of-the-art review is WP0061. The pedagogical bridge from the classical Good Regulator to the algorithmic agent is WP0011.
+            <strong>LLMs and AI safety.</strong> A foundation model alone has no OF and no PE, so the framework moves the safety question from the model to the systems built around it. In place of asking whether the model is sentient, it asks which closed-loop systems containing the model are genuine agents, and what objective functions they optimize once the loop is closed.
+        </p>
+
+        <p>
+            <strong>From principle to clinic.</strong> EEG-guided art therapy and stimulation protocols based on neurotwins, personalized computational models of a patient's brain, turn the framework into concrete interventions. They modulate the plasticity of the model, retune the objective function, and measure the result through behavioral and neural read-outs.
+        </p>
+
+        <h2>KT is a research program</h2>
+
+        <p>
+            Kolmogorov Theory is a research program and not yet a finished theory. Its definition of an agent is narrow enough to be refuted (the thermostat passes; a Putnam-style &ldquo;rock that implements every program&rdquo; does not) and broad enough to span thermostats, bacteria, cortices, and Transformers. The bet is that the same three boxes (ME, OF, PE) and the same loop will continue to clarify problems across cognitive science, AI, and clinical neuropsychiatry, as &ldquo;force equals mass times acceleration&rdquo; once organized mechanics.
+        </p>
+
+        <p>
+            Readers who want the formal version can start with the two regulator papers, <a href="https://doi.org/10.3390/e28030257">The Algorithmic Regulator</a> and <a href="https://doi.org/10.3390/e28111182">The Good Algorithmic Regulator Theorem</a>, and with <a href="https://doi.org/10.5281/zenodo.22033426"><em>Pattern, Persist!</em></a>, the account of agency that starts from the persistence of a pattern. The papers of the program are listed with summaries on the <a href="https://www.giulioruffini.com/kt/">Kolmogorov Theory page</a> of this site.
         </p>
 
         <div class="references">
             <h3>Further reading</h3>
-            <p>Solomonoff, R. J. (1964). &ldquo;A formal theory of inductive inference.&rdquo; <em>Information and Control</em>.</p>
-            <p>Kolmogorov, A. N. (1965). &ldquo;Three approaches to the quantitative definition of information.&rdquo;</p>
-            <p>Conant, R. C., &amp; Ashby, W. R. (1970). &ldquo;Every good regulator of a system must be a model of that system.&rdquo; <em>International Journal of Systems Science</em>.</p>
-            <p>Varela, F. J. (1996). &ldquo;Neurophenomenology: a methodological remedy for the hard problem.&rdquo; <em>Journal of Consciousness Studies</em>. (First-person science).</p>
-            <p>Ruffini, G. (2017). &ldquo;An algorithmic information theory of consciousness.&rdquo; <em>Neuroscience of Consciousness</em>.</p>
-            <p>Ruffini, G., &amp; Lopez-Sola, E. (2022). &ldquo;AIT foundations of structured experience.&rdquo; (P5).</p>
-            <p>Ruffini, G., Castaldo, F., et&nbsp;al. (2024). &ldquo;The algorithmic agent perspective and computational neuropsychiatry.&rdquo; <em>Entropy</em>. (P10).</p>
-            <p>Ruffini, G., Castaldo, F., &amp; Vohryzek, J. (2025). &ldquo;Structured dynamics in the algorithmic agent.&rdquo; (P7).</p>
-            <p>Ruffini, G. (2026). &ldquo;The Good Algorithmic Regulator.&rdquo; (P13).</p>
-            <p>Ruffini, G. with Klaude (2026). &ldquo;Mathematical foundations of the algorithmic agent (v2).&rdquo; BCOM Working Paper WP0062.</p>
-            <p>Chalmers, D. (2023). &ldquo;Could a large language model be conscious?&rdquo;</p>
+            <p>Solomonoff, R. J. (1964). &ldquo;<a href="https://doi.org/10.1016/S0019-9958(64)90223-2">A formal theory of inductive inference. Part I</a>.&rdquo; <em>Information and Control</em> 7(1), 1&ndash;22.</p>
+            <p>Kolmogorov, A. N. (1965). &ldquo;Three approaches to the quantitative definition of information.&rdquo; <em>Problems of Information Transmission</em> 1(1), 1&ndash;7.</p>
+            <p>Conant, R. C., &amp; Ashby, W. R. (1970). &ldquo;<a href="https://doi.org/10.1080/00207727008920220">Every good regulator of a system must be a model of that system</a>.&rdquo; <em>International Journal of Systems Science</em> 1(2), 89&ndash;97.</p>
+            <p>Varela, F. J. (1996). &ldquo;Neurophenomenology: a methodological remedy for the hard problem.&rdquo; <em>Journal of Consciousness Studies</em> 3(4), 330&ndash;349.</p>
+            <p>Ruffini, G. (2017). &ldquo;<a href="https://doi.org/10.1093/nc/nix019">An algorithmic information theory of consciousness</a>.&rdquo; <em>Neuroscience of Consciousness</em> 2017(1), nix019.</p>
+            <p>Ruffini, G., &amp; Lopez-Sola, E. (2022). &ldquo;<a href="https://doi.org/10.1142/S2705078522500047">AIT foundations of structured experience</a>.&rdquo; <em>Journal of Artificial Intelligence and Consciousness</em> 9(2), 153&ndash;191.</p>
+            <p>Ruffini, G., et&nbsp;al. (2023). &ldquo;<a href="https://doi.org/10.1371/journal.pcbi.1010811">LSD-induced increase of Ising temperature and algorithmic complexity of brain dynamics</a>.&rdquo; <em>PLOS Computational Biology</em> 19(2), e1010811.</p>
+            <p>Del&eacute;tang, G., et&nbsp;al. (2023). &ldquo;<a href="https://arxiv.org/abs/2309.10668">Language modeling is compression</a>.&rdquo; arXiv:2309.10668.</p>
+            <p>Chalmers, D. (2023). &ldquo;<a href="https://arxiv.org/abs/2303.07103">Could a large language model be conscious?</a>&rdquo; <em>Boston Review</em>; arXiv:2303.07103.</p>
+            <p>Ruffini, G., Lopez-Sola, E., Vohryzek, J., &amp; Sanchez-Todo, R. (2024). &ldquo;<a href="https://doi.org/10.3390/e26010090">Neural geometrodynamics, complexity, and plasticity: a psychedelics perspective</a>.&rdquo; <em>Entropy</em> 26(1), 90.</p>
+            <p>Ruffini, G., Castaldo, F., Lopez-Sola, E., Sanchez-Todo, R., &amp; Vohryzek, J. (2024). &ldquo;<a href="https://doi.org/10.3390/e26110953">The algorithmic agent perspective and computational neuropsychiatry: from etiology to advanced therapy in major depressive disorder</a>.&rdquo; <em>Entropy</em> 26(11), 953.</p>
+            <p>Ruffini, G., Castaldo, F., &amp; Vohryzek, J. (2025). &ldquo;<a href="https://doi.org/10.3390/e27010090">Structured dynamics in the algorithmic agent</a>.&rdquo; <em>Entropy</em> 27(1), 90.</p>
+            <p>Ruffini, G. (2026). &ldquo;<a href="https://doi.org/10.3390/e28030257">The algorithmic regulator</a>.&rdquo; <em>Entropy</em> 28(3), 257.</p>
+            <p>Ruffini, G., &amp; Castaldo, F. (2026). &ldquo;<a href="https://doi.org/10.3390/e28101090">From &lsquo;More Is Different&rsquo; to algorithmic emergence: regularity, compression, and the limits of discovery</a>.&rdquo; <em>Entropy</em> 28(10), 1090.</p>
+            <p>Ruffini, G. (2026). &ldquo;<a href="https://doi.org/10.3390/e28111182">The Good Algorithmic Regulator Theorem: model it, transmit it, or leave it in the world</a>.&rdquo; <em>Entropy</em> 28(11), 1182.</p>
+            <p>Ruffini, G., &amp; Castaldo, F. (2026). &ldquo;<a href="https://doi.org/10.5281/zenodo.22033426">Pattern, Persist! Algorithmic persistence, telehomeostatic closure, and the graded architecture of agency</a>.&rdquo; Zenodo, doi:10.5281/zenodo.22033426.</p>
+            <p>Ruffini, G. (2026). &ldquo;<a href="https://doi.org/10.5281/zenodo.24280672">What must a brain simulation retain to preserve experience?</a>&rdquo; Zenodo, doi:10.5281/zenodo.24280672.</p>
         </div>
 
     </article>
