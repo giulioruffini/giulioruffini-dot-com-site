@@ -2,6 +2,10 @@
 
 Newest run first. Each entry gives the date, what was added or changed, what was excluded and why, and what is pending.
 
+## 2026-12-18 (first test run of the scheduled task, not published)
+
+The run read Calliope, the Paper Fox tracker and the bioRxiv tool, prepared both held-back items (the JAMA Network Open ADHD trial in All Publications and News; WP0184 version 0.5.2) and built the site, but GitHub refused the push with 403: the Claude GitHub App has no access to this repository. OpenAlex and the bioRxiv API were unreachable from the cloud environment; the bioRxiv tool covered the 11 listed preprints. Nothing reached main, so the next run finds the same two items.
+
 ## 2026-12-18 (baseline, set up by hand)
 
 `seen.json` records the 60 public Calliope records with Ruffini among the authors as of today, the Paper Fox rows with Ruffini among the authors, and the OpenAlex works since 2025-11-13. Two items were left out of the baseline on purpose, so that the first scheduled run has real work: the JAMA Network Open paper on home-based tDCS in children and adolescents with ADHD (10.1001/jamanetworkopen.2026.46972, in Paper Fox, missing from the site) and version 0.5.2 of WP0184 (the site states 0.5.1).

@@ -17,7 +17,7 @@ A cloud scheduled task on Giulio's Claude account, "giulioruffini.com weekly upd
 
 1. Start from the current main on a new branch: `git fetch origin && git checkout -B claude/site-update-<YYYY-MM-DD> origin/main`.
 2. Fetch the sources into files. The Calliope results are too large to read whole; save each one to a file (the tool result is written to disk when it exceeds the limit, otherwise write it yourself) and pass the paths to the script. Download the Paper Fox tracker with the Drive tool `download_file_content` and save the `.xlsx`.
-3. Run `python3 scripts/site_update_check.py --calliope <file> --zenodo <file> --paperfox <file.xlsx> --openalex 60 --preprints`. If a network request fails, the report names its URL; fetch it with WebFetch or with the bioRxiv and PubMed tools instead.
+3. Run `python3 scripts/site_update_check.py --calliope <file> --zenodo <file> --paperfox <file.xlsx> --openalex 60 --preprints`. If a network request fails, the report names its URL; fetch it with WebFetch or with the bioRxiv and PubMed tools instead. The cloud environment blocks api.openalex.org and api.biorxiv.org (first run, 2026-12-18): check each listed preprint with the bioRxiv tool `get_preprint`, and in place of OpenAlex search PubMed with `search_articles` for `Ruffini G[Author]` restricted to the last 60 days, then compare the DOIs with the site.
 4. Decide each item by the rules below and edit the pages.
 5. Run `npm ci` and `npm run build`; the build must pass. Confirm each new entry in `dist/client/<route>/index.html` with Python or `grep -a` (BSD grep treats the prerendered HTML as binary and prints nothing).
 6. Run the script again with `--update`.
