@@ -1,5 +1,6 @@
 # TODO — giulioruffini.com
 
+- [ ] Giulio: give the Claude GitHub App access to giulioruffini-dot-com-site (github.com/apps/claude/installations/select_target), so that the weekly job can push; then run the task once from claude.ai/code/routines and check that the JAMA ADHD trial and WP0184 v0.5.2 go live
 - [ ] decide with Giulio which github.io collaboration pages (Liquid-I meetings and docs, Trigon, Rosetta syllabus) must be private; they are readable in the public repository today, so encrypt them (StatiCrypt) or move them
 - [ ] point the Calliope records and WP folders of the blog essays that moved from github.io at their www.giulioruffini.com/blogs addresses (old links forward meanwhile)
 - [ ] when a blog WP from WP0261 to WP0275 is next versioned in Calliope, rebuild its page copy, main.md and PDF from the live page so the deposit carries the Related essays links of November 23 and December 4; strip the two GoatCounter script tags from the copy (live pages carry them since November 26)
