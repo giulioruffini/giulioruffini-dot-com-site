@@ -10,6 +10,12 @@ export const Route = createFileRoute('/')({
 const news = [
   {
     date: 'December 2026',
+    title: 'The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation (Ruffini, Salvador, Mercadal, de Palma Aristides, Castaldo, Canals, Mirasso), version 0.14.0',
+    href: 'https://doi.org/10.5281/zenodo.21009618',
+    links: [{ label: 'Code', href: 'https://github.com/giulioruffini/TI-demodulation-paper' }, { label: 'Interactive essay', href: '/blogs/the-beat-between-two-currents-blog.html' }],
+  },
+  {
+    date: 'December 2026',
     title: 'New preprint: Nonlinear frequency mixing as a mechanism for the generation of infra-slow oscillations in coupled neural mass models (Just, Mercadal, Ruffini)',
     href: 'https://doi.org/10.64898/2026.12.02.770783',
     links: [],
@@ -25,12 +31,6 @@ const news = [
     title: 'New preprint: Frequency-selective responses to temporal interference stimulation in hippocampal neurons (Aristides, Gollo, Castaldo, Ruffini, Canals, Mirasso)',
     href: 'https://doi.org/10.64898/2026.11.24.768895',
     links: [],
-  },
-  {
-    date: 'November 2026',
-    title: 'The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation (Ruffini, Salvador, Mercadal, de Palma Aristides, Castaldo, Grossman, Canals, Mirasso), version 0.13.0',
-    href: 'https://doi.org/10.5281/zenodo.21009618',
-    links: [{ label: 'Code', href: 'https://github.com/giulioruffini/TI-demodulation-paper' }],
   },
   {
     date: 'November 2026',

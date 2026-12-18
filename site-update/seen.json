@@ -368,14 +368,14 @@
    "category": "working_paper",
    "code_repo_url": "https://github.com/giulioruffini/TI-demodulation-paper",
    "concept_doi": "10.5281/zenodo.21009618",
-   "current_doi": "10.5281/zenodo.24145177",
+   "current_doi": "10.5281/zenodo.25395408",
    "current_venue": null,
    "kind": "paper",
    "preprint_url": "https://doi.org/10.5281/zenodo.21009618",
    "publication_url": null,
    "title": "The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation",
-   "version": "v0.13.0",
-   "version_doi": "10.5281/zenodo.24145177"
+   "version": "v0.14.0",
+   "version_doi": "10.5281/zenodo.25395408"
   },
   "WP0191": {
    "category": "working_paper",
@@ -779,6 +779,19 @@
    "title": "The Agents That Attacked Hugging Face Behaved Like Us",
    "version": "v1.0.0",
    "version_doi": "10.5281/zenodo.24831459"
+  },
+  "WP0289": {
+   "category": "working_paper",
+   "code_repo_url": null,
+   "concept_doi": "10.5281/zenodo.25395028",
+   "current_doi": "10.5281/zenodo.25395029",
+   "current_venue": null,
+   "kind": "blog",
+   "preprint_url": null,
+   "publication_url": null,
+   "title": "The Beat Between Two Currents",
+   "version": "v1.0.0",
+   "version_doi": "10.5281/zenodo.25395029"
   }
  },
  "dois": [

@@ -2,6 +2,10 @@
 
 Newest run first. Each entry gives the date, what was added or changed, what was excluded and why, and what is pending.
 
+## 2026-12-18 (local publication)
+
+The [December preprint of WP0185](https://doi.org/10.5281/zenodo.25395408) includes the supplement. News and the two research lists now show version 0.14.0 with seven authors. The concept DOI resolves to this version. The [interactive essay](https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html) links to the specific version and its [own print edition](https://doi.org/10.5281/zenodo.25395029). These updates affect only WP0185 and WP0289.
+
 ## 2026-12-18 (first test run of the scheduled task, not published)
 
 The run read Calliope, the Paper Fox tracker and the bioRxiv tool, prepared both held-back items (the JAMA Network Open ADHD trial in All Publications and News; WP0184 version 0.5.2) and built the site, but GitHub refused the push with 403: the Claude GitHub App has no access to this repository. OpenAlex and the bioRxiv API were unreachable from the cloud environment; the bioRxiv tool covered the 11 listed preprints. Nothing reached main, so the next run finds the same two items.
