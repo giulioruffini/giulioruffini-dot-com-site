@@ -1,6 +1,8 @@
 # TODO — giulioruffini.com
 
 - [ ] Giulio: give the Claude GitHub App access to giulioruffini-dot-com-site (github.com/apps/claude/installations/select_target), so that the weekly job can push; then run the task once from claude.ai/code/routines and check that the JAMA ADHD trial and WP0184 v0.5.2 go live
+- [ ] Giulio: say whether to publish the Daisyworld (Gaia) demo on this site at /gaia/ (staged and tested on the local branch gaia-demo, December 20); then list it on Writing and in News and make algodaisyworld.netlify.app forward to it
+- [ ] Giulio: choose among the improvements proposed on December 20: load the designed fonts (Cormorant Garamond and DM Sans; the build drops their import, so pages show Georgia and the system font) or remove them; a title and description for each page, a sitemap and robots.txt; a footer back to the site and share metadata on the 24 older essays; smaller hero and cartoon images; publication lists generated from one data file; a reading path at the top of /kt; a CV PDF; replace the outdated AGENTS.md
 - [ ] decide with Giulio which github.io collaboration pages (Liquid-I meetings and docs, Trigon, Rosetta syllabus) must be private; they are readable in the public repository today, so encrypt them (StatiCrypt) or move them
 - [ ] point the Calliope records and WP folders of the blog essays that moved from github.io at their www.giulioruffini.com/blogs addresses (old links forward meanwhile)
 - [ ] when a blog WP from WP0261 to WP0275 is next versioned in Calliope, rebuild its page copy, main.md and PDF from the live page so the deposit carries the Related essays links of November 23 and December 4; strip the two GoatCounter script tags from the copy (live pages carry them since November 26)
@@ -8,6 +10,7 @@
 - [ ] ask Ricard Solé where the cognitive-virus paper is under review; update its entries when it is published
 - [ ] publish the essay "The Second Promotion" (WP0283, internal draft of December 8) once Giulio releases it, with its related-essay links
 - [ ] optional: transfer the domain registration away from Netlify (support ticket for the authorization code; re-enter the same DNS records at the new registrar)
+- [x] December 20: the cartoon at the foot of /kt is shown in black and white on a black ground, at Giulio's request (white-ground versions shown to him)
 - [x] December 20: /kt lists the Kolmogorov Theory papers newest first, at Giulio's request; the weekly job adds new entries at the top (site-update/README.md)
 - [x] Link the December WP0185 preprint from WP0289 and update the author list, version and summary on the research pages and in News.
 - [x] Add WP0289, The Beat Between Two Currents, to Writing, link it from the two research pages and three related essays, and check the interactive and print editions.
