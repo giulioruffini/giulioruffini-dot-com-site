@@ -41,23 +41,13 @@ export function ReferencePage({ slug }: { slug: string }) {
 
         {page.image && (
           <figure className="mt-16">
-            <div
-              className="relative overflow-hidden"
-              style={{ isolation: 'isolate', border: '1px solid rgba(68,115,251,0.25)' }}
-            >
+            <div className="overflow-hidden" style={{ border: '1px solid rgba(68,115,251,0.25)' }}>
+              {/* Black and white, inverted to a black ground; for a white ground drop invert(1). */}
               <img
                 src={page.image}
                 alt={page.imageCaption || page.title}
                 className="block w-full"
                 style={{ filter: 'grayscale(1) invert(1) contrast(1.05)' }}
-              />
-              <div
-                className="absolute inset-0 pointer-events-none"
-                style={{
-                  background: 'linear-gradient(135deg, var(--champagne) 0%, var(--lime) 100%)',
-                  mixBlendMode: 'color',
-                  opacity: 0.8,
-                }}
               />
             </div>
             {page.imageCaption && (
