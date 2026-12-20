@@ -8,6 +8,7 @@
 - [ ] ask Ricard Solé where the cognitive-virus paper is under review; update its entries when it is published
 - [ ] publish the essay "The Second Promotion" (WP0283, internal draft of December 8) once Giulio releases it, with its related-essay links
 - [ ] optional: transfer the domain registration away from Netlify (support ticket for the authorization code; re-enter the same DNS records at the new registrar)
+- [x] December 20: /kt lists the Kolmogorov Theory papers newest first, at Giulio's request; the weekly job adds new entries at the top (site-update/README.md)
 - [x] Link the December WP0185 preprint from WP0289 and update the author list, version and summary on the research pages and in News.
 - [x] Add WP0289, The Beat Between Two Currents, to Writing, link it from the two research pages and three related essays, and check the interactive and print editions.
 - [x] December 18: weekly update set up at Giulio's request: a cloud scheduled task checks Calliope, the Paper Fox research tracker, OpenAlex and bioRxiv every Monday at 08:07 and publishes what the site is missing (site-update/README.md, merge workflow .github/workflows/site-update-merge.yml)
