@@ -1,5 +1,3 @@
-import { allPages } from 'content-collections'
-
 const SITE = 'https://www.giulioruffini.com'
 const NAME = 'Giulio Ruffini'
 
@@ -7,6 +5,8 @@ const NAME = 'Giulio Ruffini'
 // A route's tags replace the root route's tags of the same name or property
 // (src/routes/__root.tsx holds the defaults, including the share image).
 // `path` is the address as GitHub Pages serves it, with its trailing slash.
+// Keep this module free of content imports: a route's `head` is part of the script every page
+// loads, so importing a content collection here would ship its whole text with the home page.
 export function pageHead({ title, description, path }: { title?: string; description: string; path: string }) {
   const full = title ? `${title} · ${NAME}` : NAME
   const url = SITE + path
@@ -22,10 +22,4 @@ export function pageHead({ title, description, path }: { title?: string; descrip
     ],
     links: [{ rel: 'canonical', href: url }],
   }
-}
-
-// The same for a reference page, from the title and subtitle in content/pages/<slug>.md.
-export function referenceHead(slug: string) {
-  const page = allPages.find((p) => p._meta.path === slug)
-  return pageHead({ title: page?.title, description: page?.subtitle ?? '', path: `/${slug}/` })
 }
