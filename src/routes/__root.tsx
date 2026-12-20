@@ -21,6 +21,11 @@ export const Route = createRootRoute({
       { name: 'twitter:description', content: 'Theoretical physicist and computational neuroscientist. Kolmogorov Theory, brain modeling, and neuromodulation.' },
       { name: 'twitter:image', content: 'https://www.giulioruffini.com/og.jpg' },
     ],
+    // The two font files every page needs, fetched early so that text does not change face after it appears.
+    links: [
+      { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/dm-sans-latin.woff2', crossOrigin: 'anonymous' },
+      { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/cormorant-garamond-latin.woff2', crossOrigin: 'anonymous' },
+    ],
   }),
   shellComponent: RootDocument,
 })
