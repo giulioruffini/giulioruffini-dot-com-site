@@ -389,3 +389,94 @@
   padding: 0.1rem 0.35rem;
   border-radius: 0.25rem;
 }
+
+/* Search box and filters of All Publications (src/components/PublicationFilter.tsx) */
+.pub-filter {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0.25rem;
+  font-family: 'DM Sans', sans-serif;
+}
+.pub-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+.pub-filter input[type='search'],
+.pub-filter select {
+  color-scheme: dark;
+  background: rgba(13, 21, 51, 0.5);
+  border: 1px solid rgba(68, 115, 251, 0.25);
+  border-radius: 0;
+  color: var(--paper);
+  font: inherit;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  padding: 0.55rem 0.8rem;
+}
+.pub-filter input[type='search'] {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+.pub-filter select {
+  /* Safari draws a native menu at its own height; draw the box here so that it matches the search box. */
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 2.1rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%238893b0' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+}
+.pub-filter input[type='search']::placeholder {
+  color: var(--smoke);
+}
+.pub-chip {
+  border: 1px solid rgba(138, 148, 166, 0.25);
+  background: transparent;
+  color: var(--ash);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+.pub-chip:hover {
+  color: var(--paper);
+  border-color: rgba(68, 115, 251, 0.55);
+}
+.pub-chip[aria-pressed='true'] {
+  color: var(--paper);
+  border-color: var(--champagne);
+  background: rgba(68, 115, 251, 0.16);
+}
+.pub-filter input:focus-visible,
+.pub-filter select:focus-visible,
+.pub-filter button:focus-visible {
+  outline: 2px solid var(--champagne-light);
+  outline-offset: 2px;
+}
+.pub-filter :disabled {
+  cursor: default;
+}
+.prose-article .pub-count {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--smoke);
+}
+.pub-clear {
+  margin-left: 0.9rem;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid rgba(68, 115, 251, 0.35);
+  color: var(--champagne);
+  font: inherit;
+  padding: 0;
+  cursor: pointer;
+}
+.pub-clear:hover {
+  color: var(--champagne-light);
+  border-color: var(--champagne-light);
+}

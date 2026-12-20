@@ -1,18 +1,39 @@
+import { useMemo, useRef } from 'react'
 import { marked } from 'marked'
 import { allPages } from 'content-collections'
+import publicationData from '../../content/publications.json'
+import { PublicationFilter } from '@/components/PublicationFilter'
+import { MARKER, entriesOf, listMarkdown, withPublications, type Publication } from '@/lib/publications'
+
+// One record per paper; the three pages take their lists from it (src/lib/publications.ts).
+const publications = publicationData as Publication[]
 
 export function ReferencePage({ slug }: { slug: string }) {
   const page = allPages.find((p) => p._meta.path === slug)
+  const listRef = useRef<HTMLDivElement>(null)
 
-  if (!page) {
+  // All Publications is written in two parts, the page's own text and the list, so that the
+  // search box and the filters can stand between them. The other pages are one piece.
+  const filterable = slug === 'stimulation' && !!page?.content.includes(MARKER)
+  const entries = useMemo(() => (filterable ? entriesOf(publications, 'publications') : []), [filterable])
+  const parts = useMemo(() => {
+    if (!page) return null
+    if (!filterable) return { html: marked(withPublications(page.content, publications, slug)) as string }
+    const [before, after = ''] = page.content.split(MARKER)
+    return {
+      html: marked(before) as string,
+      list: marked(listMarkdown(entries)) as string,
+      after: after.trim() ? (marked(after) as string) : '',
+    }
+  }, [page, filterable, entries, slug])
+
+  if (!page || !parts) {
     return (
       <div className="min-h-screen pt-32 px-8 text-center" style={{ color: 'var(--paper)' }}>
         <p className="font-display text-3xl font-light">Page not found</p>
       </div>
     )
   }
-
-  const html = marked(page.content) as string
 
   return (
     <div className="min-h-screen pt-32 pb-24 px-8">
@@ -33,11 +54,20 @@ export function ReferencePage({ slug }: { slug: string }) {
             {page.subtitle}
           </p>
         )}
-        <div
-          className="prose-article"
-          style={{ color: 'var(--ash)', lineHeight: '1.8', fontSize: '1.0625rem' }}
-          dangerouslySetInnerHTML={{ __html: html }}
-        />
+        {parts.list === undefined ? (
+          <div
+            className="prose-article"
+            style={{ color: 'var(--ash)', lineHeight: '1.8', fontSize: '1.0625rem' }}
+            dangerouslySetInnerHTML={{ __html: parts.html }}
+          />
+        ) : (
+          <div className="prose-article" style={{ color: 'var(--ash)', lineHeight: '1.8', fontSize: '1.0625rem' }}>
+            <div dangerouslySetInnerHTML={{ __html: parts.html }} />
+            <PublicationFilter entries={entries} listRef={listRef} />
+            <div ref={listRef} dangerouslySetInnerHTML={{ __html: parts.list }} />
+            {parts.after && <div dangerouslySetInnerHTML={{ __html: parts.after }} />}
+          </div>
+        )}
 
         {page.image && (
           <figure className="mt-16">

@@ -1,0 +1,2780 @@
+[
+  {
+    "id": "2026-higher-signal-diversity-network-dysregulation-increased",
+    "year": 2026,
+    "title": "Higher signal diversity, network dysregulation, and increased well-being under DMT administration: An EEG study",
+    "link": "https://doi.org/10.1016/j.brainres.2026.150530",
+    "venue": "Brain Research 1892, 150530, December 2026",
+    "summary": "EEG from 13 participants under intravenous DMT versus placebo. DMT reduced broadband symbolic-mutual-information connectivity, segregation, and efficiency, most in alpha and beta over posterior and frontoparietal regions; Higuchi fractal dimension and permutation entropy rose in beta and gamma, fell in delta, theta, and alpha, and tracked subjective intensity, as did the beta-to-alpha ratio and frontal alpha asymmetry.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2026-paradoxical-inhibition-autonomic-output-following-cortical",
+    "year": 2026,
+    "title": "Paradoxical inhibition of autonomic output following cortical suppression: When inhibiting an inhibitor results in more (not less) inhibition",
+    "link": "https://doi.org/10.1016/j.neuropsychologia.2026.109519",
+    "venue": "Neuropsychologia 230, 109519, September 2026",
+    "summary": "Optimized inhibitory multichannel tDCS over the right ventrolateral prefrontal cortex strengthened, rather than weakened, the suppression of autonomic skin conductance responses in people with signs of cortical hyperexcitability (Joshi et al., 2024). The paper reads this paradox through precision predictive coding, cortical gain control, and inhibition-stabilized network models, arguing that suppressed excitatory drive can trigger a stabilizing inhibitory response.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2026-variational-autoencoder-explainable-seizure-onset-phases",
+    "year": 2026,
+    "title": "Variational autoencoder for explainable seizure onset phases detection",
+    "link": "https://doi.org/10.1088/1741-2552/ae7d56",
+    "venue": "Journal of Neural Engineering 23, 046004, August 2026",
+    "summary": "A one-dimensional variational autoencoder encodes 2-second SEEG segments into a 60-dimensional latent space and classifies them as interictal, ictal, or low-voltage fast activity, yielding per-channel onset markers at 0.5 s resolution. Trained and cross-validated on 37 patients with manual annotations, it reaches an ictal recall of 0.84 (0.91 on seizure-onset-zone channels) and detects seizures with 99.1% recall at 1% false positives; the latent dimensions track amplitude, band power, and spectral flatness.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2026-optimized-multichannel-4-ma-vs-conventional",
+    "year": 2026,
+    "title": "Optimized multichannel 4 mA vs conventional transcranial direct current stimulation for major depressive disorder: A randomized sham-controlled trial",
+    "link": "https://doi.org/10.1038/s41380-026-03560-0",
+    "venue": "Molecular Psychiatry 31, 4632–4644, August 2026",
+    "links": [
+      { "label": "medRxiv", "url": "https://www.medrxiv.org/content/10.1101/2025.02.12.25322157v2" }
+    ],
+    "summary": "Seventy-one patients with unipolar depression were randomized to computationally optimized multichannel tDCS (seven small electrodes, about 4 mA total), conventional 2 mA tDCS, or sham. Both active arms reduced depressive symptoms relative to sham; the multichannel protocol acted earlier and more strongly, with response rates of 75%, 45%, and 20%, and also improved cognitive control and depression-related connectivity markers.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2026-cross-frequency-coupling-neural-substrate-prediction",
+    "year": 2026,
+    "title": "Cross-Frequency Coupling as a Neural Substrate for Prediction Error Evaluation: A Laminar Neural Mass Modeling Approach",
+    "link": "https://doi.org/10.1162/neco.a.1537",
+    "venue": "Neural Computation 38, 1299–1343, July 2026",
+    "links": [
+      { "label": "bioRxiv", "url": "https://www.biorxiv.org/content/10.1101/2025.03.19.644090v3" }
+    ],
+    "summary": "Predictive coding frameworks suggest that neural computations rely on hierarchical error minimization, where sensory signals are evaluated against internal model predictions. The paper proposes laminar cross-frequency coupling in the LaNMM as the circuit mechanism that evaluates prediction error, and applies it to Alzheimer's disease and psychedelics.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2026-restoring-oscillatory-dynamics-alzheimer-s-disease",
+    "year": 2026,
+    "title": "Restoring oscillatory dynamics in Alzheimer's disease: A laminar whole-brain model of serotonergic psychedelic effects",
+    "link": "https://doi.org/10.1162/netn.a.540",
+    "venue": "Network Neuroscience 10, 303–328, June 2026",
+    "links": [
+      { "label": "bioRxiv", "url": "https://www.biorxiv.org/content/10.1101/2024.12.15.628565v4" }
+    ],
+    "summary": "Personalized laminar whole-brain models of 30 patients with mild to moderate Alzheimer's disease simulate serotonin 2A receptor activation by raising the excitability of layer 5 pyramidal neurons. The models reproduce the alpha suppression and gamma enhancement seen under psychedelics, the shifts track the regional 5-HT2A receptor density, and simulated EEG complexity and entropy increase.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2026-low-intensity-transcranial-electric-stimulation-safety",
+    "year": 2026,
+    "title": "Low intensity transcranial electric stimulation: Safety, ethical, legal regulatory and application guidelines (2017–2025: An update)",
+    "link": "https://doi.org/10.1016/j.clinph.2025.2111436",
+    "venue": "Clinical Neurophysiology 184, 2111436, April 2026; endorsed by ESBS and IFCN",
+    "summary": "Updated guideline on low-intensity tES (tDCS, otDCS, tACS, tRNS, tTIS) summarizing safety data from 2017 to 2025. Across more than 300,000 sessions in healthy participants and clinical populations no tES-related serious adverse event has been reported; moderate events are rare and tied to specific applications, and mild transient sensations are common.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2026-emergence-multifrequency-activity-laminar-neural-mass",
+    "year": 2026,
+    "title": "Emergence of multifrequency activity in a laminar neural mass model",
+    "link": "https://doi.org/10.1371/journal.pcbi.1014022",
+    "venue": "PLoS Computational Biology 22, e1014022, April 2026",
+    "summary": "A dynamical-systems analysis of the laminar neural mass model. Bifurcation analysis and simulation show periodic, quasiperiodic, and chaotic regimes and the emergence of delta–gamma, theta–gamma, and alpha–gamma coupling; Alzheimer's-like parameter changes impair the multifrequency activity, and the dynamics persist when two masses are coupled.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2026-fast-interneuron-dysfunction-laminar-neural-mass",
+    "year": 2026,
+    "title": "Fast Interneuron Dysfunction in Laminar Neural Mass Model Reproduces Alzheimer's Oscillatory Biomarkers",
+    "link": "https://doi.org/10.1002/hbm.70428",
+    "venue": "Human Brain Mapping 47, e70428, January 2026",
+    "links": [
+      { "label": "bioRxiv", "url": "https://www.biorxiv.org/content/10.1101/2025.03.26.645407v1" }
+    ],
+    "summary": "Simulated fast (PV+) interneuron dysfunction followed by pyramidal cell loss in the LaNMM reproduces the biphasic M/EEG trajectory of Alzheimer's disease: early hyperexcitability with increased gamma and alpha power, then slowing and reduced power as the disease progresses.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2026-rosetta-stone-neural-mass-models",
+    "year": 2026,
+    "title": "The Rosetta Stone of Neural Mass Models",
+    "link": "https://doi.org/10.1016/j.physrep.2026.05.004",
+    "venue": "Physics Reports 1189, 1–49, September 2026",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2512.10982" },
+      { "label": "Interactive companion site", "url": "https://bcom-foundation.github.io/bcom-rosetta-stone-web/" }
+    ],
+    "summary": "A unifying ladder of neural mass models — from the harmonic and Stuart–Landau oscillators through Wilson–Cowan and Jansen–Rit to the exact mean-field Montbrió–Pazó–Roxin model — written in a single push–pull notation in which stimulation, pharmacology, and coupling all enter as forcing terms on the same underlying oscillator, turning model choice for tES studies into a principled design decision.",
+    "pages": ["publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2026-cortical-column-tuned-receiver-network-mechanism",
+    "year": 2026,
+    "title": "The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation",
+    "link": "https://doi.org/10.5281/zenodo.21009618",
+    "venue": "Zenodo, version 0.14.0, December 2026; Ruffini, Salvador, Mercadal, de Palma Aristides, Castaldo, Canals, Mirasso",
+    "links": [
+      { "label": "Code", "url": "https://github.com/giulioruffini/TI-demodulation-paper" }
+    ],
+    "summary": "Two electric fields at nearby frequencies beat together, yet their sum has no spectral line at the beat frequency. In the models, a nonlinear neuronal response generates a signal at that frequency and a steady shift. At the reference operating point of the Jansen–Rit model, 0.1–0.3 mV of membrane polarization per carrier produces sources about 2–5% as strong as those from direct stimulation at the same polarization. In one head model, changing the current split rescales the quadratic beat map and moves the hippocampal centroids of the envelope and mean-square maps in opposite directions. The membrane response to kilohertz fields remains uncalibrated. [Interactive essay](/blogs/the-beat-between-two-currents-blog.html).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2026-nonlinear-frequency-mixing-mechanism-generation-infra",
+    "year": 2026,
+    "title": "Nonlinear frequency mixing as a mechanism for the generation of infra-slow oscillations in coupled neural mass models",
+    "link": "https://doi.org/10.64898/2026.12.02.770783",
+    "venue": "bioRxiv, December 2026",
+    "summary": "The static sigmoidal firing-rate function of rate-based neural mass models acts as a continuous-time frequency mixer. When fast carriers from different nodes reach the same sigmoid, intermodulation generates components at all integer combinations of their frequencies, and carriers less than 0.1 Hz apart yield difference tones in the infra-slow band, provided the operating point lies away from the sigmoid's inflection point. The spectrum is derived analytically and validated by simulated BOLD signals in alpha-band Jansen–Rit architectures of increasing size: a forced column, two coupled columns, and a 74-node whole-brain network. The mechanism needs no conduction delays, noise, or proximity to a bifurcation, only spectrally close carriers that do not fully synchronize.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2026-generation-transmission-infraslow-fluctuations-shape-bold",
+    "year": 2026,
+    "title": "Generation and transmission of infraslow fluctuations shape BOLD connectivity in whole-brain models",
+    "link": "https://doi.org/10.5281/zenodo.24141602",
+    "venue": "Zenodo, version 0.5.1, December 2026; Ruffini, Castaldo, Páscoa dos Santos, Mercadal",
+    "links": [
+      { "label": "Code", "url": "https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity" }
+    ],
+    "summary": "Eighty-two pyramidal–interneuron gamma (PING) masses coupled through the MICA-MICs connectome were fitted to resting functional connectivity (FC) in a self-sustaining and a damped gamma regime. The curvature of the firing-rate sigmoid mixes gamma rhythms into infraslow fluctuations (0.01–0.10 Hz), and perturbation theory predicts the 12° rotation of the leading FC eigenvector produced by two tones applied to both thalami. Fast input shared by the thalami sustains most of the BOLD power in the infraslow band in both regimes and, through quadratic mixing in similarly wired cortical regions, favors homotopic BOLD connectivity; rewiring one hemisphere weakens that preference. Modeled tDCS of one frontal region always raised its mean firing, while its effect on infraslow firing-rate power reversed sign with tonic input, so the same depolarization could raise or lower the target's mean FC depending on baseline state.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2026-frequency-selective-responses-temporal-interference-stimulat",
+    "year": 2026,
+    "title": "Frequency-Selective Responses to Temporal Interference Stimulation in Hippocampal Neurons",
+    "link": "https://doi.org/10.64898/2026.11.24.768895",
+    "venue": "bioRxiv, November 2026; Aristides, Gollo, Castaldo, Ruffini, Canals, Mirasso",
+    "summary": "Morphologically detailed, conductance-based models of hippocampal CA1 pyramidal neurons and four interneuron subtypes show that the gain applied to the envelope response, once nonlinear membrane dynamics have generated it, is band-pass: slow voltage-gated currents suppress low frequencies and produce a peak at the resonant frequency. Modulated stimulation outperforms an unmodulated carrier only when the envelope frequency matches the resonance of the relevant compartment near its firing threshold, an advantage that extends to carriers as low as 250 Hz; under distributed synaptic drive the advantage is lost while frequency selectivity persists. The optimal envelope frequency differs across compartments and cell types and should be matched to the resonance of the target neuron type.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2026-whole-brain-modeling-framework-tdcs-montage",
+    "year": 2026,
+    "title": "A whole-brain modeling framework for tDCS montage optimization in drug-resistant epilepsy",
+    "link": "https://doi.org/10.64898/2026.09.22.26363221",
+    "venue": "medRxiv, September 2026",
+    "summary": "A neurotwin pipeline for epilepsy tDCS that couples the biophysical head model of the induced field with a personalized whole-brain model of seizure dynamics constrained by structural connectivity and intracranial recordings. In 12 patients the network-informed and field-based optimizations produced different montages despite comparable inhibitory fields at the epileptogenic zone; the differences trace to a few propagation-zone and off-target parcels, often connectome hubs. In six treated patients the predicted spread reduction tracked clinical seizure-frequency change in the expected direction, not significantly; the hypothesis is under prospective test (NCT06334952).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2026-cyto7-open-vertex-level-cortical-type",
+    "year": 2026,
+    "title": "cyto7: an open, vertex-level cortical type atlas of the human cortex",
+    "link": "https://doi.org/10.64898/2026.10.01.755866",
+    "venue": "bioRxiv, October 2026",
+    "links": [
+      { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.23063166" }
+    ],
+    "summary": "The cerebral cortex is organized along a gradient of laminar complexity, indexed by the emergence and granularity of layer IV and by the size of layer III neuron somata; cortical types are the ordered categories along it, and the Structural Model uses them to predict laminar connectivity, plasticity, and disease vulnerability. Existing digital cortical-type maps assign one type per classical area and cannot represent a type boundary that runs through an area. cyto7 is an open, vertex-level, seven-type atlas delineated on the fsaverage surface following the García-Cabezas protocol and revised by the protocol's authors.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2026-one-function-many-programs-near-minimal",
+    "year": 2026,
+    "title": "One Function, Many Programs? Near-Minimal Descriptions and Computational Structure",
+    "link": "https://doi.org/10.5281/zenodo.24281535",
+    "venue": "Zenodo",
+    "summary": "Asks whether requiring short descriptions forces programs that compute the same function to share computational structure, and separates three questions: how many such programs exist, how much information reconstructs one from another, and which relations their executions share. For a total function whose shortest program has length k, the programs of length at most k + δ number at most 2<sup>δ</sup> times a fixed polynomial in k + δ + 2. If a sound, computably enumerable equivalence relation certifies that two near-shortest programs compute the same function, either can be reconstructed from the other with δ + O(log(k + δ + 2)) bits, partial functions included. These counts bound the number of structural classes without identifying them: minimal linear filters are structurally unique, whereas optimal multiplication chains can have different dependency graphs. Lean checks the finite counting and coding.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-physical-computation-finite-information-hypercomputation-rel",
+    "year": 2026,
+    "title": "Physical Computation and Finite Information: Hypercomputation, reliable access, and neural simulation",
+    "link": "https://doi.org/10.5281/zenodo.24281423",
+    "venue": "Zenodo",
+    "links": [
+      { "label": "Essay", "url": "/blogs/what-is-hypercomputation-blog.html" }
+    ],
+    "summary": "Reliable answers to a noncomputable task, obtained by effective processing at recognizable finite stages, require an unbounded supply of accessible algorithmic information: the finite answer tables of such a task have shortest descriptions of unbounded length, even when the table size is given. The paper bounds that complexity by the information needed to describe resources that reproduce the answers, which separates the information in an exact physical state, quantum states included, from the information that can be reliably extracted. Temporal proposals need access to a limit after infinitely many steps, which Lloyd's operation bound excludes at finite energy and duration within its counting model; relativistic proposals need an accounting of the entire contributing history. The account states what a claim that brains hypercompute would require of physics and keeps computability separate from the realization claims of biological naturalism.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-what-must-brain-simulation-retain-preserve",
+    "year": 2026,
+    "title": "What Must a Brain Simulation Retain to Preserve Experience?",
+    "link": "https://doi.org/10.5281/zenodo.24280672",
+    "venue": "Zenodo",
+    "links": [
+      { "label": "Code and checks", "url": "https://github.com/giulioruffini/WP0215-brain-simulation-preservation" },
+      { "label": "Essay", "url": "/blogs/what-a-brain-simulation-must-keep-blog.html" }
+    ],
+    "summary": "Asks which organization a brain emulator must share with a brain to share its experiential features. Under Kolmogorov Theory's experiential structural Platonism, systems share a feature exactly when they realize its constitutive mathematical organization, and the comparison is made through closed coarse-grainings. Deterministic systems that agree on declared content under every sequence of inputs and interventions share a minimal organization, unique up to relabeling, and approximately matched content can determine exact shared transitions. An agent that tracks world data generated by symmetries realizes an update monoid with a compressive group core, and a sufficiently accurate finite-state emulator must contain a group mapping onto that core. Internal reporting, the content-sensitive use of representations of earlier inputs or states, is proposed as central to human experience, so emulation aimed at human experience must begin by reconstructing that organization from first- and third-person measurements.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-kolmogorov-free-energy-data-compression-common",
+    "year": 2026,
+    "title": "From Kolmogorov to Free Energy: Data Compression as a Common Problem for AIT, MDL, Bayes, and the FEP",
+    "link": "https://doi.org/10.5281/zenodo.22084394",
+    "venue": "Zenodo",
+    "summary": "Organizes algorithmic information theory, minimum description length, Bayesian inference, and variational free energy around one question: how to construct a compressor for the observed data. AIT asks for the shortest program in a universal class; MDL restricts the admissible programs and selects by model-plus-residual codelength; Bayes replaces hard selection by a mixture of probabilistic compressors; variational free energy replaces exact mixture inference by optimization over a tractable distribution. With the latent variable indexing candidate compressors, a point-mass posterior recovers two-part MDL, the exact posterior recovers the Bayesian mixture code, and a restricted posterior gives its variational approximation.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-pattern-persist-algorithmic-persistence-telehomeostatic-clos",
+    "year": 2026,
+    "title": "Pattern, Persist! Algorithmic Persistence, Telehomeostatic Closure, and the Graded Architecture of Agency",
+    "link": "https://doi.org/10.5281/zenodo.22033426",
+    "venue": "Zenodo",
+    "summary": "Review article (with Francesca Castaldo) on the persistence-first account of agency: an observer identifies a pattern by the continued reuse of a compressed description, and a bounded pattern that stays identifiable must keep identity-relevant novelty from accumulating without bound. The Algorithmic Persistence Balance tracks that novelty across later self-code, model update, retained state, action, and the record left in the world; a bounded self-code cannot also be an indefinitely growing memory; a constructive counterexample shows that persistence need not produce a positive ART complexity gap. Telehomeostasis names the organization that closes these operations onto the pattern's own continuation, and agency is graded by mode, reach, model depth, explicitness, and internalization.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-what-flows-when-information-is-conserved",
+    "year": 2026,
+    "title": "What Flows When Information Is Conserved? Algorithmic Localization, Materialization, and Persistence",
+    "link": "https://doi.org/10.5281/zenodo.21976830",
+    "venue": "Zenodo",
+    "summary": "Closed computable reversible dynamics preserve the Kolmogorov complexity of a complete finite state up to a coding constant, while the description lengths of its parts can change. Introduces localization coordinates (the complexity private to each part and the mutual algorithmic information between them, summing to the joint complexity), separates profile-level dependence from a materialized common description that is recoverable from a subsystem, and shows that recurrent recoverability of an identity description lower-bounds persistence across time. The paper stops at this kinematic boundary; the regulation and persistence companions add the directed ledger and the agency synthesis.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-good-algorithmic-regulator-theorem-model-it",
+    "year": 2026,
+    "title": "The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World",
+    "link": "https://doi.org/10.3390/e28111182",
+    "venue": "Entropy 28, 1182, October 2026",
+    "links": [
+      { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21840363" },
+      { "label": "Preprints.org", "url": "https://doi.org/10.20944/preprints202609.1967.v1" }
+    ],
+    "summary": "Grounds the Algorithmic Regulator Theorem in a conservation statement: the complexity gap between the unregulated and the regulated world must be paid from four ledgers — model content shared by world and regulator, the realized action transcript, retained regulator memory, or a record left hidden in the world. \"Every good regulator is a model\" becomes one corner of a balance: a regulator can model it, transmit it, or leave it in the world.",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"],
+    "kt": {
+      "venue": "Entropy 28, 1182",
+      "summary": "Grounds the Algorithmic Regulator Theorem in a conservation statement: the complexity gap between the unregulated and the regulated world must be paid from four ledgers — model content shared by world and regulator, the realized action transcript, retained regulator memory, or a record left hidden in the world.  \"Every good regulator is a model\" becomes one corner of a balance: a regulator can model it, transmit it, or leave it in the world."
+    }
+  },
+  {
+    "id": "2026-formas-persistentes-de-pitagoras-la-teoria",
+    "year": 2026,
+    "title": "Formas persistentes: de Pitágoras a la Teoría de Kolmogorov",
+    "link": "https://doi.org/10.5281/zenodo.21326169",
+    "venue": "Zenodo",
+    "summary": "*(In Spanish.)* A structured framework for understanding mind, agency, and experience through algorithmic information theory, tracing the philosophical lineage from Pythagoras and Aristotle through Kant and Turing to Kolmogorov (KT-ESP).",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-structured-experience-algorithmic-agency",
+    "year": 2026,
+    "title": "From Structured Experience to Algorithmic Agency",
+    "link": "https://doi.org/10.5281/zenodo.21066312",
+    "venue": "Zenodo",
+    "summary": "Reads Kolmogorov Theory as the latest station of one long argument about persistent form — from Pythagoras and Plato, through Aristotle's *entelechy* and Kant, to Turing and Kolmogorov — tracing the path from structured experience to algorithmic agency.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-algorithmic-experiential-structural-platonism-philosophical",
+    "year": 2026,
+    "title": "Algorithmic Experiential Structural Platonism: The Philosophical Stance of Kolmogorov Theory",
+    "link": "https://doi.org/10.5281/zenodo.21008461",
+    "venue": "Zenodo",
+    "summary": "Sets out KT's philosophical stance — *Algorithmic Experiential Structural Platonism* (KT-ESP): experience is taken as ontologically primitive, with mathematics as the structural aspect of that same base.  Worlds are structured patterns on pure experience; agents are persistent, model-running programs with modeling, objective, and planning (M,O,P) modules whose structured experience carries agent-level valence.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-lean-4-formalization-kolmogorov-theory-kt",
+    "year": 2026,
+    "title": "A Lean 4 Formalization of Kolmogorov Theory (KT-LEAN)",
+    "link": "https://doi.org/10.5281/zenodo.21008868",
+    "venue": "Zenodo",
+    "summary": "Builds KTAIT, a Lean 4 + Mathlib formalization that machine-checks that the KT corollaries follow from an explicit AIT axiom layer, with the KT ontology typed so structural errors (e.g. comparing a whole pattern to its own part) cannot silently compile.  Classical AIT results are taken as a clearly delimited axiom layer; every KT corollary is then proved with no `sorry`, and a toy model witnesses that the axiom layer is jointly satisfiable. *(Collaboration open.)*",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-telehomeostasis-nicotine-parasitic-manipulation",
+    "year": 2026,
+    "title": "Telehomeostasis: Nicotine Parasitic Manipulation",
+    "link": "https://doi.org/10.5281/zenodo.21008620",
+    "venue": "Zenodo",
+    "summary": "Casts the tobacco plant's nicotine as a *telehomeostatic* manipulation factor in the KT sense: a single alkaloid that sustains the plant's persistence by remotely rewriting primate decision-making, achieving a \"triple lock\" on the agent's Objective Function, Modeling Engine, and Planning Engine.  Places nicotine on a continuum with classic parasitic manipulators (Toxoplasma, Ophiocordyceps) and traces the same persistence program up through trade, plantation, and lobbying scales.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-more-is-different-algorithmic-emergence-regularity",
+    "year": 2026,
+    "title": "From \"More Is Different\" to Algorithmic Emergence: Regularity, Compression, and the Limits of Discovery",
+    "link": "https://doi.org/10.3390/e28101090",
+    "venue": "Entropy 28, 1090, October 2026",
+    "links": [
+      { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008465" },
+      { "label": "Preprints.org", "url": "https://doi.org/10.20944/preprints202607.0210.v1" },
+      { "label": "Code and examples", "url": "https://github.com/giulioruffini/WP0007-algorithmic-emergence" }
+    ],
+    "summary": "Knowing microscopic laws does not guarantee a short description of a retained history, a terminating method that finds one whenever it exists, or a uniformly near-optimal code. Algorithmic emergence is defined through an observer's acquisition of a reusable compressive model, with implementation cost and later coding gains counted.",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"],
+    "kt": {
+      "venue": "Entropy 28, 1090",
+      "summary": "Studies why knowing microscopic laws does not guarantee a short description of a retained history, a terminating method that finds one whenever it exists, or a uniformly near-optimal code. Defines algorithmic emergence through an observer's acquisition of a reusable compressive model, with implementation cost and subsequent coding gains counted. The public companion provides glider and cellular-automaton examples with a single-command numerical verifier."
+    }
+  },
+  {
+    "id": "2026-when-patterns-persist-reach-regulation-death",
+    "year": 2026,
+    "title": "When Patterns Persist: Reach, Regulation, and Death in the Game of Life",
+    "link": "https://doi.org/10.5281/zenodo.21008860",
+    "venue": "Zenodo",
+    "summary": "Uses Conway's Game of Life as a fully computable laboratory for the KT account of persistence (companion to *Pattern, Persist!*).  Shows that persistence is ensemble-relative through a measurable *reach* set—holding identity and region fixed, an evolved local rule lifts reach from 0.000 (a passive block) to 0.892—and that the effective regulator compresses to a single minimal threshold rule: reach is set by the program, not the substrate.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-pattern-persist-perspective-paper",
+    "year": 2026,
+    "title": "Pattern, Persist! (Perspective Paper)",
+    "link": "https://doi.org/10.5281/zenodo.21008798",
+    "venue": "Zenodo",
+    "links": [
+      { "label": "Preprints.org", "url": "https://doi.org/10.20944/preprints202607.0418.v2" }
+    ],
+    "summary": "A substrate-independent account of agency: an *algorithmic agent* is a persistent pattern that regulates its own bounded code through a thin, thermodynamically costly boundary, built from a Modeling Engine, a scalar Objective Function, and a Planning Engine.  Derives the ME/OF/PE structure from algorithmic persistence via the Algorithmic Regulator Theorem, prices regulation with a Landauer cost, and reframes the free-energy principle and alignment as an objective-distribution problem.",
+    "pages": ["kt"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2026-large-language-models-cognitive-virus",
+    "year": 2026,
+    "title": "Large-Language Models as a Cognitive Virus",
+    "link": "https://arxiv.org/abs/2609.03344",
+    "venue": "arXiv, September 2026; led by Ricard Solé",
+    "links": [
+      { "label": "Preprints.org", "url": "https://doi.org/10.20944/preprints202609.1536.v1" }
+    ],
+    "summary": "Reads the diffusion of large-language models through a viral analogy: use spreads through populations and becomes embedded in cognitive and cultural practice. A model of transitions among uncoupled, coupled, and persistently dependent users shows that social transmission, recovery, and collective reinforcement can generate tipping points and technological lock-in; past a critical threshold, small increases in adoption trigger rapid population-level shifts toward persistent dependence, with abrupt losses in cognitive competence. The same framework identifies conditions for cognitive immunization: reduced transmission and easier reversibility.",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "2026-persistent-infection-chronic-neurological-disease-reservoirs",
+    "year": 2026,
+    "title": "Persistent infection and chronic neurological disease: reservoirs, CNS seeding, entrenchment, and neural erosion",
+    "link": "https://doi.org/10.5281/zenodo.22131446",
+    "venue": "Zenodo",
+    "summary": "Organizes infectious contributions to immune-mediated and neurodegenerative disease into one causal sequence (reservoir, seeding, engagement, response, entrenchment, erosion), anchored in reference disorders such as SSPE, PML, neuroHIV, VZV vasculopathy, EBV-associated multiple sclerosis, and post-HSV autoimmune encephalitis, with SARS-CoV-2 as a bridge case. Each less certain branch (HSV-1, HCMV, *Chlamydia pneumoniae*, periodontal communities, HHV-6/7) must name its reservoir, seeding route, local mediator, entrenchment mechanism, counterevidence, and falsifier.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2026-algorithmic-regulator",
+    "year": 2026,
+    "title": "The Algorithmic Regulator",
+    "link": "https://doi.org/10.3390/e28030257",
+    "venue": "Entropy 28, 257, February 2026",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2510.10300" },
+      { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008038" }
+    ],
+    "summary": "Reinterprets the classic Good Regulator Theorem through the lens of Algorithmic Information Theory, modeling agents and environments as interacting Turing machines. The author proves that a successful regulator acts as a compressor that reduces the Kolmogorov complexity of the world’s output, thereby minimizing the algorithmic cost of survival. This mathematical framework demonstrates that effective regulation requires high mutual algorithmic information, confirming that agents must structurally mirror the environments they seek to control. Ultimately, the paper bridges control theory and the Free Energy Principle by defining intelligence as the capacity to model and compress environmental data",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2025-enhancing-mental-well-being-through-ai",
+    "year": 2025,
+    "title": "Enhancing mental well-being through AI-generated art: Insights from EEG responses to Refik Anadol's Unsupervised at MoMA",
+    "link": "https://doi.org/10.1016/j.aip.2025.102347",
+    "venue": "The Arts in Psychotherapy 96, 102347, November 2025",
+    "links": [
+      { "label": "OSF preprint", "url": "https://osf.io/h6gvc_v1/" }
+    ],
+    "summary": "Subjective and electrophysiological responses of participants before, during, and after engaging with Refik Anadol's AI data sculpture Unsupervised at MoMA, measured with EEG.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2025-personalized-whole-brain-models-seizure-propagation",
+    "year": 2025,
+    "title": "Personalized whole-brain models of seizure propagation",
+    "link": "https://doi.org/10.1088/1741-2552/ae08e9",
+    "venue": "Journal of Neural Engineering 22, 056019, October 2025",
+    "links": [
+      { "label": "bioRxiv", "url": "https://www.biorxiv.org/content/10.1101/2025.05.15.654238v3" }
+    ],
+    "summary": "Patient-specific whole-brain models of seizure propagation built from SEEG, MRI, and diffusion MRI, with a neural mass model at each network node; an evolutionary algorithm tunes global and regional excitability to match the empirical SEEG functional connectivity. The personalized models reproduce individual propagation patterns and simulate surgery, stimulation, and pharmacological interventions in one framework, revealing patient-specific responses and critical regions whose removal or modulation reduces seizure spread.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2025-whole-brain-models-advanced-concentrative-absorption",
+    "year": 2025,
+    "title": "Whole-Brain Models of Advanced Concentrative Absorption Meditation: Approaching Critical Dynamics through Jhāna",
+    "link": "https://www.biorxiv.org/content/10.1101/2025.09.25.678574v2",
+    "venue": "bioRxiv, September 2025",
+    "summary": "First-person reports, model-free analyses, and whole-brain models of 7T fMRI from advanced practitioners entering the eight jhāna states of advanced concentrative absorption meditation. The later states, candidates for minimal phenomenal experience, show increased large-scale integration and a shift toward near-critical dynamics that is largest in the default mode network; the trajectory across states is nonlinear.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2025-transcranial-direct-current-stimulation-temporoparietal-junc",
+    "year": 2025,
+    "title": "Transcranial Direct Current Stimulation of the Temporoparietal Junction in Autism Spectrum Disorder: Results of a Phase-IIa Randomized, Double-Blind, Sham-Controlled Feasibility Study",
+    "link": "https://doi.org/10.1002/aur.70084",
+    "venue": "Autism Research 18, 1861–1876, September 2025",
+    "summary": "Multicenter, randomized, sham-controlled Phase IIa trial of 10 sessions of 2 mA anodal tDCS over the bilateral temporoparietal junction added to social-cognitive training in 24 autistic youths aged 10 to 17. Recruitment feasibility was low (11% of those screened), retention and tolerability were high, no serious adverse events occurred, social responsiveness did not differ from sham after treatment, and secondary outcomes showed improved compulsive behavior and quality of life.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2025-quantum-classical-complexity-consciousness-orchestrated-obje",
+    "year": 2025,
+    "title": "The quantum-classical complexity of consciousness and orchestrated objective reduction",
+    "link": "https://doi.org/10.3389/fnhum.2025.1630906",
+    "venue": "Frontiers in Human Neuroscience 19, 1630906, September 2025",
+    "summary": "Perspective on the orchestrated objective reduction (Orch OR) model of consciousness and on the complexity of consciousness, surveying the estimated microtubule decoherence and collapse times (10⁻⁶ to 10⁻⁴ s) and the open question of how slower synaptic, membrane, and calcium dynamics could orchestrate quantum dynamics in the microtubule lattice.",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "2025-group-optimization-methods-dose-planning-tes",
+    "year": 2025,
+    "title": "Group optimization methods for dose planning in tES",
+    "link": "https://doi.org/10.1088/1741-2552/adf887",
+    "venue": "Journal of Neural Engineering, August 2025",
+    "links": [
+      { "label": "bioRxiv", "url": "https://www.biorxiv.org/content/10.1101/2025.03.18.643934v1" }
+    ],
+    "summary": "A group-level optimization framework for tES montages that uses several representative head models in place of one personalized MRI model. In leave-one-out validation on 54 subjects it outperformed template-based and randomly chosen individual models and reduced the inter-subject variability of the induced field; head perimeter and tissue volumes predict the field parameters and guide the choice of representative models.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2025-bridging-local-global-dynamics-biologically-grounded",
+    "year": 2025,
+    "title": "Bridging local and global dynamics: a biologically grounded model for cooperative and competitive interactions in the brain",
+    "link": "https://www.biorxiv.org/content/10.1101/2025.07.09.663817v1",
+    "venue": "bioRxiv, July 2025",
+    "links": [
+      { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008809" }
+    ],
+    "summary": "In a laminar whole-brain model, homologous long-range excitatory projections between parcels (slow-to-slow or fast-to-fast populations) produce positive correlations of infra-slow alpha envelopes and simulated BOLD, while heterologous projections produce anticorrelations. Personalized models for 60 subjects, with signed effective connectivity inferred from resting fMRI by maximum-entropy (Ising) fitting, reproduce static and dynamic functional connectivity and the gamma–BOLD and alpha–BOLD sign relations better than cooperative-only variants.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2025-exploring-whole-brain-dynamics-epileptic-networks",
+    "year": 2025,
+    "title": "Exploring Whole-Brain Dynamics of Epileptic Networks During tDCS Using Neural Mass Modeling",
+    "link": "https://doi.org/10.1109/embc58623.2025.11254840",
+    "venue": "47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), July 2025",
+    "summary": "A pipeline that couples finite-element modeling of the tDCS electric field with neural mass models of epileptogenic networks, used to study how weak fields change network connectivity and seizure propensity; simulated stimulation reduced the epileptiform activity of the propagation zones.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2025-neural-encoding-through-hierarchical-amplitude-modulation",
+    "year": 2025,
+    "title": "Neural Encoding through Hierarchical Amplitude Modulation",
+    "link": "https://www.biorxiv.org/content/10.1101/2025.11.03.686310v1",
+    "links": [
+      { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008677" }
+    ],
+    "summary": "Hierarchical encoding is a structural element of the Free Energy Principle and related information-centric accounts of brain function, but a concrete circuit-level mechanism for it remains elusive. Here we examine Hierarchical Amplitude Modulation (HAM) ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2025-randomized-sham-control-trial-home-based",
+    "year": 2025,
+    "title": "A Randomized Sham-Control Trial for Home-Based Transcranial Alternating Current Stimulation (tACS) in Alzheimer's Disease",
+    "link": "https://www.medrxiv.org/content/10.1101/2025.04.14.25325464v1",
+    "venue": "medRxiv, April 2025",
+    "summary": "Protocol for a randomized, double-blind, sham-controlled crossover pilot of model-driven personalized home-based 40 Hz tACS in mild Alzheimer's disease: 40 daily one-hour sessions over 8 weeks on bilateral dorsolateral prefrontal and temporal cortex, with safety, feasibility, and ADAS-Cog 13 as primary outcomes and MRI, EEG, TMS-EEG, and blood biomarkers as exploratory measures.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2025-compositional-symmetry-compression-lie-pseudogroup-structure",
+    "year": 2025,
+    "title": "Compositional Symmetry as Compression: Lie Pseudogroup Structure in Algorithmic Agents",
+    "link": "https://proceedings.mlr.press/v282/ruffini26a.html",
+    "venue": "PMLR 282, 428–444, NeurIPS Workshop on Symmetry and Geometry in Neural Representations",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2510.10586" },
+      { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008463" }
+    ],
+    "summary": "Proposes that agents make sense of sensory data by exploiting compositional symmetry—modeling the world using geometric transformations (Lie pseudogroups). They demonstrate that for a neural system to track the world accurately, it must mirror these external symmetries internally (equivariance). This constraint forces the agent's neural dynamics onto efficient, low-dimensional manifolds, providing a geometric explanation for why deep learning works (\"the blessing of compositionality\") and suggesting a predictive coding model where layers process unresolved residual transformations.",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2025-structured-dynamics-algorithmic-agent",
+    "year": 2025,
+    "title": "Structured dynamics in the algorithmic agent",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11765005/",
+    "summary": "In the Kolmogorov Theory of Consciousness, algorithmic agents utilize inferred compressive models to track coarse-grained data produced by simplified world models, capturing ….",
+    "pages": ["kt", "neuroscience", "publications"],
+    "topics": ["Kolmogorov Theory", "Computational neuroscience"],
+    "kt": {
+      "title": "Structured Dynamics in the Algorithmic Agent",
+      "link": "https://www.mdpi.com/1099-4300/27/1/90",
+      "venue": "Entropy",
+      "summary": "Formalizes generative models via Lie‑group symmetry and demonstrates that data‑tracking constrains an agent’s dynamical repertoire to mirror world symmetries, supporting structured experience and the manifold hypothesis. Examines how compressive models and symmetry constraints shape an agent’s structural and dynamical repertoire, bridging AIT, group theory, and dynamical conservation laws."
+    }
+  },
+  {
+    "id": "2025-prefrontal-transcranial-direct-current-stimulation-pediatric",
+    "year": 2025,
+    "title": "Prefrontal Transcranial Direct Current Stimulation in Pediatric Attention-Deficit/Hyperactivity Disorder: A Randomized Clinical Trial",
+    "link": "https://jamanetwork.com/journals/jamanetworkopen/article-abstract/2830597",
+    "summary": "Importance Transcranial direct current stimulation (tDCS) has the potential to be a sustainable treatment option in pediatric attention-deficit/hyperactivity disorder (ADHD), but ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2025-preclinical-insights-into-gamma-tacs-foundations",
+    "year": 2025,
+    "title": "Preclinical insights into gamma-tACS: foundations for clinical translation in neurodegenerative diseases",
+    "link": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1549230/full",
+    "summary": "Gamma transcranial alternating current stimulation (gamma-tACS) represents a novel neuromodulation technique with promising therapeutic applications across ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2025-repeated-net-tdcs-hypothalamus-appetite-control",
+    "year": 2025,
+    "title": "Repeated net-tDCS of the hypothalamus appetite-control network enhances inhibitory control and decreases sweet food intake in persons with overweight or …",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1935861X25000944",
+    "summary": "Background Reduced inhibitory control is associated with obesity and neuroimaging studies indicate that diminished prefrontal cortex activity influence eating behavior and metabolism ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2025-epileptogenic-zone-characteristics-determine-effectiveness-e",
+    "year": 2025,
+    "title": "Epileptogenic zone characteristics determine effectiveness of electrical transcranial stimulation in epilepsy treatment",
+    "link": "https://academic.oup.com/braincomms/article-abstract/7/1/fcaf012/8024004",
+    "summary": "Transcranial direct current stimulation shows promise as a non-invasive therapeutic method for patients with focal drug-resistant epilepsy.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2025-preliminary-evidence-perturbationbased-tacseeg-biomarkers-ga",
+    "year": 2025,
+    "title": "Preliminary Evidence for Perturbation‐Based tACS‐EEG Biomarkers of Gamma Activity in Alzheimer's Disease",
+    "link": "https://onlinelibrary.wiley.com/doi/abs/10.1002/gps.70025",
+    "summary": "Background Alzheimer's disease (AD) is characterized by impaired inhibitory circuitry and GABAergic dysfunction, which is associated with reduced fast brain oscillations in the ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2025-local-network-changes-after-multichannel-transcranial",
+    "year": 2025,
+    "title": "Local and network changes after multichannel transcranial direct current stimulation using magnetoencephalography in patients with refractory epilepsy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1388245724003651",
+    "summary": "Objective Non-invasive neuromodulation techniques, particularly transcranial direct current stimulation (tDCS), are promising for drug-resistant epilepsy (DRE), though the mechanisms ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2025-efficacy-optimized-multichannel-vs-conventional-tdcs",
+    "year": 2025,
+    "title": "Efficacy of optimized multichannel vs conventional tDCS for clinical use in major depression: a randomized controlled trial",
+    "link": "https://www.medrxiv.org/content/10.1101/2025.02.12.25322157.abstract",
+    "summary": "Introduction: Transcranial direct current stimulation (tDCS) has been proposed for treating depression.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2025-efficacy-optimized-multichannel-vs-conventional-tdcs-2",
+    "year": 2025,
+    "title": "Efficacy of optimized multichannel vs conventional tDCS for major depressive disorder treatment: A randomized, double blind sham-controlled study",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(24)01018-0/fulltext",
+    "summary": "Introduction: Transcranial direct current stimulation (tDCS) has been increasingly used in neuropsychiatric disorders, especially depression, in the last decade.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2024-brain-dynamics-classical-psychedelics-show-paradoxical",
+    "year": 2024,
+    "title": "Brain dynamics of classical psychedelics show paradoxical hierarchical flattening with increased complexity",
+    "link": "https://www.biorxiv.org/content/10.1101/2024.12.21.629922v2",
+    "venue": "bioRxiv, December 2024",
+    "links": [
+      { "label": "SSRN", "url": "https://doi.org/10.2139/ssrn.6137001" }
+    ],
+    "summary": "Defines functional hierarchy by the brain's distance from thermodynamic equilibrium and applies it to psilocybin, LSD, and DMT. All three flatten the hierarchy, as loss of consciousness does, but displace the brain toward equilibrium while increasing the complexity of neural activity, a signature tied to the reconfiguration and differentiation of resting-state networks.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2024-tdcs-montage-optimization-treatment-epilepsy-using",
+    "year": 2024,
+    "title": "tDCS montage optimization for the treatment of epilepsy using Neurotwins",
+    "link": "https://doi.org/10.31641/nmj-rcwa5184",
+    "venue": "Neuromodec Journal, October 2024; conference abstract",
+    "summary": "Conference abstract on the neurotwin approach to personalized tDCS montage optimization in epilepsy (Mercadal, Lopez-Sola, Guasch-Morgades, Lleal-Custey, Galán-Augé, Salvador, Sanchez-Todo, Wendling, Bartolomei, Ruffini).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2024-population-based-optimization-transcranial-electrical-stimul",
+    "year": 2024,
+    "title": "Population-based optimization of transcranial electrical stimulation protocols",
+    "link": "https://doi.org/10.31641/nmj-yfyo2850",
+    "venue": "Neuromodec Journal, October 2024; conference abstract",
+    "summary": "Conference abstract on population-level optimization of tES protocols across representative head models (Salvador, Zhou, Damiani, Martens, Galán-Augé, Manor, Ruffini).",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2024-long-term-effect-multichannel-tdcs-protocol",
+    "year": 2024,
+    "title": "Long-term Effect of Multichannel tDCS Protocol in Patients with Central Cortex Epilepsies Associated with Epilepsia Partialis Continua",
+    "link": "https://doi.org/10.1007/s10548-024-01045-3",
+    "venue": "Brain Topography 37, 897–906, September 2024",
+    "summary": "Three patients with drug-resistant epilepsia partialis continua received repeated five-day cycles of personalized multichannel cathodal tDCS (2 mA, 2 × 20 min) targeting the epileptogenic zone over 6 to 22 months. Seizure frequency fell by at least 75% in two patients and severe motor seizures ceased in one, without serious side effects; the continuous myoclonus of EPC was unchanged.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2024-advancing-epilepsy-treatment-computational-modelling-seeg",
+    "year": 2024,
+    "title": "Advancing epilepsy treatment with computational modelling: From SEEG data to personalized models of seizure spread",
+    "link": "https://hal.science/hal-05042586",
+    "venue": "conference paper, 2024",
+    "summary": "Conference presentation of the SEEG-constrained personalized whole-brain models of seizure spread (Lopez-Sola, Mercadal, and colleagues).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2024-optimization-tes-montages-epilepsy-computational-modelling",
+    "year": 2024,
+    "title": "Optimization of tES montages in epilepsy: A computational modelling approach",
+    "link": "https://hal.science/hal-05042589",
+    "venue": "conference paper, 2024",
+    "summary": "Conference presentation of model-based tES montage optimization for epilepsy (Mercadal, Lopez-Sola, and colleagues).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2024-multichannel-tdcs-advanced-targeting-major-depressive",
+    "year": 2024,
+    "title": "Multichannel tDCS with advanced targeting for major depressive disorder: a tele-supervised at-home pilot study",
+    "link": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1427365/full",
+    "summary": "Introduction Proof-of-principle human studies suggest that transcranial direct current stimulation (tDCS) over the dorsolateral prefrontal cortex (DLPFC) may improve depression ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2024-navigating-complexity-how-resource-limited-agents",
+    "year": 2024,
+    "title": "Navigating complexity: How resource-limited agents derive probability and generate emergence",
+    "link": "https://files.osf.io/v1/resources/3xy5d/providers/osfstorage/66eabaefd35deee1a91c40d3?action=download&direct&version=1",
+    "summary": "Abstract In the Kolmogorov Theory (KT) of consciousness, an algorithmic agent is an information-processing system that compresses sensory data into simpler representations to ….",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"],
+    "kt": {
+      "title": "Navigating Complexity: How Resource‑Limited Agents Derive Probability and Generate Emergence",
+      "link": "https://osf.io/3xy5d/",
+      "venue": "PsyArXiv",
+      "links": [
+        { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008492" },
+        { "label": "Preprints.org", "url": "https://doi.org/10.20944/preprints202607.0265.v1" }
+      ],
+      "summary": "Shows that finite data access and computational resources naturally generate probabilistic reasoning, Bayesian inference, and a formal notion of emergence via coarse‑graining and algorithmic complexity; connects to Free Energy and Active Inference frameworks."
+    }
+  },
+  {
+    "id": "2024-algorithmic-agent-perspective-computational-neuropsychiatry",
+    "year": 2024,
+    "title": "The algorithmic agent perspective and computational neuropsychiatry: From etiology to advanced therapy in major depressive disorder",
+    "link": "https://www.mdpi.com/1099-4300/26/11/953",
+    "summary": "Major Depressive Disorder (MDD) is a complex, heterogeneous condition affecting millions worldwide.",
+    "pages": ["kt", "neuroscience", "publications"],
+    "topics": ["Kolmogorov Theory", "Computational neuroscience"],
+    "kt": {
+      "title": "The Algorithmic Agent Perspective and Computational Neuropsychiatry: From Etiology to Advanced Therapy in Major Depressive Disorder",
+      "venue": "Entropy",
+      "summary": "Applies the KT framework to model Major Depressive Disorder as low‑valence states in algorithmic agents.  Maps cognitive, affective, and executive deficits to brain circuits and biotypes; proposes personalized interventions combining stimulation, psychotherapy, and pharmacology."
+    }
+  },
+  {
+    "id": "2024-multiscale-neuro-inspired-models-interpretation-eeg",
+    "year": 2024,
+    "title": "Multiscale neuro-inspired models for interpretation of EEG signals in patients with epilepsy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1388245724000762",
+    "summary": "Objective The aim is to gain insight into the pathophysiological mechanisms underlying interictal epileptiform discharges observed in electroencephalographic (EEG) and stereo ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2024-network-targeted-transcranial-direct-current-stimulation",
+    "year": 2024,
+    "title": "Network-targeted transcranial direct current stimulation of the hypothalamus appetite-control network: a feasibility study",
+    "link": "https://www.nature.com/articles/s41598-024-61852-3",
+    "summary": "The hypothalamus is the key regulator for energy homeostasis and is functionally connected to striatal and cortical regions vital for the inhibitory control of appetite.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2024-neuroanatomical-predictors-transcranial-direct-current-stimu",
+    "year": 2024,
+    "title": "Neuroanatomical predictors of transcranial direct current stimulation (tDCS)-induced modifications in neurocognitive task performance in typically developing …",
+    "link": "https://www.jneurosci.org/content/44/22/e1372232024.abstract",
+    "summary": "Transcranial direct current stimulation (tDCS) is a noninvasive neuromodulation technique gaining more attention in neurodevelopmental disorders (NDDs).",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2024-neural-geometrodynamics-complexity-plasticity-psychedelics-p",
+    "year": 2024,
+    "title": "Neural geometrodynamics, complexity, and plasticity: a psychedelics perspective",
+    "link": "https://www.mdpi.com/1099-4300/26/1/90",
+    "summary": "We explore the intersection of neural dynamics and the effects of psychedelics in light of distinct timescales in a framework integrating concepts from dynamics, complexity, and ….",
+    "pages": ["kt", "neuroscience", "publications"],
+    "topics": ["Kolmogorov Theory", "Computational neuroscience"],
+    "kt": {
+      "venue": "Entropy",
+      "summary": "Introduces “neural geometrodynamics,” linking fast neural dynamics and slow (meta)plasticity.  Shows psychedelics flatten the neural landscape, increasing entropy and complexity, and discusses how plasticity processes consolidate new dynamics."
+    }
+  },
+  {
+    "id": "2024-neocomm-neocortical-neuroinspired-computational-model-recons",
+    "year": 2024,
+    "title": "NeoCOMM: A neocortical neuroinspired computational model for the reconstruction and simulation of epileptiform events",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0010482524010199",
+    "summary": "Background: Understanding the pathophysiological dynamics that underline Interictal Epileptiform Events (IEEs) such as epileptic spikes, spike-and-waves or High-Frequency ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2024-impact-transcranial-electrical-stimulation-simultaneous-ster",
+    "year": 2024,
+    "title": "Impact of transcranial electrical stimulation on simultaneous stereoelectroencephalography recordings: A randomized sham-controlled study",
+    "link": "https://www.sciencedirect.com/science/article/pii/S138824572400230X",
+    "summary": "Objective Clinical exploitation of transcranial electrical stimulation for focal epilepsy treatment lacks quantification of the underlying neurophysiological changes.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2024-can-transcranial-direct-current-stimulation-tdcs",
+    "year": 2024,
+    "title": "Can transcranial direct current stimulation (tDCS) over the motor cortex increase endurance running performance? a randomized crossover-controlled trial",
+    "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312084",
+    "summary": "Transcranial direct current stimulation (tDCS), a non-invasive brain stimulation technique, has been shown to increase exercise performance in strength and cycling studies but its ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2024-optimised-multi-channel-transcranial-direct-current",
+    "year": 2024,
+    "title": "Optimised Multi-Channel Transcranial Direct Current Stimulation (MtDCS) Reveals Differential Involvement of the Right-Ventrolateral Prefrontal Cortex …",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1053810023001472",
+    "summary": "Research has shown a prominent role for cortical hyperexcitability underlying aberrant perceptions, hallucinations, and distortions in human conscious experience–even in ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2024-repeated-net-tdcs-hypothalamus-appetite-control",
+    "year": 2024,
+    "title": "Repeated net-tDCS of the hypothalamus appetite-control network reduces inhibitory control and sweet food intake in persons with overweight or obesity",
+    "link": "https://www.medrxiv.org/content/10.1101/2024.12.11.24318873.abstract",
+    "summary": "Background Reduced inhibitory control is associated with obesity and neuroimaging studies indicate that diminished prefrontal cortex activity influence eating behavior and metabolism ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2024-collapse-directed-functional-hierarchy-under-classical",
+    "year": 2024,
+    "title": "Collapse of directed functional hierarchy under classical serotonergic psychedelics",
+    "link": "https://www.biorxiv.org/content/10.1101/2024.12.21.629922.abstract",
+    "summary": "It has been proposed that psychedelics induce profound functional changes to the hierarchical organisation of the human brain.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2024-exploring-neurophysiological-effects-combined-electrical-aud",
+    "year": 2024,
+    "title": "Exploring the neurophysiological effects of combined electrical and auditory stimulation in healthy subjects",
+    "link": "https://orbi.uliege.be/handle/2268/320621",
+    "summary": "Background: Today, effective treatments for patients suffering from disorders of consciousness are lacking.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2024-laminar-neural-mass-model-representing-alzheimer",
+    "year": 2024,
+    "title": "Laminar Neural Mass Model for Representing Alzheimer's Disease Electrophysiopathology",
+    "pages": ["publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2024-algorithmic-agent-model-pure-awareness-minimal",
+    "year": 2024,
+    "title": "An Algorithmic Agent Model of Pure Awareness and Minimal Experiences",
+    "link": "https://files.osf.io/v1/resources/fgxec/providers/osfstorage/66f4804f48fa43651b3cc1ea?action=download&direct&version=1",
+    "summary": "The phenomenon of “pure awareness”, central to many contemplative traditions, has recently attracted scientific interest for its relevance to the study of consciousness.",
+    "pages": ["publications"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2023-lsd-induced-increase-ising-temperature-algorithmic",
+    "year": 2023,
+    "title": "LSD-induced increase of Ising temperature and algorithmic complexity of brain dynamics",
+    "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010811",
+    "summary": "A topic of growing interest in computational neuroscience is the discovery of fundamental principles underlying global dynamics and the self-organization of the brain.",
+    "pages": ["kt", "neuroscience", "publications"],
+    "topics": ["Kolmogorov Theory", "Computational neuroscience"],
+    "kt": {
+      "title": "LSD‑induced increase of Ising temperature and algorithmic complexity of brain dynamics",
+      "venue": "PLOS Computational Biology",
+      "summary": "Compares fMRI‑derived Ising models under placebo vs. LSD, showing LSD raises system temperature and algorithmic complexity.  Personalized models reveal homotopic connectivity decreases and complexity metrics (LZW, BDM) correlate with temperature."
+    }
+  },
+  {
+    "id": "2023-physical-neural-mass-model-framework-analysis",
+    "year": 2023,
+    "title": "A physical neural mass model framework for the analysis of oscillatory generators from laminar electrophysiological recordings",
+    "link": "https://www.sciencedirect.com/science/article/pii/S105381192300085X",
+    "summary": "Cortical function emerges from the interactions of multi-scale networks that may be studied at a high level using neural mass models (NMM) that represent the mean activity of large ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2023-personalized-multisession-multichannel-transcranial-direct-c",
+    "year": 2023,
+    "title": "Personalized, multisession, multichannel transcranial direct current stimulation in medication-refractory focal epilepsy: an open-label study",
+    "link": "https://journals.lww.com/clinicalneurophys/fulltext/2023/01000/Personalized,_Multisession,_Multichannel.8.aspx",
+    "summary": "Purpose: Animal and proof-of-principle human studies suggest that cathodal transcranial direct current stimulation may suppress seizures in drug-resistant focal epilepsy.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2023-comparison-between-exact-heuristic-neural-mass",
+    "year": 2023,
+    "title": "Comparison between an exact and a heuristic neural mass model with second-order synapses",
+    "link": "https://link.springer.com/article/10.1007/s00422-022-00952-7",
+    "summary": "Neural mass models (NMMs) are designed to reproduce the collective dynamics of neuronal populations.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2023-complex-spatiotemporal-oscillations-emerge-transverse-instab",
+    "year": 2023,
+    "title": "Complex spatiotemporal oscillations emerge from transverse instabilities in large-scale brain networks",
+    "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010781",
+    "summary": "Spatiotemporal oscillations underlie all cognitive brain functions.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2023-spherical-harmonics-representation-steady-state-membrane",
+    "year": 2023,
+    "title": "Spherical harmonics representation of the steady-state membrane potential shift induced by tDCS in realistic neuron models",
+    "link": "https://iopscience.iop.org/article/10.1088/1741-2552/acbabd/meta",
+    "summary": "Objective.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2023-towards-mesoscale-physical-modeling-framework-stereotactic",
+    "year": 2023,
+    "title": "Towards a mesoscale physical modeling framework for stereotactic-EEG recordings",
+    "link": "https://iopscience.iop.org/article/10.1088/1741-2552/acae0c/meta",
+    "summary": "Objective.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2023-biophysical-modeling-electric-field-magnitude-distribution",
+    "year": 2023,
+    "title": "Biophysical modeling of the electric field magnitude and distribution induced by electrical stimulation with intracerebral electrodes",
+    "link": "https://iopscience.iop.org/article/10.1088/2057-1976/acd385/meta",
+    "summary": "Intracranial electrodes are used clinically for diagnostic or therapeutic purposes, notably in drug-refractory epilepsy (DRE) among others.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2023-design-effective-personalised-perturbation-strategies-enhanc",
+    "year": 2023,
+    "title": "Design of effective personalised perturbation strategies for enhancing cognitive intervention in Alzheimer's disease",
+    "link": "https://www.biorxiv.org/content/10.1101/2023.04.20.537688.abstract",
+    "summary": "One of the potential and promising adjuvant therapies for Alzheimer's disease is that of non-invasive transcranial neurostimulation to potentiate cognitive training interventions ….",
+    "pages": ["publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2023-optimized-hd-tdcs-protocol-clinical-use",
+    "year": 2023,
+    "title": "Optimized HD-tDCS protocol for clinical use in patients with major depressive disorder",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(23)00296-6/fulltext",
+    "summary": "Application of transcranial direct current stimulation (tDCS) has been increased in neuropsychiatric disorders, specially depression, in the last decade.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2023-model-driven-tacs-alzheimer-s-disease",
+    "year": 2023,
+    "title": "Model-driven tACS in Alzheimer's disease with personalized hybrid brain models",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(23)00804-5/fulltext",
+    "summary": "Animal models suggest that 40 Hz induced gamma oscillations reduce Aβ and p-Tau deposition, which is considered central to Alzheimer's disease (AD) pathophysiology ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2023-individually-targeted-multichannel-transcranial-electric-sti",
+    "year": 2023,
+    "title": "Individually targeted multichannel transcranial electric stimulation in pediatric populations",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(23)00256-5/fulltext",
+    "summary": "Individual differences in the applied electric fields are thought to be an important contributor to the differences in the physiological stimulation effects of tDCS across persons.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2023-connectivity-profiles-brain-importance-homotopic-connectivit",
+    "year": 2023,
+    "title": "CONNECTIVITY PROFILES OF THE BRAIN AND THE IMPORTANCE OF HOMOTOPIC CONNECTIVITY FOR INFORMATION PROCESSING",
+    "link": "https://www.ibroneuroreports.org/article/S2667-2421(23)01726-8/fulltext",
+    "summary": "Methods: Functional connectomes derived from functional magnetic resonance imaging are an intuitive summary of various brain states.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2023-n-291erc-galvanipilot-study-2-impact",
+    "year": 2023,
+    "title": "N° 291–ERC Galvani–Pilot study 2: Impact of transcranial current stimulation on brain networks by simultaneous stereoelectroencephalography …",
+    "link": "https://doi.org/10.1016/j.clinph.2023.03.273",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2023-n-110effects-personalized-tdcs-protocol-magnetoencephalograp",
+    "year": 2023,
+    "title": "N° 110–Effects of a personalized tDCS protocol on magnetoencephalography source functional connectivity in patients with refractory epilepsy …",
+    "link": "https://doi.org/10.1016/j.clinph.2023.03.113",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2023-n-73multiscale-neuro-inspired-models-interpretation",
+    "year": 2023,
+    "title": "N° 73–Multiscale neuro-inspired models for interpretation of EEG signals in epilepsy patients",
+    "link": "https://hal.science/hal-04350240/",
+    "summary": "N73 – Multiscale neuro-inspired models for interpretation of EEG signals in epilepsy patients - Archive ouverte HAL Recherche Accéder directement au contenu Pied de page Logo Logo ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2023-n-60signal-processing-modeling-interpretation-interictal",
+    "year": 2023,
+    "title": "N° 60–Signal processing and modeling for interpretation of interictal epileptic discharges in partial epilepsies",
+    "link": "https://hal.science/hal-04350247/",
+    "summary": "N60 – Signal processing and modeling for interpretation of interictal epileptic discharges in partial epilepsies - Archive ouverte HAL Recherche Accéder directement au contenu Pied de ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2022-towards-identification-optimization-dose-response-relationsh",
+    "year": 2022,
+    "title": "Towards the identification and optimization of the \"dose-response\" relationship of transcranial direct current stimulation",
+    "link": "https://www.biorxiv.org/content/10.1101/2022.01.22.477353v1",
+    "venue": "bioRxiv, January 2022",
+    "summary": "In 12 older adults from a sham-controlled tDCS pilot, individualized finite-element models show the normal electric field over the left DLPFC varying by 21% across subjects; among the stimulated participants, larger normal fields predicted larger cognitive-motor gains, whereas the injected current did not. Retrospective montage optimization halves the field variability and reduces spill-over to other cortical areas.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2022-toward-noninvasive-brain-stimulation-2-0",
+    "year": 2022,
+    "title": "Toward noninvasive brain stimulation 2.0 in Alzheimer's disease",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1568163721003020",
+    "summary": "Noninvasive brain stimulation techniques (NiBS) have gathered substantial interest in the study of dementia, considered their possible role in help defining diagnostic biomarkers of ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2022-boosting-psychological-change-combining-non-invasive",
+    "year": 2022,
+    "title": "Boosting psychological change: Combining non-invasive brain stimulation with psychotherapy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0149763422003566",
+    "summary": "Mental health disorders and substance use disorders are a leading cause of morbidity and mortality worldwide, and one of the most important challenges for public health systems ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2022-safety-feasibility-tele-supervised-home-based",
+    "year": 2022,
+    "title": "Safety and feasibility of tele-supervised home-based transcranial direct current stimulation for major depressive disorder",
+    "link": "https://www.frontiersin.org/articles/10.3389/fnagi.2021.765370/full",
+    "summary": "Major depressive disorder (MDD) is a worldwide cause of disability in older age, especially during the covid pandemic.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2022-checklist-assessing-methodological-quality-concurrent-tes",
+    "year": 2022,
+    "title": "A checklist for assessing the methodological quality of concurrent tES-fMRI studies (ContES checklist): a consensus study and statement",
+    "link": "https://www.nature.com/articles/s41596-021-00664-5",
+    "summary": "Low-intensity transcranial electrical stimulation (tES), including alternating or direct current stimulation, applies weak electrical stimulation to modulate the activity of brain circuits ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2022-digitalized-transcranial-electrical-stimulation-consensus-st",
+    "year": 2022,
+    "title": "Digitalized transcranial electrical stimulation: a consensus statement",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1388245722008719",
+    "summary": "Objective Although relatively costly and non-scalable, non-invasive neuromodulation interventions are treatment alternatives for neuropsychiatric disorders.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2022-transcranial-current-stimulation-epilepsy-systematic-review",
+    "year": 2022,
+    "title": "Transcranial current stimulation in epilepsy: a systematic review of the fundamental and clinical aspects",
+    "link": "https://www.frontiersin.org/articles/10.3389/fnins.2022.909421/full",
+    "summary": "Purpose Transcranial electrical current stimulation (tES or tCS, as it is sometimes referred to) has been proposed as non-invasive therapy for pharmacoresistant epilepsy.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2022-personalizable-autonomous-neural-mass-model-epileptic",
+    "year": 2022,
+    "title": "A personalizable autonomous neural mass model of epileptic seizures",
+    "link": "https://iopscience.iop.org/article/10.1088/1741-2552/ac8ba8/meta",
+    "summary": "Work in the last two decades has shown that neural mass models (NMM) can realistically reproduce and explain epileptic seizure transitions as recorded by electrophysiological ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2022-stereo-eeg-based-personalized-multichannel-transcranial",
+    "year": 2022,
+    "title": "Stereo-EEG based personalized multichannel transcranial direct current stimulation in drug-resistant epilepsy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1388245722001961",
+    "summary": "Objective In epilepsy, multichannel transcranial direct electrical stimulation (tDCS) is applied to decrease cortical activity through the delivery of weak currents using several scalp ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2022-signal-processing-computational-modeling-interpretation-seeg",
+    "year": 2022,
+    "title": "Signal processing and computational modeling for interpretation of SEEG-recorded interictal epileptiform discharges in epileptogenic and non-epileptogenic zones",
+    "link": "https://iopscience.iop.org/article/10.1088/1741-2552/ac8fb4/meta",
+    "summary": "Objective.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2022-local-distributed-fmri-changes-induced-40",
+    "year": 2022,
+    "title": "Local and distributed fMRI changes induced by 40 Hz gamma tACS of the bilateral dorsolateral prefrontal cortex: a pilot study",
+    "link": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2022/6197505",
+    "summary": "Over the past few years, the possibility of modulating fast brain oscillatory activity in the gamma (γ) band through transcranial alternating current stimulation (tACS) has been ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2022-algorithmic-structure-experience-unfolding-argument",
+    "year": 2022,
+    "title": "Algorithmic structure of experience and the unfolding argument",
+    "link": "https://osf.io/preprints/psyarxiv/7nbsw/",
+    "summary": "Here we discuss the impact of issues recently raised about theories of consciousness in light of the so-called\" unfolding argument\" and the more general falsification requirements on ….",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"],
+    "kt": {
+      "link": "https://osf.io/preprints/psyarxiv/7nbsw",
+      "venue": "PsyArXiv",
+      "summary": "Examines how the “unfolding argument” and falsification criteria challenge AIT‑based consciousness theories.  Analyzes computational hierarchies and resource limits to propose refinements for causal‑structure models."
+    }
+  },
+  {
+    "id": "2022-network-based-transcranial-direct-current-stimulation",
+    "year": 2022,
+    "title": "Network-based transcranial direct current stimulation may modulate gait variability in young healthy adults",
+    "link": "https://www.frontiersin.org/articles/10.3389/fnhum.2022.877241/full",
+    "summary": "Purpose Previous studies have linked gait variability to resting-state functional connectivity between the dorsal attention network (DAN) and the default network (DN) in the brain.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2022-modeling-implanted-metals-electrical-stimulation-application",
+    "year": 2022,
+    "title": "Modeling implanted metals in electrical stimulation applications",
+    "link": "https://iopscience.iop.org/article/10.1088/1741-2552/ac55ae/meta",
+    "summary": "Objective.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2022-digitizing-non-invasive-neuromodulation-trials-scoping",
+    "year": 2022,
+    "title": "Digitizing non-invasive neuromodulation trials: scoping review, process mapping, and recommendations from a Delphi panel",
+    "link": "https://www.medrxiv.org/content/10.1101/2022.03.03.22271837.abstract",
+    "summary": "Although relatively costly and non-scalable, non-invasive neuromodulation interventions are treatment alternatives for neuropsychiatric disorders.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2022-safety-efficacy-cathodal-transcranial-direct-current",
+    "year": 2022,
+    "title": "Safety and efficacy of cathodal transcranial direct current stimulation in patients with Lennox Gastaut Syndrome: An open-label, prospective, single-center …",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1059131122001431",
+    "summary": "Abstract Purpose Lennox-Gastaut Syndrome (SLG) is a severe form of childhood refractory epilepsy.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2022-spherical-harmonics-based-framework-representing-steady",
+    "year": 2022,
+    "title": "A spherical harmonics-based framework for representing steady-state shifts in neuron models induced by weak electric fields",
+    "link": "https://www.biorxiv.org/content/10.1101/2022.07.19.500653.abstract",
+    "summary": "Objective We provide a systematic framework for the quantification of the effect of externally applied weak electric fields on realistic neuron compartment models as captured by ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2022-ait-foundations-structured-experience",
+    "year": 2022,
+    "title": "AIT foundations of structured experience",
+    "link": "https://www.worldscientific.com/doi/abs/10.1142/S2705078522500047",
+    "summary": "In this paper, we present a unifying framework to study consciousness based on algorithmic information theory (AIT).",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"],
+    "kt": {
+      "title": "AIT Foundations of Structured Experience",
+      "link": "https://www.worldscientific.com/doi/10.1142/S2705078522500047",
+      "venue": "Journal of Artificial Intelligence and Consciousness",
+      "links": [
+        { "label": "preprint", "url": "https://osf.io/preprints/psyarxiv/k3q6r_v1" }
+      ],
+      "summary": "Unifies consciousness under AIT by defining structured experience (*𝒮*) as the match between data and succinct generative programs.  Associates model length with qualitative aspects of experience and predicts empirical markers via dimensionality reduction and criticality."
+    }
+  },
+  {
+    "id": "2022-research-article-local-distributed-fmri-changes",
+    "year": 2022,
+    "title": "Research Article Local and Distributed fMRI Changes Induced by 40Hz Gamma tACS of the Bilateral Dorsolateral Prefrontal Cortex: A Pilot Study",
+    "link": "https://www.academia.edu/download/100886679/6197505.pdf",
+    "summary": "Over the past few years, the possibility of modulating fast brain oscillatory activity in the gamma (γ) band through transcranial alternating current stimulation (tACS) has been ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2022-th-199-towards-model-driven-tes",
+    "year": 2022,
+    "title": "TH-199. Towards model-driven tES in epilepsy: From SEEG to optimized stimulation protocols",
+    "link": "https://doi.org/10.1016/j.clinph.2022.07.385",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2022-th-230-mechanistic-understanding-alzheimer-s",
+    "year": 2022,
+    "title": "TH-230. Mechanistic understanding of Alzheimer's disease through hybrid brain models: from mesoscale to macroscale, and design of personalized …",
+    "link": "https://doi.org/10.1016/j.clinph.2022.07.416",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2022-steady-state-changes-induced-external-electric",
+    "year": 2022,
+    "title": "Steady-state changes induced by external electric fields in different neocortical neuron types",
+    "link": "https://www.crm.cat/wp-content/uploads/2022/05/BARCCSYN-2022-Abstract-Adria%CC%80-Adria%CC%80-Galan-Gadea.pdf",
+    "summary": "Transcranial electrical stimulation (tES) is a non-invasive method to generate weak electric fields inside the brain via the injection of small currents (~ 1 mA) through the scalp ….",
+    "pages": ["publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2021-2d-ising-model-criticality-ait",
+    "year": 2021,
+    "title": "The 2D Ising model, criticality and AIT",
+    "link": "https://www.biorxiv.org/content/10.1101/2021.10.21.465265v1",
+    "venue": "bioRxiv",
+    "links": [
+      { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008712" }
+    ],
+    "summary": "Uses the 2D Ising model to link phase‑transition phenomena (correlation length, susceptibility) with algorithmic complexity metrics (LZW compression, information rate).  Shows how sparse long‑range couplings shift critical temperature and discusses implications for neural criticality.",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2021-transcranial-direct-current-stimulation-left-dorsolateral",
+    "year": 2021,
+    "title": "Transcranial Direct Current Stimulation to the Left Dorsolateral Prefrontal Cortex Improves Cognitive Control in Patients With Attention-Deficit/Hyperactivity Disorder: A Randomized Behavioral and Neurophysiological Study",
+    "link": "https://doi.org/10.1016/j.bpsc.2020.11.006",
+    "venue": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging 6, 439–448, April 2021",
+    "links": [
+      { "label": "medRxiv", "url": "https://www.medrxiv.org/content/10.1101/2020.01.13.20017335.abstract" }
+    ],
+    "summary": "ADHD is a neurodevelopmental disorder associated with significant morbidity and mortality that affects 5% of children, adolescents and adults worldwide.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-personalization-multi-electrode-setups-tcs-tes",
+    "year": 2021,
+    "title": "Personalization of Multi-electrode Setups in tCS/tES: Methods and Advantages",
+    "link": "https://doi.org/10.1007/978-3-030-45623-8_7",
+    "venue": "in Brain and Human Body Modeling 2020, Springer, 2021, pp. 119–135",
+    "summary": "Describes a pipeline for personalizing multichannel tCS montages from individual MRI-derived head models so that the induced electric field over the targets is homogeneous across subjects, and the advantages over fixed montages.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-impact-multisession-40hz-tacs-hippocampal-perfusion",
+    "year": 2021,
+    "title": "Impact of multisession 40Hz tACS on hippocampal perfusion in patients with Alzheimer's disease",
+    "link": "https://link.springer.com/article/10.1186/s13195-021-00922-4",
+    "summary": "Background Alzheimer's disease (AD) is associated with alterations in cortical perfusion that correlate with cognitive impairment.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-impact-individual-electrical-fields-anatomical-factors",
+    "year": 2021,
+    "title": "The impact of individual electrical fields and anatomical factors on the neurophysiological outcomes of tDCS: A TMS-MEP and MRI study",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1935861X21000218",
+    "summary": "Background Transcranial direct current stimulation (tDCS), a neuromodulatory non-invasive brain stimulation technique, has shown promising results in basic and clinical studies.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-targeted-tdcs-mitigates-dualtask-costs-gait",
+    "year": 2021,
+    "title": "Targeted tDCS mitigates dual‐task costs to gait and balance in older adults",
+    "link": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ana.26156",
+    "summary": "Objective Among older adults, the ability to stand or walk while performing cognitive tasks (ie, dual‐tasking) requires coordinated activation of several brain networks.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-patient-tailored-home-based-non-invasive",
+    "year": 2021,
+    "title": "Patient-tailored, home-based non-invasive brain stimulation for memory deficits in dementia due to Alzheimer's disease",
+    "link": "https://www.frontiersin.org/articles/10.3389/fneur.2021.598135/full",
+    "summary": "Alzheimer's disease (AD) is an irreversible, progressive brain disorder that can cause dementia (Alzheimer's disease-related dementia, ADRD) with growing cognitive disability ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-transcranial-direct-current-stimulation-left-dorsolateral-2",
+    "year": 2021,
+    "title": "Transcranial direct current stimulation to the left dorsolateral prefrontal cortex improves cognitive control in patients with attention-deficit/hyperactivity disorder: a …",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2451902220303487",
+    "summary": "Background Attention-deficit/hyperactivity disorder (ADHD) is a neurodevelopmental disorder associated with significant morbidity and mortality that may affect over 5% of ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-novel-closed-loop-eeg-tdcs-approach",
+    "year": 2021,
+    "title": "A novel closed-loop EEG-tDCS approach to promote responsiveness of patients in minimally conscious state: a study protocol",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0166432821001996",
+    "summary": "Transcranial direct current stimulation (tDCS) applied over the prefrontal cortex has been shown to improve behavioral responsiveness in patients with disorders of consciousness ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2021-multifocal-transcranial-direct-current-stimulation-modulates",
+    "year": 2021,
+    "title": "Multifocal transcranial direct current stimulation modulates resting-state functional connectivity in older adults depending on the induced current density",
+    "link": "https://www.frontiersin.org/articles/10.3389/fnagi.2021.725013/full",
+    "summary": "Combining non-invasive brain stimulation (NIBS) with resting-state functional magnetic resonance imaging (rs-fMRI) is a promising approach to characterize and potentially ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-external-induction-stabilization-brain-oscillations-human",
+    "year": 2021,
+    "title": "External induction and stabilization of brain oscillations in the human",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1935861X21000620",
+    "summary": "Background Neural oscillations in the cerebral cortex are associated with a range of cognitive processes and neuropsychiatric disorders.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-multichannel-anodal-tdcs-over-left-dorsolateral",
+    "year": 2021,
+    "title": "Multichannel anodal tDCS over the left dorsolateral prefrontal cortex in a paediatric population",
+    "link": "https://www.nature.com/articles/s41598-021-00933-z",
+    "summary": "Methodological studies investigating transcranial direct current stimulation (tDCS) over the left dorsolateral prefrontal cortex (lDLPFC) in paediatric populations are limited.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-session-seizures-during-transcranial-direct-current",
+    "year": 2021,
+    "title": "In-session seizures during transcranial direct current stimulation in patients with epilepsy",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(20)30309-0/fulltext",
+    "summary": "Cathodal transcranial direct current stimulation (c-tDCS) has capacity to suppress ongoing seizures in animal epilepsy models [1 e3].",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-phase-iia-randomized-double-blind-sham",
+    "year": 2021,
+    "title": "Phase-IIa randomized, double-blind, sham-controlled, parallel group trial on anodal transcranial direct current stimulation (tDCS) over the left and right tempo …",
+    "link": "https://link.springer.com/article/10.1186/s13063-021-05172-1",
+    "summary": "Background Autism spectrum disorder (ASD) is characterized by impaired social communication and interaction, and stereotyped, repetitive behaviour and sensory interests ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-gammainduction-frontotemporal-dementia-gifted-randomized-pla",
+    "year": 2021,
+    "title": "Gamma‐induction in frontotemporal dementia (GIFTeD) randomized placebo‐controlled trial: Rationale, noninvasive brain stimulation protocol, and study design",
+    "link": "https://alz-journals.onlinelibrary.wiley.com/doi/abs/10.1002/trc2.12219",
+    "summary": "Introduction Frontotemporal dementia (FTD) is a neurodegenerative disorder for which there is no effective pharmacological treatment.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-analysis-extension-exact-mean-field-theory",
+    "year": 2021,
+    "title": "Analysis and extension of exact mean-field theory with dynamic synaptic currents",
+    "link": "https://www.biorxiv.org/content/10.1101/2021.09.01.458563.abstract",
+    "summary": "Neural mass models such as the Jansen-Rit system provide a practical framework for representing and interpreting electrophysiological activity (–) in both local and global brain ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2021-group-level-montage-optimization-transcranial-electrical",
+    "year": 2021,
+    "title": "Group level montage optimization in transcranial electrical stimulation",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(21)00431-9/fulltext",
+    "summary": "Multichannel transcranial electrical stimulation allows for greater specificity of the induced electric field (E-field) in the brain if tailored with montage optimization algorithms.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-prediction-minimally-conscious-state-responder-patients",
+    "year": 2021,
+    "title": "Prediction of minimally conscious state responder patients to non-invasive brain stimulation using machine learning algorithms",
+    "link": "https://link.springer.com/chapter/10.1007/978-3-030-68763-2_39",
+    "summary": "The right matching of patients to an intended treatment is routinely performed by doctor and physicians in healthcare.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2021-transcranial-direct-current-stimulation-left-dorsolateral-3",
+    "year": 2021,
+    "title": "Transcranial direct current stimulation to the left dorsolateral prefrontal cortex improves cognitive control and its physiological biomarkers in patients with attention …",
+    "link": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(21)00311-5/abstract",
+    "summary": "Background Attention-deficit hyperactivity disorder (ADHD) is a neurodevelopmental disorder associated with significant morbidity and mortality that affects 5% of children and ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2021-modeling-transcranial-electrical-current-stimulation-induced",
+    "year": 2021,
+    "title": "Modeling transcranial electrical current stimulation-induced electric fields in patients with skull plates",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(21)00550-7/fulltext",
+    "summary": "Transcranial electrical stimulation (tES) treatments greatly benefit from designing appropriate electrode montages to target the desired areas of the brain.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-individualized-neural-mass-model-ictal-activity",
+    "year": 2021,
+    "title": "An individualized Neural Mass Model of ictal activity based on GABA-A pathology for personalization of brain stimulation protocols in epilepsy",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(21)00528-3/fulltext",
+    "summary": "The creation of personalized brain network models for therapeutic intervention with brain stimulation is a promising direction of research in epilepsy.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2021-physical-neural-mass-modeling-framework-laminar",
+    "year": 2021,
+    "title": "A physical neural mass modeling framework for laminar cortical circuits in brain stimulation",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(21)00260-6/fulltext",
+    "summary": "Brain function emerges from the interactions of multi-scale networks that may be modeled using neural mass models (NMM)–effective or lumped models of large numbers of neurons ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2021-spherical-harmonics-based-model-electric-field",
+    "year": 2021,
+    "title": "Spherical harmonics based model of electric field effects on neocortical neurons",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(21)00323-5/fulltext",
+    "summary": "Transcranial electrical stimulation (tES) techniques generate electric fields in the brain whose effects on single neurons can be approximated from the cable equation as a ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2021-neural-mass-models-stereotactic-eeg-recordings",
+    "year": 2021,
+    "title": "From neural mass models to stereotactic-EEG recordings",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(21)00430-7/fulltext",
+    "summary": "In the last decades neural mass models (NMM) have been extensively used to model the brain activity during different tasks or under different pathologies.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2021-evaluating-optimal-strategies-electric-field-dosimetry",
+    "year": 2021,
+    "title": "Evaluating optimal strategies for electric field dosimetry from intracranial electrodes",
+    "link": "https://hal.science/hal-03388585/",
+    "summary": "Intracranial electrodes are used clinically for diagnostic (eg in drug-refractory epilepsy) or therapeutic (deep brain stimulation, eg epilepsy) purposes.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2021-local-distributed-fmri-changes-induced-40hz",
+    "year": 2021,
+    "title": "Local and distributed fMRI changes induced by 40Hz gamma tACS of the bilateral dorsolateral prefrontal cortex",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(21)00301-6/fulltext",
+    "summary": "Over the past few years, the possibility of modulating fast brain oscillatory activity in the gamma (γ) band through transcranial alternating current stimulation (tACS) has been ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2021-personalized-multichannel-transcranial-direct-current-electr",
+    "year": 2021,
+    "title": "Personalized multichannel transcranial direct current electrical stimulation guided by SEEG in epilepsy: Clinical and neurophysiological effects",
+    "link": "https://hal.science/hal-03469066/",
+    "summary": "Personalized multichannel transcranial direct current electrical stimulation guided by SEEG in epilepsy: Clinical and neurophysiological effects - Archive ouverte HAL Accéder ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2020-noninvasive-brain-stimulation-space-exploration-opportunitie",
+    "year": 2020,
+    "title": "Noninvasive Brain Stimulation & Space Exploration: Opportunities and Challenges",
+    "link": "https://doi.org/10.1016/j.neubiorev.2020.09.005",
+    "venue": "Neuroscience & Biobehavioral Reviews 119, 294–319, December 2020",
+    "summary": "Review of the opportunities and challenges for noninvasive brain stimulation (TMS and tES) in long-duration spaceflight, where fluid shifts, intracranial pressure changes, radiation, and extreme environments produce cognitive, sleep, visuomotor, and psychological effects.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-deep-learning-convolutional-neural-networks-discriminate",
+    "year": 2020,
+    "title": "Deep learning convolutional neural networks discriminate adult ADHD from healthy individuals on the basis of event-related spectral EEG",
+    "link": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00251/full",
+    "summary": "Attention deficit hyperactivity disorder (ADHD) is a heterogeneous neurodevelopmental disorder that affects 5% of the pediatric and adult population worldwide.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2020-realistic-modeling-mesoscopic-ephaptic-coupling-human",
+    "year": 2020,
+    "title": "Realistic modeling of mesoscopic ephaptic coupling in the human brain",
+    "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007923",
+    "summary": "Several decades of research suggest that weak electric fields may influence neural processing, including those induced by neuronal activity and proposed as a substrate for a ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2020-novel-tdcs-sham-approach-based-model",
+    "year": 2020,
+    "title": "A novel tDCS sham approach based on model-driven controlled shunting",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1935861X1930436X",
+    "summary": "Background Transcranial direct current stimulation (tDCS), a non-invasive brain stimulation technique able to transiently modulate brain activity, is surging as one of the most promising ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-behavioral-electrophysiological-effects-network-based-fronto",
+    "year": 2020,
+    "title": "Behavioral and electrophysiological effects of network-based frontoparietal tDCS in patients with severe brain injury: a randomized controlled trial",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2213158220302631",
+    "summary": "Background Transcranial direct current stimulation (tDCS) may promote the recovery of severely brain-injured patients with disorders of consciousness (DOC).",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-sleep-noninvasive-brain-stimulation-aging-brain",
+    "year": 2020,
+    "title": "Sleep, noninvasive brain stimulation, and the aging brain: challenges and opportunities",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1568163719303034",
+    "summary": "As we age, sleep patterns undergo severe modifications of their micro and macrostructure, with an overall lighter and more fragmented sleep structure.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-impact-networktargeted-multichannel-transcranial-direct-curr",
+    "year": 2020,
+    "title": "Impact of network‐targeted multichannel transcranial direct current stimulation on intrinsic and network‐to‐network functional connectivity",
+    "link": "https://onlinelibrary.wiley.com/doi/abs/10.1002/jnr.24690",
+    "summary": "Dynamics within and between functional resting‐state networks have a crucial role in determining both healthy and pathological brain functioning in humans.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-individual-baseline-performance-electrode-montage-impact",
+    "year": 2020,
+    "title": "Individual baseline performance and electrode montage impact on the effects of anodal tDCS over the left dorsolateral prefrontal cortex",
+    "link": "https://www.frontiersin.org/articles/10.3389/fnhum.2020.00349/full",
+    "summary": "Anodal transcranial direct current stimulation (tDCS), applied over the left dorsolateral prefrontal cortex (lDLPFC), can produce significant effects on working memory (WM) ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-network-mapping-connectivity-alterations-disorder-consciousn",
+    "year": 2020,
+    "title": "Network mapping of connectivity alterations in disorder of consciousness: towards targeted neuromodulation",
+    "link": "https://www.mdpi.com/2077-0383/9/3/828",
+    "summary": "Disorder of consciousness (DoC) refers to a group of clinical conditions that may emerge after brain injury, characterized by a varying decrease in the level of consciousness that can ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-prefrontal-cortex-neuromodulation-enhances-frontal-asymmetry",
+    "year": 2020,
+    "title": "Prefrontal cortex neuromodulation enhances frontal asymmetry and reduces caloric intake in patients with morbid obesity",
+    "link": "https://onlinelibrary.wiley.com/doi/abs/10.1002/oby.22745",
+    "summary": "Objective The objective of this study was to test the feasibility of a combined intervention involving transcranial direct current stimulation (tDCS) on the dorsolateral prefrontal cortex ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-drugresponsive-inhomogeneous-cortical-modulation-direct-curr",
+    "year": 2020,
+    "title": "Drug‐Responsive Inhomogeneous Cortical Modulation by Direct Current Stimulation",
+    "link": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ana.25822",
+    "summary": "Objective Cathodal direct current stimulation (cDCS) induces long‐term depression (LTD)‐like reduction of cortical excitability (DCS‐LTD), which has been tested in the treatment of ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-gnss-reflectometry-earth-remote-sensing",
+    "year": 2020,
+    "title": "GNSS reflectometry for earth remote sensing",
+    "link": "http://web.stanford.edu/group/scpnt/pnt/PNT19/presentation_files/I06-Garrison-GNSS_Reflectometry.pdf",
+    "summary": "GNSS Reflectometry for Earth Remote Sensing Page 1 R a dio NAVIGATIO N lab GNSS Reflectometry for Earth Remote Sensing James L.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2020-intermittent-tacs-during-visual-task-impacts",
+    "year": 2020,
+    "title": "Intermittent tACS during a visual task impacts neural oscillations and LZW complexity",
+    "link": "https://link.springer.com/article/10.1007/s00221-020-05820-z",
+    "summary": "Little is known about how transcranial alternating current stimulation (tACS) interacts with brain activity.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-probing-circuits-conscious-perception-magnetophosphenes",
+    "year": 2020,
+    "title": "Probing the circuits of conscious perception with magnetophosphenes",
+    "link": "https://iopscience.iop.org/article/10.1088/1741-2552/ab97f7/meta",
+    "summary": "Objective.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-clinical-drivers-personalization-transcranial-current-stimul",
+    "year": 2020,
+    "title": "Clinical drivers for personalization of transcranial current stimulation (tES 3.0)",
+    "link": "https://link.springer.com/chapter/10.1007/978-3-030-43356-7_24",
+    "summary": "The brain is a complex, plastic, electrical network where dysfunctions result in neurological disorders.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2020-convolutional-neural-network-mri-segmentation-fast",
+    "year": 2020,
+    "title": "Convolutional neural network MRI segmentation for fast and robust optimization of transcranial electrical current stimulation of the human brain",
+    "link": "https://www.biorxiv.org/content/10.1101/2020.01.29.924985.abstract",
+    "summary": "The segmentation of structural MRI data is an essential step for deriving geometrical information about brain tissues.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2020-multifocal-tdcs-modulates-resting-state-functional",
+    "year": 2020,
+    "title": "Multifocal tDCS modulates resting-state functional connectivity in older adults depending on induced electric field and baseline connectivity",
+    "link": "https://www.biorxiv.org/content/10.1101/2020.05.15.090860.abstract",
+    "summary": "Background Advancing age affects the brain's resting-state functional networks.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-clinical-drivers-personalization",
+    "year": 2020,
+    "title": "Clinical Drivers for Personalization",
+    "link": "https://books.google.com/books?hl=en&lr=&id=taL0DwAAQBAJ&oi=fnd&pg=PA353&dq=%22giulio+ruffini%22&ots=IBo7SGKD_N&sig=0-Y7qd_al6rbvGRVIUCHCyfb1nA",
+    "summary": "The brain is a complex, plastic, electrical network operating at multiple scales.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2020-clinical-trials-investigations",
+    "year": 2020,
+    "title": "Clinical Trials and Investigations",
+    "link": "https://search.proquest.com/openview/065026824e90b8528a8ec8d277caf677/1?pq-origsite=gscholar&cbl=105348",
+    "summary": "Table of Contents Table of Contents Full Text Obesity Volume 28 / Issue 4 April 2020 (Continued) REVIEW Clinical Trials and Investigations 689 Mental Health in Bariatric Surgery: Selection ….",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "2020-transcranial-direct-current-stimulation-modulates-dysexecuti",
+    "year": 2020,
+    "title": "Transcranial Direct Current Stimulation Modulates Dysexecutive Deficits and its Neurophysiological Signatures in Attention-Deficit Hyperactivity Disorder",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2019-reduction-intratumoral-brain-perfusion-noninvasive-transcran",
+    "year": 2019,
+    "title": "Reduction of intratumoral brain perfusion by noninvasive transcranial electrical stimulation",
+    "link": "https://doi.org/10.1126/sciadv.aau9309",
+    "venue": "Science Advances 5, eaau9309, August 2019",
+    "summary": "Patients with glioblastoma or brain metastasis received multichannel tES with montages optimized by personalized biophysical modeling to maximize the field over the tumor; perfusion MRI showed a selective reduction of intratumoral perfusion, with no adverse effects.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2019-deep-learning-eeg-spectrograms-rapid-eye",
+    "year": 2019,
+    "title": "Deep learning with EEG spectrograms in rapid eye movement behavior disorder",
+    "link": "https://www.frontiersin.org/articles/10.3389/fneur.2019.00806/full",
+    "summary": "REM Behavior Disorder (RBD) is now recognized as the prodromal stage of α-synucleinopathies such as Parkinson's disease (PD).",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2019-sham-tdcs-hidden-source-variability-reflections",
+    "year": 2019,
+    "title": "Sham tDCS: A hidden source of variability? Reflections for further blinded, controlled trials",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1935861X18313962",
+    "summary": "Transcranial direct current stimulation (tDCS) is a non-invasive brain stimulation technique increasingly used to modulate neural activity in the living brain.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2019-tdcs-left-dlpfc-modulates-cognitive-physiological",
+    "year": 2019,
+    "title": "tDCS to the left DLPFC modulates cognitive and physiological correlates of executive function in a state-dependent manner",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1935861X19302311",
+    "summary": "Background The use of transcranial Direct Current Stimulation (tDCS) to study anatomical and physiological dynamics and circuits supporting cognition and executive functions in ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2019-algorithmic-complexity-eeg-prognosis-neurodegeneration-idiop",
+    "year": 2019,
+    "title": "Algorithmic complexity of EEG for prognosis of neurodegeneration in idiopathic rapid eye movement behavior disorder (RBD)",
+    "link": "https://link.springer.com/article/10.1007/s10439-018-02112-0",
+    "summary": "Idiopathic rapid eye movement sleep behavior disorder (RBD) is a serious risk factor for neurodegenerative processes such as Parkinson's disease (PD).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2019-deep-convolutional-neural-networks-land-cover",
+    "year": 2019,
+    "title": "Deep convolutional neural networks for land-cover classification with Sentinel-2 images",
+    "link": "https://www.spiedigitallibrary.org/journals/journal-of-applied-remote-sensing/volume-13/issue-2/024525/Deep-convolutional-neural-networks-for-land-cover-classification-with-Sentinel/10.1117/1.JRS.13.024525.short",
+    "summary": "Currently, analyzing satellite images requires an unsustainable amount of manual labor.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2019-evaluating-complexity-fetal-meg-signals-comparison",
+    "year": 2019,
+    "title": "Evaluating complexity of fetal MEG signals: a comparison of different metrics and their applicability",
+    "link": "https://www.frontiersin.org/articles/10.3389/fnsys.2019.00023/full",
+    "summary": "In this work, we aim to investigate whether information based metrics of neural activity are a useful tool for the quantification of consciousness before and shortly after birth.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2019-characterization-non-stationary-nature-steady-state",
+    "year": 2019,
+    "title": "Characterization of the non-stationary nature of steady-state visual evoked potentials using echo state networks",
+    "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218771",
+    "summary": "State Visual Evoked Potentials (SSVEPs) arise from a resonance phenomenon in the visual cortex that is produced by a repetitive visual stimulus.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2019-realistic-modeling-ephaptic-fields-human-brain",
+    "year": 2019,
+    "title": "Realistic modeling of ephaptic fields in the human brain",
+    "link": "https://www.biorxiv.org/content/10.1101/688101.abstract",
+    "summary": "Several decades of research suggest that weak electric fields may influence neural processing, including those induced by neuronal activity and recently proposed as substrate ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2019-deep-learning-approach-event-related-spectral",
+    "year": 2019,
+    "title": "A deep learning approach with event-related spectral EEG data in attentional deficit hyperactivity disorder",
+    "link": "https://www.medrxiv.org/content/10.1101/19005611.abstract",
+    "summary": "Attention deficit hyperactivity disorder (ADHD) is a heterogeneous neurodevelopmental disorder that affects 5% of the pediatric and adult population worldwide.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2019-resting-eyes-closed-beta-phase-high",
+    "year": 2019,
+    "title": "Resting eyes closed beta-phase high gamma-amplitude coupling deficits in children with attention deficit hyperactivity disorder",
+    "link": "https://www.biorxiv.org/content/10.1101/598003.abstract",
+    "summary": "Objective Attention-deficit hyperactivity disorder (ADHD) is the neurobehavioral disorder with the largest prevalence rate in childhood.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2019-deployment-mobile-wireless-eeg-system-record",
+    "year": 2019,
+    "title": "Deployment of a mobile wireless eeg system to record brain activity associated with physical navigation in the blind: A proof of concept",
+    "link": "https://link.springer.com/chapter/10.1007/978-3-030-11051-2_5",
+    "summary": "Little is known about how the brain processes information while navigating without visual cues.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2019-targeted-transcranial-direct-current-stimulation-improves",
+    "year": 2019,
+    "title": "TARGETED TRANSCRANIAL DIRECT CURRENT STIMULATION IMPROVES DUAL-TASK WALKING PERFORMANCE IN OLDER ADULTS",
+    "link": "https://academic.oup.com/innovateage/article-abstract/3/Supplement_1/S794/5616924",
+    "summary": "The public health implications of Alzheimer's disease or related dementias (ADRDs) are significant and have placed considerable pressure on the US healthcare system.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2019-improving-responsiveness-non-invasive-brain-stimulation",
+    "year": 2019,
+    "title": "Improving responsiveness to non-invasive brain stimulation in minimally conscious state patients: a closed-loop approach",
+    "link": "https://orbi.uliege.be/handle/2268/234589",
+    "summary": "Transcranial direct current stimulation (tDCS) applied on the left dorsolateral prefrontal cortex has already been shown to efficiently promote the recovery of conscious awareness ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2019-closed-loop-tcs-technology-enabling-treatment",
+    "year": 2019,
+    "title": "Closed-Loop tCS technology enabling treatment of disorders of consciousness",
+    "link": "https://www.researchgate.net/profile/Giulio-Ruffini/publication/333566632_Closed-Loop_tCS_technology_enabling_treatment_of_disorders_of_consciousness_Introduction_and_Motivation/links/5cf4f34992851c4dd02424ec/Closed-Loop-tCS-technology-enabling-treatment-of-disorders-of-consciousness-Introduction-and-Motivation.pdf",
+    "summary": "Methods: The closed-loop system to be developed shall enable the experimental teams to measure and analyse EEG and to generate complex tDCS patterns driven by the real-time ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2019-strategies-targeting-brain-networks-consciousness-using",
+    "year": 2019,
+    "title": "Strategies for targeting brain networks in consciousness using tCS",
+    "link": "https://www.researchgate.net/profile/Giulio-Ruffini/publication/333566543_Strategies_for_targeting_brain_networks_in_consciousness_using_tCS_Introduction/links/5cf4f3a0299bf1fb185328d0/Strategies-for-targeting-brain-networks-in-consciousness-using-tCS-Introduction.pdf",
+    "summary": "Disorders of Consciousness (DOC) and other consciousness-related alterations can result from completely different events, like traumatic brain injuries (TBI) or functional changes (ie ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2018-multitarget-transcranial-direct-current-stimulation-freezing",
+    "year": 2018,
+    "title": "Multitarget transcranial direct current stimulation for freezing of gait in Parkinson's disease",
+    "link": "https://movementdisorders.onlinelibrary.wiley.com/doi/abs/10.1002/mds.27300",
+    "summary": "Background: Recent findings suggest that transcranial direct current stimulation of the primary motor cortex may ameliorate freezing of gait.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2018-targeting-brain-networks-multichannel-transcranial-current",
+    "year": 2018,
+    "title": "Targeting brain networks with multichannel transcranial current stimulation (tCS)",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2468451118300564",
+    "summary": "The brain is a complex, plastic, electrical network whose dysfunctions result in neurological disorders.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2018-realistic-modeling-transcranial-current-stimulation-electric",
+    "year": 2018,
+    "title": "Realistic modeling of transcranial current stimulation: The electric field in the brain",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2468451118300333",
+    "summary": "Computational models of transcranial current stimulation (tCS) derived from MRI predict the electric field distribution in individual brains with reasonable accuracy and should be used to ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2018-detection-generalized-synchronization-using-echo-state",
+    "year": 2018,
+    "title": "Detection of generalized synchronization using echo state networks",
+    "link": "https://pubs.aip.org/aip/cha/article/28/3/033118/685031",
+    "summary": "Generalized synchronization between coupled dynamical systems is a phenomenon of relevance in applications that range from secure communications to physiological ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2018-concurrent-measurement-cerebral-hemodynamics-electroencephal",
+    "year": 2018,
+    "title": "Concurrent measurement of cerebral hemodynamics and electroencephalography during transcranial direct current stimulation",
+    "link": "https://www.spiedigitallibrary.org/journals/neurophotonics/volume-5/issue-1/015001/Concurrent-measurement-of-cerebral-hemodynamics-and-electroencephalography-during-transcranial-direct/10.1117/1.NPh.5.1.015001.short",
+    "summary": "Transcranial direct current stimulation (tDCS) is currently being used for research and treatment of some neurological and neuropsychiatric disorders, as well as for improvement ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2018-personalization-hybrid-brain-models-neuroimaging-electrophys",
+    "year": 2018,
+    "title": "Personalization of hybrid brain models from neuroimaging and electrophysiology data",
+    "link": "https://www.biorxiv.org/content/10.1101/461350.abstract",
+    "summary": "Personalization is rapidly becoming standard practice in medical diagnosis and treatment.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2018-hypoarousal-non-stationary-adhd-biomarker-based",
+    "year": 2018,
+    "title": "Hypoarousal non-stationary ADHD biomarker based on echo-state networks",
+    "link": "https://www.biorxiv.org/content/10.1101/271858.abstract",
+    "summary": "ABSTRACT Attention-Deficit Hyperactivity Disorder (ADHD) is a neurodevelopmental disorder characterized by inattention, hyperactivity and impulsivity.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2018-deep-learning-using-eeg-spectrograms-prognosis",
+    "year": 2018,
+    "title": "Deep learning using EEG spectrograms for prognosis in idiopathic rapid eye movement behavior disorder (RBD)",
+    "link": "https://www.biorxiv.org/content/10.1101/240267.abstract",
+    "summary": "Abstract REM Behavior Disorder (RBD) is now recognized as the prodromal stage of α-synucleinopathies such as Parkinson's disease (PD).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2018-echo-state-networks-ensemble-ssvep-dynamical",
+    "year": 2018,
+    "title": "Echo state networks ensemble for SSVEP dynamical online detection",
+    "link": "https://www.biorxiv.org/content/10.1101/268581.abstract",
+    "summary": "Background Recent years have witnessed an increased interest in the use of steady state visual evoked potentials (SSVEPs) in brain computer interfaces (BCI), SSVEP is considered ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2018-editorial-overview-neuromodulation",
+    "year": 2018,
+    "title": "Editorial overview: Neuromodulation",
+    "link": "https://doi.org/10.1016/j.cobme.2018.12.001",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2017-comparison-medical-consumer-wireless-eeg-systems",
+    "year": 2017,
+    "title": "Comparison of medical and consumer wireless EEG systems for use in clinical trials",
+    "link": "https://www.frontiersin.org/articles/10.3389/fnhum.2017.00398/full",
+    "summary": "Objectives: To compare quantitative EEG signal and test-retest reliability of medical grade and consumer EEG systems.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2017-multifocal-tdcs-targeting-resting-state-motor",
+    "year": 2017,
+    "title": "Multifocal tDCS targeting the resting state motor network increases cortical excitability beyond traditional tDCS targeting unilateral motor cortex",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1053811917304597",
+    "summary": "Scientists and clinicians have traditionally targeted single brain regions with stimulation to modulate brain function and disease.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2017-algorithmic-information-theory-consciousness",
+    "year": 2017,
+    "title": "An algorithmic information theory of consciousness",
+    "link": "https://academic.oup.com/nc/article-pdf/doi/10.1093/nc/nix019/25024296/nix019.pdf",
+    "summary": "Providing objective metrics of conscious state is of great interest across multiple research and clinical fields—from neurology to artificial intelligence.",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"],
+    "kt": {
+      "link": "https://academic.oup.com/nc/article/2017/1/nix019/4470874",
+      "venue": "Neuroscience of Consciousness",
+      "links": [
+        { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008709" }
+      ],
+      "summary": "Presents an AIT framework for quantifying structured experience from neurophysiological data.  Hypothesizes that compressive generative models by recurrent networks underlie phenomenal structure and self‑awareness; reviews methods such as ERP paradigms, spontaneous state analysis, stimulation, and behavioral measures. [Annotated version](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/nc/2017/1/10.1093_nc_nix019/3/nix019_supp.pdf)"
+    }
+  },
+  {
+    "id": "2017-workshops-sixth-international-braincomputer-interface-meetin",
+    "year": 2017,
+    "title": "Workshops of the sixth international brain–computer interface meeting: brain–computer interfaces past, present, and future",
+    "link": "https://www.tandfonline.com/doi/abs/10.1080/2326263X.2016.1275488",
+    "summary": "Abstract The Sixth International Brain–Computer Interface (BCI) Meeting was held 30 May–3 June 2016 at the Asilomar Conference Grounds, Pacific Grove, California, USA.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2017-lempel-zip-complexity-reference",
+    "year": 2017,
+    "title": "Lempel-Zip Complexity Reference",
+    "link": "https://arxiv.org/abs/1707.09848",
+    "summary": "The aim of this note is to provide some reference facts for LZW---mostly from Thomas and Cover\\cite {Cover: 2006aa} and provide a reference for some metrics that can be derived ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience"]
+  },
+  {
+    "id": "2017-optimized-multielectrode-tdcs-modulates-corticolimbic-networ",
+    "year": 2017,
+    "title": "Optimized multielectrode tDCS modulates corticolimbic networks",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(16)30365-5/abstract",
+    "summary": "Background: Transcranial direct current stimulation (tDCS) is a noninvasive neuromodulatory technique using weak electrical currents to alter cortical excitability ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2017-occipital-tacs-bursts-during-visual-task",
+    "year": 2017,
+    "title": "Occipital tACS bursts during a visual task impact ongoing neural oscillation power, coherence and LZW complexity",
+    "link": "https://www.biorxiv.org/content/10.1101/198788.abstract",
+    "summary": "Little is known about the precise neural mechanisms by which tACS affects the human cortex.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2017-transcranial-direct-current-stimulation-chronic-spinal",
+    "year": 2017,
+    "title": "Transcranial direct current stimulation in chronic spinal cord injury: quantitative EEG study",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(16)30362-X/abstract",
+    "summary": "Background: Existing strategies to enhance motor function following Spinal Cord Injury (SCI) are suboptimal leaving patients with considerable disability.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2017-algorithmic-complexity-eeg-prognosis-biomarker-neurodegenera",
+    "year": 2017,
+    "title": "Algorithmic complexity of EEG as a prognosis biomarker of neurodegeneration in idiopathic rapid eye movement behavior disorder (RBD)",
+    "link": "https://www.biorxiv.org/content/10.1101/200543.abstract",
+    "summary": "Rapid eye movement sleep (REM) behavior disorder (RBD) is a serious risk factor for neurodegenerative ailments such as Parkinson's disease (PD).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2017-eeg-recordings-during-sham-control-transcranial",
+    "year": 2017,
+    "title": "EEG Recordings During Sham Control Transcranial Direct Current Stimulation Protocol",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(16)30361-8/abstract",
+    "summary": "Background: Very little is known about how transcranial direct current stimulation (tDCS) affects the brain while it is being administered.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2017-electrophysiological-mechanisms-tdcs-modulation-executive-fu",
+    "year": 2017,
+    "title": "Electrophysiological mechanisms of tDCS modulation of executive functions",
+    "link": "https://lauradubreuilvall.com/uploads/Electrophysiological%20mechanisms%20of%20tDCS%20modulation%20of%20executive%20functions.pdf",
+    "summary": "METHODS Our results show that ERPs related to executive functions are modulated by anodal tDCS applied over DLPFC in healthy adults.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2017-proceedings-8-tacs-bursts-slows-your",
+    "year": 2017,
+    "title": "Proceedings# 8. tACS bursts slows your perception: increased RT in a speed of change detection task",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(17)30759-3/abstract",
+    "summary": "Synchronization in the gamma frequency band (30-100Hz) has been observed in a large body of cognitive functions and thus, proposed as a neural mechanism necessary for ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2017-deep-networks-using-auto-encoders-pd",
+    "year": 2017,
+    "title": "Deep networks using auto-encoders for PD prodromal analysis",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2017-motor-evoked-potential-changes-response-transcranial",
+    "year": 2017,
+    "title": "Motor evoked potential changes in response to transcranial direct current stimulation correlate with quantitative EEG changes in subjects with chronic …",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(17)30735-0/abstract",
+    "summary": "Background Transcranial direct current stimulation (tDCS) is emerging as a promising method to treat motor and sensory impairment following neurological disorders such as ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2017-algorithmic-information-theory-consciousness-annotated",
+    "year": 2017,
+    "title": "An algorithmic information theory of consciousness (annotated)",
+    "link": "https://pdfs.semanticscholar.org/352a/afa4954ab06ec007c5bd1d2ac204288fe2ac.pdf",
+    "summary": "Providing objective metrics of conscious state is of great interest across multiple research and clinical fields—from neurology to artificial intelligence.",
+    "pages": ["publications"],
+    "topics": ["Kolmogorov Theory"]
+  },
+  {
+    "id": "2016-eeg-driven-rnn-classification-prognosis-neurodegeneration",
+    "year": 2016,
+    "title": "EEG-driven RNN classification for prognosis of neurodegeneration in at-risk patients",
+    "link": "https://link.springer.com/chapter/10.1007/978-3-319-44778-0_36",
+    "summary": "Abstract REM Behavior Disorder (RBD) is a serious risk factor for neurodegenerative diseases such as Parkinson's disease (PD).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2016-opportunities-guided-multichannel-non-invasive-transcranial",
+    "year": 2016,
+    "title": "Opportunities for guided multichannel non-invasive transcranial current stimulation in poststroke rehabilitation",
+    "link": "https://www.frontiersin.org/articles/10.3389/fneur.2016.00021/full",
+    "summary": "Stroke is a leading cause of serious long-term disability worldwide.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2016-models-networks-algorithmic-complexity",
+    "year": 2016,
+    "title": "Models, networks and algorithmic complexity",
+    "link": "https://arxiv.org/abs/1612.05627",
+    "summary": "I aim to show that models, classification or generating functions, invariances and datasets are algorithmically equivalent concepts once properly defined, and provide some concrete ….",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"],
+    "kt": {
+      "title": "MODELS, NETWORKS AND ALGORITHMIC COMPLEXITY",
+      "venue": "arXiv",
+      "links": [
+        { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008703" }
+      ],
+      "summary": "Demonstrates that models, classification functions, invariances, and datasets are algorithmically equivalent.  Shows how neural networks implement these models and fall into a descriptive power hierarchy aligned with recursive‑function theory."
+    }
+  },
+  {
+    "id": "2016-evaluation-electric-field-brain-during-transcranial",
+    "year": 2016,
+    "title": "Evaluation of the electric field in the brain during transcranial direct current stimulation: a sensitivity analysis",
+    "link": "https://ieeexplore.ieee.org/abstract/document/7591062/",
+    "summary": "The use of computational modeling studies accounts currently for the best approach to predict the electric field (E-field) distribution in transcranial direct current stimulation.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2016-synthetic-tactile-perception-induced-transcranial-alternatin",
+    "year": 2016,
+    "title": "Synthetic tactile perception induced by transcranial alternating-current stimulation can substitute for natural sensory stimulus in behaving rabbits",
+    "link": "https://www.nature.com/articles/srep19753",
+    "summary": "The use of brain-derived signals for controlling external devices has long attracted the attention from neuroscientists and engineers during last decades.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2016-concurrent-diffuse-optical-measurement-cerebral-hemodynamics",
+    "year": 2016,
+    "title": "Concurrent diffuse optical measurement of cerebral hemodynamics and EEG during transcranial direct current stimulation (tDCS) in humans",
+    "link": "https://opg.optica.org/abstract.cfm?uri=cancer-2016-JW3A.33",
+    "summary": "We present measurements of cerebral hemodynamics with diffuse optical monitor and electroencephalography (EEG) during transcranial direct current stimulation (tDCS) ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2016-conscious-brain-brain-communication-using-noninvasive",
+    "year": 2016,
+    "title": "Conscious brain-to-brain communication using noninvasive technologies",
+    "link": "https://dialnet.unirioja.es/servlet/articulo?codigo=5899153",
+    "summary": "Conscious Brain-to-Brain Communication Using Noninvasive Technologies - Dialnet Ayuda ¿En qué podemos ayudarle? × Buscar en la ayuda Buscar Consultar la ayuda ¿En qué ….",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2015-intensity-dependent-effects-transcranial-direct-current",
+    "year": 2015,
+    "title": "Intensity dependent effects of transcranial direct current stimulation on corticospinal excitability in chronic spinal cord injury",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0003999314012660",
+    "summary": "Objective To investigate the effects of anodal transcranial direct current stimulation (a-tDCS) intensity on corticospinal excitability and affected muscle activation in individuals with ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2015-bistatic-radar-measurements-significant-wave-height",
+    "year": 2015,
+    "title": "Bistatic radar measurements of significant wave height using signals of opportunity in L-, S-, and Ku-bands",
+    "link": "https://ieeexplore.ieee.org/abstract/document/7270302/",
+    "summary": "This paper compares the retrieval of significant wave height (SWH) from reflected signals of opportunity in the L-band, S-band, and Ku-band.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2015-application-reciprocity-theorem-eeg-inversion-optimization",
+    "year": 2015,
+    "title": "Application of the reciprocity theorem to EEG inversion and optimization of EEG-driven transcranial current stimulation (tCS, including tDCS, tACS, tRNS)",
+    "link": "https://arxiv.org/abs/1506.04835",
+    "summary": "Multichannel transcranial current stimulation (tCS) systems offer the possibility of EEG-guided optimized, non-invasive brain stimulation.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2015-conscious-brain-brain-communication-humans-using",
+    "year": 2015,
+    "title": "Conscious brain-to-brain communication in humans using non-invasive technologies",
+    "link": "https://www.brainstimjrnl.com/article/S1935-861X(15)00471-4/abstract",
+    "summary": "The recent development of brain-computer interfaces (BCI) has provided an important element for the creation of brain-tobrain communication systems, and precise brain ….",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2015-optimized-multielectrode-tdcs-modulates-corticolimbic-networ",
+    "year": 2015,
+    "title": "Optimized Multielectrode tDCS Modulates Corticolimbic Networks: A Placebo-controlled Crossover Study",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2014-optimization-multifocal-transcranial-current-stimulation-wei",
+    "year": 2014,
+    "title": "Optimization of multifocal transcranial current stimulation for weighted cortical pattern targeting from realistic modeling of electric fields",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1053811913012068",
+    "summary": "Recently, multifocal transcranial current stimulation (tCS) devices using several relatively small electrodes have been used to achieve more focal stimulation of specific cortical ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2014-conscious-brain-brain-communication-humans-using",
+    "year": 2014,
+    "title": "Conscious brain-to-brain communication in humans using non-invasive technologies",
+    "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105225&onwardjourney=584162_c1",
+    "summary": "Human sensory and motor systems provide the natural means for the exchange of information between individuals, and, hence, the basis for human civilization.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2014-sar-altimeter-backscattered-waveform-model",
+    "year": 2014,
+    "title": "SAR altimeter backscattered waveform model",
+    "link": "https://ieeexplore.ieee.org/abstract/document/6856147/",
+    "summary": "The backscatters power single-look waveform recorded by a synthetic aperture radar altimeter is approximated in a closed-form model.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2014-quantitative-eeg-braincomputer-interfaces",
+    "year": 2014,
+    "title": "Quantitative EEG for Brain–Computer Interfaces",
+    "link": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.1201/b17605-11&type=chapterpdf",
+    "summary": "This chapter attempts to give different examples of applications of quantitative EEG (qEEG) for the realization of brain–computer interfaces (BCIs).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2014-transcranial-electrical-stimulation-animals",
+    "year": 2014,
+    "title": "Transcranial electrical stimulation in animals",
+    "link": "https://www.sciencedirect.com/science/article/pii/B9780124047044000053",
+    "summary": "Although the number of publications concerning the potential use of transcranial electrical stimulation (tES) in human brain studies as well as in the treatment of selected human ….",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2014-advanced-machine-learning-classification-eeg-traits",
+    "year": 2014,
+    "title": "Advanced Machine Learning for classification of EEG traits as Parkinson's biomarker",
+    "link": "https://www.frontiersin.org/10.3389/conf.fninf.2014.18.00071/event_abstract",
+    "summary": "We aim to develop non-invasive, low-cost preclinical markers for synucleinopathies (Parkinson's Disease-PD or Dementia with Lewy Bodies-DLB) with impact on ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2014-advanced-sar-simulator-multi-beam-interferometric",
+    "year": 2014,
+    "title": "Advanced sar simulator with multi-beam interferometric capabilities",
+    "link": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/9243/924303/Advanced-SAR-simulator-with-multi-beam-interferometric-capabilities/10.1117/12.2067201.short",
+    "summary": "State of the art simulations are of great interest when designing a new instrument, studying the imaging mechanisms due to a given scenario or for inversion algorithm design as they ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2014-dual-beam-interferometric-simulator-wavemill-instrument",
+    "year": 2014,
+    "title": "A Dual-Beam Interferometric Simulator for Wavemill Instrument Assessment",
+    "link": "https://ieeexplore.ieee.org/abstract/document/6856918/",
+    "summary": "In the framework of the studies on the Wavemill concept, an End-to-End simulator has been developed in order to asses the different configurations and related sensitivity of a wide ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2013-electric-field-cortex-during-transcranial-current",
+    "year": 2013,
+    "title": "The electric field in the cortex during transcranial current stimulation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1053811912012190",
+    "summary": "The electric field in the cortex during transcranial current stimulation was calculated based on a realistic head model derived from structural MR images.",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2013-effects-transcranial-direct-current-stimulation-tdcs",
+    "year": 2013,
+    "title": "Effects of transcranial Direct Current Stimulation (tDCS) on cortical activity: a computational modeling study",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1935861X11001926",
+    "summary": "Although it is well-admitted that transcranial Direct Current Stimulation (tDCS) allows for interacting with brain endogenous rhythms, the exact mechanisms by which externally ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2013-oscillatory-transcranial-current-stimulation-scalp-eeg",
+    "year": 2013,
+    "title": "From oscillatory transcranial current stimulation to scalp EEG changes: a biophysical and physiological modeling study",
+    "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0057330",
+    "summary": "Both biophysical and neurophysiological aspects need to be considered to assess the impact of electric fields induced by transcranial current stimulation (tCS) on the cerebral ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2013-guest-editorial-special-issue-noninvasive-electromagnetic",
+    "year": 2013,
+    "title": "Guest editorial: special issue on noninvasive electromagnetic brain stimulation",
+    "link": "https://ieeexplore.ieee.org/abstract/document/6514149/",
+    "summary": "For several decades, electromagnetic brain stimulation for clinical applications has been investigated mainly with invasive techniques, such as deep brain stimulation (DBS), and this ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2012-transcranial-current-brain-stimulation-tcs-models",
+    "year": 2012,
+    "title": "Transcranial current brain stimulation (tCS): models and technologies",
+    "link": "https://ieeexplore.ieee.org/abstract/document/6290404/",
+    "summary": "In this paper, we provide a broad overview of models and technologies pertaining to transcranial current brain stimulation (tCS), a family of related noninvasive techniques ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2012-transcranial-direct-current-stimulation-modulates-synaptic",
+    "year": 2012,
+    "title": "Transcranial direct-current stimulation modulates synaptic mechanisms involved in associative learning in behaving rabbits",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.1121147109",
+    "summary": "Transcranial direct-current stimulation (tDCS) is a noninvasive brain stimulation technique that has been successfully applied for modulation of cortical excitability.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
+    "id": "2012-global-navigation-satellite-systems-reflectometry-remote",
+    "year": 2012,
+    "title": "Global navigation satellite systems reflectometry as a remote sensing tool for agriculture",
+    "link": "https://www.mdpi.com/2072-4292/4/8/2356",
+    "summary": "The use of Global Navigation Satellite Systems (GNSS) signals for remote sensing applications, generally referred to as GNSS-Reflectometry (GNSS-R), is gaining increasing ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2012-electro-physiological-data-fusion-stress-detection",
+    "year": 2012,
+    "title": "Electro-physiological data fusion for stress detection",
+    "link": "https://ebooks.iospress.nl/volumearticle/22077",
+    "summary": "In this work we describe the performance evaluation of a system for stress detection.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2012-relationship-between-transcranial-current-stimulation-electr",
+    "year": 2012,
+    "title": "The relationship between transcranial current stimulation electrode montages and the effect of the skull orbital openings",
+    "link": "https://ieeexplore.ieee.org/abstract/document/6346060/",
+    "summary": "Due to its low electric conductivity, the skull has a major impact on the electric field distribution in the brain in transcranial current stimulation (tCS).",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "Brain stimulation"]
+  },
+  {
+    "id": "2012-electrophysiological-biometrics-opportunities-risks",
+    "year": 2012,
+    "title": "Electrophysiological biometrics: opportunities and risks",
+    "link": "https://link.springer.com/chapter/10.1007/978-94-007-3892-8_7",
+    "summary": "The use of electrophysiological signals as features to authenticate subjects is a novel approach to biometrics.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2011-realidad-y-responsabilidad-legal",
+    "year": 2011,
+    "title": "Realidad y responsabilidad legal",
+    "link": "https://publicacions.iec.cat/repository/pdf/00000221/00000049.pdf",
+    "summary": "Aquesta comunicació pretén plantejar la qüestió de la responsabilitat legal en el context de les noves realitats científiques i en concret respecte de la intel· ligència artificial i la realitat ….",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "2010-proxemics-multiple-dynamic-characters-immersive-virtual",
+    "year": 2010,
+    "title": "Proxemics with multiple dynamic characters in an immersive virtual environment",
+    "link": "https://dl.acm.org/doi/abs/10.1145/1857893.1857896",
+    "summary": "An experiment was carried out to examine the impact on electrodermal activity of people when approached by groups of one or four virtual characters at varying distances.",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "2010-cryosat-2-sar-lrm-fbr-quantitative",
+    "year": 2010,
+    "title": "CryoSat-2: From SAR to LRM (FBR) for quantitative precision comparison over identical sea state",
+    "link": "https://www.satoc.eu/projects/samosa/docs/SAMOSA_COSPAR_RDSAR.pdf",
+    "summary": "The use of Synthetic Aperture Radar (SAR) techniques in conventional altimetry—ie, Delay Doppler Altimetry (DDA)—was first introduced by RK Raney in 1998 [1].",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2010-effects-transcranial-direct-current-stimulation-tdcs",
+    "year": 2010,
+    "title": "Effects of transcranial direct current stimulation (tDCS) on sensory evoked potentials",
+    "link": "https://hal.science/hal-00553425/",
+    "summary": "We present a combined experimental/computational modeling approach aimed at studying the effects of transcranial Direct Current Stimulation (tDCS) on neuronal systems.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2010-effects-transcranial-direct-current-stimulation-tdcs-2",
+    "year": 2010,
+    "title": "EFFECTS OF TRANSCRANIAL DIRECT CURRENT STIMULATION (tDCS) ON SENSORY EVOKED POTENTIALS: A COMPUTATIONAL MODELING STUDY",
+    "link": "https://hal.science/file/index/docid/553425/filename/NEUROCOMP2010_0028_788d9552821a1eedf5fb67bd5ff045a8.pdf",
+    "summary": "We present a combined experimental/computational modeling approach aimed at studying the effects of transcranial Direct Current Stimulation (tDCS) on neuronal systems.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation", "EEG and biomarkers"]
+  },
+  {
+    "id": "2010-hive-2010-abstract",
+    "year": 2010,
+    "title": "HIVE 2010 Abstract",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "2009-multimodal-physiological-biometrics-authentication",
+    "year": 2009,
+    "title": "Multimodal physiological biometrics authentication",
+    "link": "https://books.google.com/books?hl=en&lr=&id=fefutm-Dhy0C&oi=fnd&pg=PA461&dq=%22giulio+ruffini%22&ots=ey9RCm67dj&sig=HNiEnTXLE5cXh0NXflso1qS7wLw",
+    "summary": "The term biometry is derived from the Greek words “bios”(life) and “metron”(measure).",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2009-sar-altimeter-retracker-performance-bound-over",
+    "year": 2009,
+    "title": "SAR altimeter retracker performance bound over water surfaces",
+    "link": "https://ieeexplore.ieee.org/abstract/document/5417633/",
+    "summary": "SAR altimeter retracker performance bound over water surfaces Page 1 SAR ALTIMETER RETRACKER PERFORMANCE BOUND OVER WATER SURFACES Cristina Martin-Puig and ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2009-reality-simplicity",
+    "year": 2009,
+    "title": "Reality as simplicity",
+    "link": "https://arxiv.org/abs/0903.1193",
+    "summary": "The aim of this paper is to study the relevance of simplicity and its formal representation as Kolmogorov or algorithmic complexity in the cognitive sciences.",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"],
+    "kt": {
+      "title": "Reality as Simplicity",
+      "venue": "arXiv",
+      "links": [
+        { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008701" }
+      ],
+      "summary": "Argues that all human experience is built from algorithmic models seeking simplicity.  Develops a hierarchy of processing levels where the brain selects the simplest model consistent with data, illustrating applications in mismatch negativity and Presence research."
+    }
+  },
+  {
+    "id": "2009-market-analysis-presence-technologies-applications-update",
+    "year": 2009,
+    "title": "Market Analysis of Presence Technologies and Applications: an Update",
+    "link": "https://www.researchgate.net/profile/Gianluca-Zaffiro/publication/233800069_Market_analysis_of_Presence_technologies_and_applications_an_update/links/09e4150b9e90533232000000/Market-analysis-of-Presence-technologies-and-applications-an-update.pdf",
+    "summary": "This paper focuses on an extensive market analysis done under the framework of the Peach coordination action, a project funded by the European Union Future Emerging Technologies ….",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "2008-starfast-wireless-wearable-eeg-ecg-biometric",
+    "year": 2008,
+    "title": "STARFAST: A wireless wearable EEG/ECG biometric system based on the ENOBIO sensor",
+    "link": "https://www.academia.edu/download/46394387/STARFAST_a_Wireless_Wearable_EEGECG_Biom20160611-77548-5dnf7d.pdf",
+    "summary": "We present a wearable, wireless biometry system based on the new ENOBIO 4-channel electrophysiology recording device developed at Starlab.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2008-soil-moisture-monitorization-using-gnss-reflected",
+    "year": 2008,
+    "title": "Soil moisture monitorization using GNSS reflected signals",
+    "link": "https://arxiv.org/abs/0805.1881",
+    "summary": "The use of GNSS signals as a source of opportunity for remote sensing applications, GNSS-R, has been a research area of interest for more than a decade.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2008-first-china-ocean-reflection-experiment-using",
+    "year": 2008,
+    "title": "First China ocean reflection experiment using coastal GNSS-R",
+    "link": "https://link.springer.com/article/10.1007/s11434-008-0110-2",
+    "summary": "It is a new way for oceanographic remote sensing using the GNSS-Reflection technique.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2008-theoretical-model-sar-altimeter-over-water",
+    "year": 2008,
+    "title": "Theoretical model of SAR altimeter over water surfaces",
+    "link": "https://ieeexplore.ieee.org/abstract/document/4779328/",
+    "summary": "This paper provides a brief overview of the objectives and methodology of the ESA funded project SAMOSA:\" Development of SAR Altimetry Studies and Applications over Ocean ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2008-enobio-wearable-wireless-4-channel-electrophysiology",
+    "year": 2008,
+    "title": "ENOBIO: wearable, wireless, 4-channel electrophysiology recording system optimized for dry electrodes",
+    "link": "https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=1b256141871a6737c242dbb2df0e2e2bcc3a7b30",
+    "summary": "ENOBIO is a 4 channel wireless EEG/EOG/ECG/EMG system.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2008-sar-altimetry-applications-over-water",
+    "year": 2008,
+    "title": "SAR altimetry applications over water",
+    "link": "https://arxiv.org/abs/0802.0804",
+    "summary": "The application of Synthetic Aperture Radar (SAR) techniques to classical radar altimetry offers the potential for greatly improved Earth surface mapping.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2008-market-overview-presence-technologies-applications",
+    "year": 2008,
+    "title": "A market overview on Presence technologies and applications",
+    "link": "https://www.academia.edu/download/33636486/zaffiro.pdf",
+    "summary": "This paper focuses on an extensive market analysis done under the framework of the Peach coordination action, a project funded by the European Union Future Emerging Technologies ….",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "2008-project-presentation",
+    "year": 2008,
+    "title": "Project Presentation",
+    "link": "https://trimis.ec.europa.eu/system/files/project/documents/20121025_130958_81767_SAFERIDER_D10_1_Project_Presentation.pdf",
+    "summary": "The SAFERIDER project, funded within the 7th Framework-Programme of the DG Information Society &Media, aims to study the potential of ADAS/IVIS integration on ….",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "2007-unobtrusive-biometric-system-based-electroencephalogram-anal",
+    "year": 2007,
+    "title": "Unobtrusive biometric system based on electroencephalogram analysis",
+    "link": "https://link.springer.com/content/pdf/10.1155/2008/143728.pdf",
+    "summary": "Features extracted from electroencephalogram (EEG) recordings have proved to be unique enough between subjects for biometric applications.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2007-enobio-dry-electrophysiology-electrode-first-human",
+    "year": 2007,
+    "title": "ENOBIO dry electrophysiology electrode; first human trial plus wireless electrode system",
+    "link": "https://ieeexplore.ieee.org/abstract/document/4353895/",
+    "summary": "This paper presents the results of the first human trials with the ENOBIO electrophysiology electrode prototype plus the initial results of a new wireless prototype with flexible electrodes ….",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2007-potential-synergetic-use-gnss-r-signals",
+    "year": 2007,
+    "title": "Potential synergetic use of GNSS-R signals to improve the sea-state correction in the sea surface salinity estimation: Application to the SMOS mission",
+    "link": "https://ieeexplore.ieee.org/abstract/document/4261079/",
+    "summary": "It is accepted that the best way to monitor sea surface salinity (SSS) on a global basis is by means of L-band radiometry.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2007-oceanpal-monitoring-sea-state-gnss-r",
+    "year": 2007,
+    "title": "Oceanpal®: Monitoring sea state with a GNSS-R coastal instrument",
+    "link": "https://ieeexplore.ieee.org/abstract/document/4424004/",
+    "summary": "Oceanpal® is a coastal instrument developed at Starlab for operational remote sensing of the ocean surface, with potential direct applications to snow/ice mapping and soil moisture ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2007-information-complexity-brains-reality-kolmogorov-manifesto",
+    "year": 2007,
+    "title": "Information, complexity, brains and reality (Kolmogorov Manifesto)",
+    "link": "https://arxiv.org/abs/0704.1147",
+    "summary": "I discuss several aspects of information theory and its relationship to physics and neuroscience.",
+    "pages": ["kt", "publications"],
+    "topics": ["Kolmogorov Theory"],
+    "kt": {
+      "title": "Information, complexity, brains, and reality (Kolmogorov Manifesto)",
+      "venue": "arXiv",
+      "links": [
+        { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.21008697" }
+      ],
+      "summary": "Proposes that cognition can be understood as the search for programs approaching the Solomonoff–Kolmogorov–Chaitin complexity limit.  Introduces “reality” as a mental model constructed by compressing and interpreting coherent sensory inputs."
+    }
+  },
+  {
+    "id": "2007-d3-1-visions-roadmaps-era-issue",
+    "year": 2007,
+    "title": "D3. 1 Visions, Roadmaps, the ERA [Issue I]",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "2006-dry-electrophysiology-electrode-using-cnt-arrays",
+    "year": 2006,
+    "title": "A dry electrophysiology electrode using CNT arrays",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0924424706003980",
+    "summary": "We describe the design of a dry electrode sensor for biopotential measurement applications (ENOBIO) designed to eliminate the noise and inconvenience associated to the use of ….",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2006-revisit-gnss-r-code-range-precision",
+    "year": 2006,
+    "title": "A revisit to the GNSS-R code range precision",
+    "link": "https://arxiv.org/abs/physics/0606180",
+    "summary": "We address the feasibility of a GNSS-R code-altimetry space mission and more specifically a dominant term of its error budget: the reflected-signal range precision.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2006-enobio-first-tests-dry-electrophysiology-electrode",
+    "year": 2006,
+    "title": "Enobio-first tests of a dry electrophysiology electrode using carbon nanotubes",
+    "link": "https://ieeexplore.ieee.org/abstract/document/4462131/",
+    "summary": "We describe the development and first tests of ENOBIO, a dry electrode sensor concept for biopotential applications.",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2005-combined-ica-loreta-analysis-mismatch-negativity",
+    "year": 2005,
+    "title": "Combined ICA-LORETA analysis of mismatch negativity",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1053811904007116",
+    "summary": "A major challenge for neuroscience is to map accurately the spatiotemporal patterns of activity of the large neuronal populations that are believed to underlie computing in the ….",
+    "pages": ["neuroscience", "publications"],
+    "topics": ["Computational neuroscience", "EEG and biomarkers"]
+  },
+  {
+    "id": "2005-ionospheric-tomography-using-gnss-reflections",
+    "year": 2005,
+    "title": "Ionospheric tomography using GNSS reflections",
+    "link": "https://ieeexplore.ieee.org/abstract/document/1386503/",
+    "summary": "We report a preliminary analysis of the impact of Global Navigation Satellite System Reflections (GNSS-R) data on ionospheric monitoring over the oceans.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2005-roadmap-gmes-operational-oceanography-mission",
+    "year": 2005,
+    "title": "Roadmap for a GMES operational oceanography mission",
+    "link": "https://adsabs.harvard.edu/full/2005ESASP.597E..42D",
+    "summary": "Roadmap for a GMES Operational Oceanography Mission ADS Classic is now deprecated.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2005-new-development-nano-microsensors-monitoring-sleep",
+    "year": 2005,
+    "title": "New development of nano-and microsensors for monitoring of sleep and sleepiness",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2004-eddy-experiment-accurate-gnssr-ocean-altimetry",
+    "year": 2004,
+    "title": "The Eddy Experiment: Accurate GNSS‐R ocean altimetry from low altitude aircraft",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2004GL019994",
+    "summary": "During the Eddy Experiment, two synchronous GPS receivers were flown at 1 km altitude to collect L1 signals and their reflections from the sea surface for assessment of altimetric ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2004-sea-state-monitoring-using-coastal-gnssr",
+    "year": 2004,
+    "title": "Sea state monitoring using coastal GNSS‐R",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2004GL020680",
+    "summary": "We report on a coastal experiment to study GPS L1 reflections.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2004-eddy-experiment-gnssr-speculometry-directional-searoughness",
+    "year": 2004,
+    "title": "The Eddy Experiment: GNSS‐R speculometry for directional sea‐roughness retrieval from low altitude aircraft",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2004GL020991",
+    "summary": "We report the retrieval of sea surface directional mean square slope from Global Navigation Satellite System Reflections (GNSS‐R) Delay‐Doppler‐Map (DDM) data collected during an ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2004-gnss-r-interferometric-complex-field-coherence",
+    "year": 2004,
+    "title": "On the GNSS-R interferometric complex field coherence time",
+    "link": "https://arxiv.org/abs/physics/0406084",
+    "summary": "In this paper we focus on the microwave bistatic scattering process, with the aim of deriving an expression for the interferometric complex field auto-correlation function from a static ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2003-mediterranean-balloon-experiment-ocean-wind-speed",
+    "year": 2003,
+    "title": "Mediterranean balloon experiment: Ocean wind speed sensing from the stratosphere, using GPS reflections",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0034425703001767",
+    "summary": "The MEditerranean Balloon EXperiment (MEBEX), conducted in August 99 from the middle–up stratosphere, was designed to assess the wind retrieval sensitivity of Global Navigation ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2003-oceanpal-instrument-remote-sensing-ocean-other",
+    "year": 2003,
+    "title": "Oceanpal: an instrument for remote sensing of the ocean and other water surfaces using GNSS reflections",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0422989403800259",
+    "summary": "This paper describes Oceanpal, an inexpensive, all-weather, passive instrument concept for remote sensing of the ocean and other water surfaces.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2002-spherical-harmonics-interpolation-computation-laplacians-gau",
+    "year": 2002,
+    "title": "Spherical harmonics interpolation, computation of laplacians and gauge theory",
+    "link": "https://arxiv.org/abs/physics/0206007",
+    "summary": "The aim in this note is to define an algorithm to carry out minimal curvature spherical harmonics interpolation, which is then used to calculate the Laplacian for multi-electrode ….",
+    "pages": ["publications"],
+    "topics": ["EEG and biomarkers"]
+  },
+  {
+    "id": "2002-paris-altimetry-l1-frequency-data-bridge",
+    "year": 2002,
+    "title": "PARIS Altimetry with L1 Frequency Data from the Bridge 2 Experiment",
+    "link": "https://arxiv.org/abs/physics/0212055",
+    "summary": "A portion of 20 minutes of the GPS signals collected during the Bridge 2 experimental campaign, performed by ESA, have been processed.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2002-ionospheric-h-atom-tomography-feasibility-study",
+    "year": 2002,
+    "title": "Ionospheric (H-atom) Tomography: a Feasibility Study using GNSS Reflections",
+    "link": "https://arxiv.org/abs/physics/0212087",
+    "summary": "In this report we analyze the feasibility of ionospheric monitoring using GNSS technology.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2001-stationary-phase-coherent-state-path-integrals",
+    "year": 2001,
+    "title": "Stationary phase in Coherent State Path Integrals",
+    "link": "https://arxiv.org/abs/math-ph/0101026",
+    "summary": "In applying the stationary phase approximation to coherent state path integrals a difficulty occurs; there are no classical paths that satisfy the boundary conditions of the path integral ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2000-use-gps-buoys-determination-oceanic-variables",
+    "year": 2000,
+    "title": "The use of GPS buoys in the determination of oceanic variables",
+    "link": "https://www.jstage.jst.go.jp/article/eps1998/52/11/52_11_1113/_article/-char/ja/",
+    "summary": "GPS observables taken from light-weight GPS buoys more than 80 km from the GPS reference stations have been analysed using different noise models in the parameter ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2000-preliminary-results-gps-reflections-mediterranean-balloon",
+    "year": 2000,
+    "title": "Preliminary results from the GPS-reflections mediterranean balloon experiment (GPSR-MEBEX)",
+    "link": "https://ntrs.nasa.gov/citations/20000091035",
+    "summary": "An experiment to collect bistatically scattered GPS signals from a balloon at 37 km altitude has been conducted.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "2000-paris-interferometric-processor-analysis-experimental-result",
+    "year": 2000,
+    "title": "PARIS Interferometric Processor Analysis and Experimental Results: Theoretical Feasibility Analysis",
+    "link": "https://arxiv.org/abs/physics/0011027",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "1999-pim-aided-kalman-filter-gps-tomography",
+    "year": 1999,
+    "title": "A PIM-aided kalman filter for GPS tomography of the ionospheric electron content",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1464191799000136",
+    "summary": "We develop the formalism to perform PIM-based stochastic tomography of the ionospheric electron content with a Kalman filter, in which the inversion problem associated with four ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "1999-analysis-water-vapor-spatio-temporal-structure",
+    "year": 1999,
+    "title": "Analysis of Water Vapor spatio-temporal structure over the Madrid Area using GPS data",
+    "link": "https://arxiv.org/abs/physics/9907006",
+    "summary": "We have analyzed Zenith Wet Delay (ZWD) time series from an experiment over the Madrid (Spain) area obtained from 5 GPS receivers using two different techniques.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "1998-gps-tomography-ionospheric-electron-content-correlation",
+    "year": 1998,
+    "title": "GPS tomography of the ionospheric electron content with a correlation functional",
+    "link": "https://ieeexplore.ieee.org/abstract/document/655324/",
+    "summary": "The authors develop a minimization functional in order to regularize the inverse problem associated with three-dimensional (3D) ionospheric stochastic tomography.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "1998-analysis-ionospheric-electron-density-distribution-gps",
+    "year": 1998,
+    "title": "Analysis of ionospheric electron density distribution from GPS/MET occultations",
+    "link": "https://ieeexplore.ieee.org/abstract/document/662724/",
+    "summary": "The authors present results from analysis of GPS/MET occultation data obtained from the University Corporation for Atmospheric Research database.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "1998-four-approaches-quantization-relativistic-particle",
+    "year": 1998,
+    "title": "Four approaches to quantization of the relativistic particle",
+    "link": "https://arxiv.org/abs/gr-qc/9806058",
+    "summary": "The connection between four different approaches to quantization of the relativistic particle is studied: reduced phase space quantization, Dirac quantization, BRST quantization, and ….",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "1997-replica-symmetric-approach-hidden-layer-feature",
+    "year": 1997,
+    "title": "Replica-Symmetric Approach to a Hidden-Layer Feature Detector",
+    "link": "https://www.worldscientific.com/doi/abs/10.1142/S0129183197000989",
+    "summary": "We take further the study of a learning-generalization process in a hidden-layer network for a given three-bit feature distinction by application of the replica method.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "1995-quantization-simple-parametrized-systems",
+    "year": 1995,
+    "title": "Quantization of simple parametrized systems",
+    "link": "https://search.proquest.com/openview/5aa45c47da1b83d1a53bfd396588f8f6/1?pq-origsite=gscholar&cbl=18750&diss=y",
+    "summary": "INFORMATION TO USERS Page 1 INFORMATION TO USERS This manuscript has been reproduced from the microfilm master.",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "unknown-grand-challenge-presence",
+    "year": "Unknown",
+    "title": "A Grand Challenge for Presence",
+    "link": "https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=9d67e0b73552795d9cf8ee7ad9eea676be99f17a",
+    "summary": "How do we create the experience we call reality? How does it affect and is affected by the way we relate to others? How are rapidly evolving interaction technologies changing it ….",
+    "pages": ["publications"],
+    "topics": ["Other"]
+  },
+  {
+    "id": "unknown-educational-tutorial-brief-introduction-remote-sensing",
+    "year": "Unknown",
+    "title": "EDUCATIONAL TUTORIAL A BRIEF INTRODUCTION TO REMOTE SENSING USING GNSS REFLECTIONS",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  },
+  {
+    "id": "unknown-ionospheric-gps-research-projects-ieec-esd",
+    "year": "Unknown",
+    "title": "Ionospheric GPS research projects at the IEEC-ESD",
+    "pages": ["publications"],
+    "topics": ["Physics and remote sensing"]
+  }
+]

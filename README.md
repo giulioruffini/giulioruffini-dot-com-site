@@ -14,14 +14,15 @@ Personal website of Giulio Ruffini: Kolmogorov Theory, computational neuroscienc
 ```bash
 npm install
 npm run dev      # http://localhost:5173, also reachable on the LAN as k.local:5173
-npm run build    # static site in dist/client/, with the visit counter, the links of the standalone pages and the sitemap added, and the files of public/ checked
+npm run build    # static site in dist/client/: checks the publication list, builds, adds the visit counter, the links of the standalone pages and the sitemap, and checks the files of public/
 ```
 
 ## Content
 
 | Path | Purpose |
 |------|---------|
-| `content/pages/{kt,neuroscience,stimulation}.md` | Reference pages (originally `kt.md`, `lanmm.md`, `tES.md` of `giulioruffini.github.io`) |
+| `content/publications.json` | The publication list: one record per paper, from which the lists of `/kt`, `/neuroscience` and All Publications are written (section "Publication list" below) |
+| `content/pages/{kt,neuroscience,stimulation}.md` | Reference pages: each page's own text (originally `kt.md`, `lanmm.md`, `tES.md` of `giulioruffini.github.io`). The line `<!-- publications -->` marks the place of the page's list |
 | `content/blog/` | Writing. Each entry links to its standalone HTML page in `public/blogs/` or to an external post |
 | `public/blogs/`, `public/math/` | The standalone essay pages and the Math Corner notes, served as they are |
 | `public/gaia/` | The Daisyworld demo linked from the Kolmogorov Theory page: six standalone pages, the interactive companion to BCOM WP0288. It is a copy of `docs/` in the WP0202 working folder, where the pages are edited; refresh it with `rsync -a --delete --exclude netlify.toml --exclude README.md <WP0202>/docs/ public/gaia/` |
@@ -32,6 +33,15 @@ npm run build    # static site in dist/client/, with the visit counter, the link
 | `site-update/` | Weekly update of the publication lists: procedure (`README.md`), record of what earlier runs saw (`seen.json`), run log |
 
 This repository is the only source of the public site. Until 2026-11-26 the essays, the Math Corner notes and the reference pages lived on `giulioruffini.github.io` and every edit was made in both repositories; that site now forwards each of those old addresses to the same page here and keeps only the collaboration pages, the paper and slide files, and the papers chat page.
+
+## Publication list
+
+`content/publications.json` holds one record per paper: title, address, venue, further links, summary, the pages that list it (`kt`, `neuroscience`, `publications`), and its topics. `site-update/README.md` describes each field and the rules for adding and changing a record; the type is in `src/lib/publications.ts`.
+
+- **How the pages use it.** `src/lib/publications.ts` writes the Markdown of each page's list from the records, and `src/components/ReferencePage.tsx` puts it in place of the line `<!-- publications -->` before the page goes through `marked`. `/kt` shows a heading and a paragraph per paper; `/neuroscience` and All Publications show a section per year. Within a year the order is the order of the file.
+- **Search and filters.** All Publications has a search box, a year menu and topic buttons (`src/components/PublicationFilter.tsx`). The list is in the page's HTML in full; the component hides the items that do not match, so the page reads the same without scripts.
+- **Check.** `scripts/check-publications.mjs` runs first in the build and stops it when a record is malformed: an unknown field, a repeated `id` or `link`, a year out of order, a topic that does not exist, an email address.
+- **History.** Until December 20, 2026 each of the three pages held its own list, 406 entries in all, and a paper could be entered three times. The lists were merged into 287 records by script and each built page was compared with the page as it was. Removed: 9 fragments of reference lists that had been listed as papers and 7 second copies of listed papers. Added: 6 addresses for entries that had none, the year of 9 entries filed under "Unknown", and 4 papers on All Publications that only `/kt` or `/neuroscience` listed. `site-update/log.md` gives the detail.
 
 ## Interactive essays
 

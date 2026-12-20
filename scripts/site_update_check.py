@@ -2,7 +2,8 @@
 """Find papers and essays that www.giulioruffini.com does not list yet.
 
 Compares the sources of the weekly update (site-update/README.md) with the site's
-content and with the record of what earlier runs saw (site-update/seen.json):
+content (the publication list content/publications.json, the pages and the News list)
+and with the record of what earlier runs saw (site-update/seen.json):
 
   * Calliope's public records (the JSON returned by the Calliope tools
     list_papers(visibility="public") and list_zenodo_dois), restricted to records
@@ -36,6 +37,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SEEN = ROOT / "site-update" / "seen.json"
+PUBLICATIONS = ROOT / "content" / "publications.json"
 OPENALEX_AUTHOR = "A5048003361"
 PREPRINT_PREFIXES = ("10.1101/", "10.64898/")
 UA = "giulioruffini-site-update/1.0"
@@ -48,6 +50,7 @@ def norm(text: str) -> str:
 def site_text() -> str:
     files = (
         glob.glob(str(ROOT / "content/**/*.md"), recursive=True)
+        + [str(PUBLICATIONS)]  # the list behind /kt, /neuroscience and All Publications
         + glob.glob(str(ROOT / "src/**/*.tsx"), recursive=True)
         + glob.glob(str(ROOT / "public/blogs/*.html"))
     )
@@ -238,11 +241,11 @@ def main() -> int:
 
     # bioRxiv/medRxiv: journal versions of preprints that the site lists as preprints.
     if args.preprints:
+        # A record is listed as a preprint when its main link (or the one /kt shows) is a preprint address.
         primary = set()
-        for page in ("neuroscience", "stimulation", "kt"):
-            text = (ROOT / f"content/pages/{page}.md").read_text()
-            for m in re.finditer(r"^(?:- \*\*|## .*?)\[[^\]]+\]\(([^)]+)\)", text, re.M):
-                m2 = re.search(r"(10\.(?:1101|64898)/[0-9.]+[0-9])", m.group(1))
+        for rec in json.loads(PUBLICATIONS.read_text()):
+            for link in (rec.get("link"), (rec.get("kt") or {}).get("link")):
+                m2 = re.search(r"(10\.(?:1101|64898)/[0-9.]+[0-9])", link or "")
                 if m2:
                     primary.add(m2.group(1))
         this_year = dt.date.today().year
