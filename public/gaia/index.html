@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>A thermostat made of daisies — Daisyworld, evolved</title>
+<meta name="description" content="Interactive companion to BCOM WP0288. In Daisyworld, dark daisies warm a planet and light daisies cool it. Here that thermostat evolves from identical gray daisies, live in your browser.">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><b>Daisyworld</b><span>BCOM WP0288</span></a>
+  <nav class="nav" aria-label="Pages">
+    <a href="index.html" aria-current="page">Overview</a><a href="model.html">The model</a><a href="evolve.html">Evolution</a><a href="record.html">The record</a><a href="console.html">Earlier demos</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <p class="label" style="margin-top:28px">BCOM WP0288 · interactive companion</p>
+  <h1 style="margin-top:6px">A thermostat made of <em>daisies</em></h1>
+  <p class="lead">Dark daisies warm a planet and light daisies cool it. Watson and Lovelock's Daisyworld showed that the two together hold its temperature. On these pages the thermostat itself evolves, from identical gray daisies competing for space.</p>
+
+  <figure>
+    <a href="infographic.png"><img src="infographic.webp" width="1920" height="1080" alt="Infographic in five panels. One: the planet's albedo is the mean of its daisies' albedos and sets its temperature; at average light an albedo of 0.50 gives 317.7 K, gray 0.63 gives 295.5 K and 0.70 gives 279.6 K. Two: a daisy darker than the planet is warmer than the planet by up to 20 K; growth peaks at 295.5 K and stops 17.5 K away. Three: one site in ten falls vacant at each update and parents are drawn in proportion to growth, so a cold planet favors dark daisies, which warm it, and a hot planet favors light ones, which cool it. Four: 8,000 gray daisies split into dark and light as the seasons strengthen, return to gray under constant light and split again when the seasons are replayed. Five: over two seasons the living planet's temperature swings about half as far from 295.5 K as a fixed gray surface under the same light." style="display:block;width:100%;height:auto;border:1.5px solid var(--line);border-radius:8px"></a>
+    <figcaption>How the model works, in five panels. Panels 4 and 5 show one run of the paper. Select the picture for the full-size version; the <a href="model.html">model page</a> gives the same account with the equations.</figcaption>
+  </figure>
+
+  <figure>
+    <a href="infographic-rules.png"><img src="infographic-rules.webp" width="1920" height="1080" loading="lazy" alt="Infographic in six panels, titled The rules of Gaia. One: light from the star reaches a surface covered by dark and light daisies; part is reflected, the rest is absorbed, and the planet emits heat at one temperature. Two: the planet's temperature rises with the incoming radiation and is higher for a darker surface; a gray surface sits at 295.5 K at mean irradiance and leaves the range where daisies reproduce at the dim and bright extremes; on a surface half dark and half light a dark daisy is 8 K warmer than the planet and a light one 8 K cooler. Three: growth peaks at 295.5 K and stops 17.5 K away; on a 283 K planet a dark patch grows at 0.90 and a light patch does not grow. Four: at each update one site in ten is vacated at random, the offspring of a parent drawn by its growth fills it, and the offspring has its parent's shade, slightly changed. Five: on a cold planet dark daisies leave more offspring, the surface darkens and the planet warms; on a hot planet light daisies do the reverse. Six: durations of the main experiment in daisy lifetimes: one update 0.1, response to a new change 0.2, one lifetime 1, one irradiance cycle 3, two lasting groups 48, the whole history 138, return to gray under constant irradiance 144." style="display:block;width:100%;height:auto;border:1.5px solid var(--line);border-radius:8px"></a>
+    <figcaption>The rules of the model, in six panels: the radiation balance, the temperatures of the planet and of a daisy's patch, growth, replacement, the two opposing responses and the timescales. The paper now calls a season an irradiance cycle and counts time in daisy lifetimes. Select the picture for the full-size version.</figcaption>
+  </figure>
+
+  <h2>The live pages</h2>
+  <div class="grid three">
+    <a class="card" href="model.html">
+      <div class="label">The model</div>
+      <h3>How this Daisyworld works</h3>
+      <p>The radiation balance, a daisy's own temperature and growth, competition for vacant sites, seasons and weather. With sliders, the equations and every parameter.</p>
+      <div class="go">Read the model →</div>
+    </a>
+    <a class="card" href="evolve.html">
+      <div class="label">Evolution</div>
+      <h3>From gray to dark and light</h3>
+      <p>8,000 daisies in your browser. Watch the gray founders split as the seasons strengthen, switch to constant light, bring the seasons back, or break the feedback.</p>
+      <div class="go">Run the planet →</div>
+    </a>
+    <a class="card" href="record.html">
+      <div class="label">The record</div>
+      <h3>Where the light sequence goes</h3>
+      <p>Under light that switches at random, the planet ends each interval in the same temperature band. Whether it is darker or lighter than gray spells out the sequence.</p>
+      <div class="go">Read the record →</div>
+    </a>
+  </div>
+
+  <h2>What the paper reports</h2>
+  <div class="prose">
+    <p><b>The split.</b> Every population starts as 8,000 identical gray daisies, and albedo is inherited with small mutations. As the seasons grow stronger, shades on both sides of gray gain the advantage and the population divides into a dark group and a light group. Of 100 populations, 83 survived a gradual rise of the seasons and 25 a delayed one; all 108 survivors ended with two groups.</p>
+    <p><b>Push and pull.</b> Dark daisies spread in dim light and warm the planet; light daisies spread in bright light and cool it. The two groups persist while every individual is replaced many times over. Among the survivors of the gradual rise, the living planet stayed 13.8 K from the growth optimum over the 18 full seasons (root mean square), against 27.8 K for a fixed gray surface under the same light. No fixed albedo permits reproduction through those seasons.</p>
+    <p><b>Loss and return.</b> Under constant sunlight the population gradually returns to gray and becomes vulnerable to an abrupt return of strong seasons. The vulnerability appears while two groups can still be seen. When the seasons instead rise again from the beginning, most populations survive and split once more.</p>
+    <p><b>The record.</b> In a separate test the light switches at random between two levels. The temperature ends every interval in the same band, yet recording whether the planet is darker or lighter than gray recovers the whole light sequence. The paper relates this record to the Good Algorithmic Regulator Theorem.</p>
+  </div>
+
+  <h2>Papers and earlier demos</h2>
+  <div class="tablebox"><table>
+    <tbody>
+      <tr><td class="k"><b>These pages</b></td><td>BCOM WP0288, <i>The evolution of push–pull temperature regulation in Daisyworld</i>, Ruffini et al., in preparation.</td></tr>
+      <tr><td class="k"><b>The theorem</b></td><td>G. Ruffini, <i>The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World</i>, Entropy 28, 1182 (2026). <a href="https://doi.org/10.3390/e28111182">doi:10.3390/e28111182</a></td></tr>
+      <tr><td class="k"><b>Two fixed types</b></td><td>An earlier console for a Daisyworld with two fixed daisy types under a brightening, flickering star, with code-length measures of regulation: <a href="console.html">the console</a> and its <a href="dynamics.html">deterministic dynamics</a>. Companion to BCOM WP0202, <i>Measuring temperature regulation in Daisyworld with two fixed daisy types</i>, Ruffini and Castaldo, in preparation.</td></tr>
+      <tr><td class="k"><b>The original</b></td><td>A. J. Watson and J. E. Lovelock, <i>Biological homeostasis of the global environment: the parable of Daisyworld</i>, Tellus 35B, 284–289 (1983).</td></tr>
+    </tbody>
+  </table></div>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <p>Companion to BCOM WP0288, <i>The evolution of push–pull temperature regulation in Daisyworld</i>, Ruffini et al., in preparation.</p>
+    <p>The pages run in your browser. They load nothing from other sites and send nothing anywhere.</p>
+  </div>
+  <a href="https://bcom.one"><img src="bcom-logo.png" alt="BCOM, Barcelona Computational Foundation"></a>
+</div></footer>
+</body>
+</html>

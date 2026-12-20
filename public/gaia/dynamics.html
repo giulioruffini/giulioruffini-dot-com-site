@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>Dynamics — the push-pull as an oscillator, and its Hopf</title>
+<meta name="description" content="The deterministic dynamical skeleton of Daisyworld (BCOM WP0202): the push-pull regulator as an oscillator. Phase portraits and a live Hopf bifurcation — crank the thermal inertia and watch homeostasis spiral in, then destabilize into a limit cycle.">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{-webkit-text-size-adjust:100%;overflow-x:hidden;max-width:100%}
+  body,h1,h2,p,figure{margin:0}
+  button,input{font:inherit;color:inherit}
+  :root{
+    --ink:#05080A;--panel:#0B1114;--panel2:#111A1F;--line:#1F2C32;
+    --text:#E9EFF1;--muted:#9AAAB1;--dim:#66767D;
+    --star:#EAB44C;--warm:#E8834A;--cool:#4FB8C4;--ok:#3FBFB0;--grid:#16242A;
+    --rail-a:#EAB44C;--rail-b:#3FBFB0;--rail-c:#3FBFB0;--rail-d:#5E9BBE;--rail-e:#E8834A;
+    --f-lc:"Antonio","Oswald","Haettenschweiler","Arial Narrow","Roboto Condensed",system-ui,sans-serif;
+    --f-bo:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    --f-mo:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+    --gap:8px;
+  }
+  body{background:var(--ink);color:var(--text);font-family:var(--f-bo);line-height:1.66;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:14px 14px 60px}
+  .top{display:flex;align-items:stretch;gap:var(--gap);flex-wrap:wrap}
+  .elbow{background:var(--rail-a);border-radius:24px 24px 24px 60px;color:#000;padding:14px 16px 16px;
+         display:flex;flex-direction:column;justify-content:flex-end;min-height:88px}
+  .elbow b{font-family:var(--f-lc);font-weight:700;letter-spacing:.06em;font-size:15px}
+  .elbow span{font-family:var(--f-mo);font-size:10px;opacity:.8}
+  .marq{background:var(--panel);border-radius:24px;padding:16px 24px;flex:1 1 320px;min-width:0;
+        display:flex;flex-direction:column;justify-content:center}
+  .eye{font-family:var(--f-lc);font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--rail-b)}
+  h1{font-family:var(--f-lc);font-weight:700;text-transform:uppercase;letter-spacing:.02em;
+     font-size:clamp(22px,3.2vw,34px);line-height:1;text-wrap:balance}
+  h1 em{font-style:normal;color:var(--rail-c)}
+  .lede{color:var(--muted);font-size:16.5px;max-width:76ch;margin-top:14px}
+  .lede em{color:var(--text);font-style:normal}
+  .tour{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;
+        font-family:"Antonio","Oswald","Arial Narrow",system-ui,sans-serif}
+  .tour a{font-weight:700;font-size:12px;letter-spacing:.03em;text-transform:uppercase;padding:7px 13px;
+          border-radius:14px;text-decoration:none;color:var(--muted);background:var(--panel2);
+          border:1px solid var(--line);white-space:nowrap}
+  .tour a:hover{color:var(--text);border-color:var(--dim)}
+  .tour a.here{background:var(--star);color:#000;border-color:var(--star)}
+  .tour a.next{border-color:var(--ok);color:var(--ok)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-top:16px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}}
+  .bay{background:var(--panel);border:1px solid var(--line);border-radius:6px 6px 6px 20px;padding:14px;
+       display:flex;flex-direction:column;gap:10px;min-width:0}
+  .bh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .tab{cursor:default;background:var(--rail-b);color:#000;border-radius:12px;padding:4px 14px;font-family:var(--f-lc);
+       font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:12px;white-space:nowrap}
+  .note{margin-left:auto;font-family:var(--f-mo);font-size:11px;color:var(--muted)}
+  canvas{display:block;width:100%;height:auto;border-radius:2px}
+  .verdict{font-family:var(--f-lc);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:15px;
+           padding:9px 14px;border-radius:14px;text-align:center;color:#000;background:var(--ok)}
+  .verdict.cycle{background:var(--star)}.verdict.dead{background:var(--warm);color:#fff}
+  .rack{margin-top:var(--gap);background:var(--panel);border:1px solid var(--line);border-radius:6px 6px 6px 20px;
+        padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+  .ctl{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .ch{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .ck2{font-family:var(--f-lc);font-weight:700;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--rail-b)}
+  .cvv{font-family:var(--f-mo);font-size:13px;color:var(--star)}
+  .sub{font-family:var(--f-mo);font-size:11.5px;color:var(--muted);line-height:1.66}
+  .sub em{color:var(--text);font-style:normal}
+  input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:22px;background:transparent;cursor:pointer}
+  input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--line)}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-5px;border-radius:50%;background:var(--rail-a);border:2px solid #000}
+  input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--line)}
+  input[type=range]::-moz-range-thumb{width:14px;height:14px;border:2px solid #000;border-radius:50%;background:var(--rail-a)}
+  .btns{display:flex;gap:8px;flex-wrap:wrap}
+  .btn{font-family:var(--f-lc);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;
+       padding:10px 18px;border:0;border-radius:18px;cursor:pointer;background:var(--rail-c);color:#000}
+  .btn.play{background:var(--ok)}.btn.paused{background:var(--star)}.btn.reset{background:var(--rail-b)}
+  figure{margin-top:18px;background:#fff;border-radius:4px;padding:10px}
+  figure img{display:block;width:100%;height:auto;border-radius:2px}
+  figcaption{margin-top:9px;font-family:var(--f-mo);font-size:11.5px;color:#33404d;line-height:1.66;padding:0 4px 4px}
+  .read{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
+  .read h2{font-family:var(--f-lc);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+           color:var(--rail-a);margin-bottom:9px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+  .read p{font-size:16.5px;color:var(--text);margin-bottom:11px;max-width:62ch}
+  .read code{font-family:var(--f-mo);font-size:12.5px;color:var(--star);background:var(--panel2);padding:1px 5px;border-radius:2px}
+  .foot{text-align:center;margin-top:32px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--f-mo);font-size:12px;color:var(--muted);line-height:1.9}
+  .foot a{color:var(--star)}
+  .bcom{display:inline-block;margin-bottom:14px}
+  .bcom img{display:block;height:74px;width:auto}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="elbow"><b>USS Landau</b><span>NCC-0202 · DYN</span></div>
+    <div class="marq">
+      <div class="eye">Starfleet Sciences · Dynamical Survey</div>
+      <h1>Dynamics <em>— the push-pull as an oscillator</em></h1>
+    </div>
+  </header>
+
+  <nav class="tour" aria-label="Pages">
+    <a href="index.html">⌂ Overview</a>
+    <a href="model.html">The model</a>
+    <a href="evolve.html">Evolution</a>
+    <a href="record.html">The record</a>
+    <a href="console.html">Two fixed types</a>
+    <a href="dynamics.html" class="here">Dynamics</a>
+  </nav>
+
+  <p class="lede">This is a <em>separate</em> machine from the live console — the <em>deterministic
+    skeleton</em> underneath it, with the noise switched off and the star held fixed. Here you can
+    see the regulator for what it is as a dynamical system: a stable equilibrium the biosphere
+    <em>spirals into</em>. Then crank the planet's heat capacity and watch that spiral lose stability
+    at a <em>Hopf bifurcation</em> — homeostasis giving way to a self-sustaining oscillation.</p>
+
+  <section class="grid">
+    <div class="bay">
+      <div class="bh"><span class="tab">Phase portrait</span><span class="note">white cover vs temperature</span></div>
+      <canvas id="phase" width="640" height="560" aria-label="Phase portrait, white cover versus temperature"></canvas>
+      <div class="verdict" id="verdict">—</div>
+    </div>
+    <div class="bay">
+      <div class="bh"><span class="tab">Temperature vs time</span><span class="note" id="tnote">gen —</span></div>
+      <canvas id="trace" width="640" height="300" aria-label="Temperature over time"></canvas>
+      <div class="bh"><span class="tab" style="font-size:10.5px">Push–pull · black vs white cover</span></div>
+      <canvas id="ppp" width="640" height="300" aria-label="Black cover versus white cover"></canvas>
+    </div>
+  </section>
+
+  <section class="rack" aria-label="controls">
+    <div class="ctl">
+      <div class="ch"><span class="ck2">Run</span></div>
+      <div class="btns">
+        <button class="btn play" id="playpause" aria-pressed="true">⏸ Pause</button>
+        <button class="btn reset" id="reset">⟲ Restart</button>
+      </div>
+      <div class="sub">The trajectory starts kicked off the equilibrium. Below the Hopf it spirals back
+        in and settles, so we nudge it again every few seconds — you keep seeing the damping. Above the
+        Hopf it falls onto the cycle and needs no nudging. <em>Restart</em> resets it by hand.</div>
+    </div>
+    <div class="ctl">
+      <div class="ch"><span class="ck2">Thermal inertia τ_T</span><span class="cvv" id="v-tau">40</span></div>
+      <input type="range" id="s-tau" min="2" max="120" step="1" value="40" aria-label="Thermal inertia">
+      <div class="sub">The planet's heat capacity — how slowly temperature follows albedo. <em>Drag right
+        past ~55</em> and the spiral opens into a limit cycle: the <em>Hopf</em>.</div>
+    </div>
+    <div class="ctl">
+      <div class="ch"><span class="ck2">Season amplitude</span><span class="cvv" id="v-amp">0.00</span></div>
+      <input type="range" id="s-amp" min="0" max="0.10" step="0.005" value="0" aria-label="Seasonal forcing amplitude">
+      <div class="sub">An external periodic push on the star. <em>0</em> is the autonomous system (the Hopf).
+        Turn it up to drive the oscillator and watch the loops widen.</div>
+    </div>
+    <div class="ctl">
+      <div class="ch"><span class="ck2">Star luminosity L</span><span class="cvv" id="v-L">1.15</span></div>
+      <input type="range" id="s-L" min="0.80" max="1.55" step="0.01" value="1.15" aria-label="Stellar luminosity">
+      <div class="sub">Where on the regulating band you sit. Near the edges the daisies thin out and the
+        picture changes — see the bifurcation diagram below.</div>
+    </div>
+  </section>
+
+  <figure>
+    <img src="fig_bifurcation.png" alt="Two panels: (a) equilibrium temperature versus luminosity showing a flat regulated daisy branch crossing a rising bare branch with a bistable/hysteresis band and a fold tipping point; (b) temperature versus thermal inertia showing a stable fixed point that becomes a Hopf bifurcation and a growing limit cycle.">
+    <figcaption><b>The dynamical skeleton (from the paper).</b> <b>(a)</b> In stellar luminosity: a
+      regulated daisy branch holds temperature flat (homeostasis) across a wide band, crossing a rising
+      bare branch; the two coexist in the shaded region (hysteresis), and the daisy branch ends in a fold
+      tipping point. <b>(b)</b> In thermal inertia, <em>at fixed luminosity <code>L = 1.15</code></em>
+      (mid-plateau, where the biosphere is active): the homeostatic fixed point is a stable focus that
+      loses stability at a Hopf near <code>τ_T ≈ 55</code>, beyond which a limit cycle grows — the live
+      demo above, made static.</figcaption>
+  </figure>
+
+  <section class="read">
+    <div>
+      <h2>What you're looking at</h2>
+      <p>The same equations as the console, integrated with <em>no noise</em> and a <em>fixed</em> star,
+        so the pure dynamics show through. The state is the two cover fractions and the temperature,
+        <code>(a_b, a_w, T)</code>; the phase portrait plots the white cover against temperature, and the
+        push–pull panel plots black against white — the two anti-correlate, which is the rein.</p>
+      <p>At the standard heat capacity the fixed point is a <em>stable focus</em>: the biosphere doesn't
+        march to equilibrium, it <em>spirals</em> in (a damped oscillation). That spiral is exactly what
+        the console's noise keeps re-exciting — which is why the live planet always looks jittery.</p>
+    </div>
+    <div>
+      <h2>The Hopf</h2>
+      <p>Homeostasis is not unconditionally stable. Temperature lags the albedo by <code>τ_T</code>, and
+        the population lags the temperature by its own response time. Make the thermal lag large enough and
+        the biosphere <em>over-corrects on stale information</em>: the damping vanishes, the spiral opens,
+        and a self-sustaining <em>limit cycle</em> is born — a Hopf bifurcation, near <code>τ_T ≈ 55</code>.</p>
+      <p>Standard Daisyworld is famous for <em>not</em> oscillating, and it doesn't along the luminosity
+        axis. But a too-slow thermostat is enough to break it. Drag τ_T across the Hopf and watch homeostasis
+        become an oscillator.</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <a class="bcom" href="https://bcom.one" target="_blank" rel="noopener" aria-label="BCOM — Barcelona Computational Foundation"><img src="bcom-logo-white.png" alt="BCOM — Barcelona Computational Foundation"></a><br>
+    <b style="color:var(--rail-b);font-family:var(--f-lc);letter-spacing:.05em">Model.</b>
+    The equations of the two-type model with no noise and a fixed star; the paper's appendix on deterministic dynamics gives the analysis.<br>
+    <b style="color:var(--rail-b);font-family:var(--f-lc);letter-spacing:.05em">Companion to</b>
+    BCOM WP0202, <em>Measuring temperature regulation in Daisyworld with two fixed daisy types</em>, Ruffini and Castaldo, in preparation.
+  </footer>
+</div>
+
+<script>
+(() => {
+  "use strict";
+  const SIG=5.67e-8, S0=917.0;
+  const P={Ag:0.5,Ab:0.25,Aw:0.75,gamma:0.30,Topt:295.5,k:0.003265,q:20.0,eps:1e-3};
+  const Teq=(A,L)=>Math.pow(S0*L*(1-A)/SIG,0.25);
+  const beta=(T)=>Math.max(0,1-P.k*(T-P.Topt)*(T-P.Topt));
+  const PERIOD=40;
+
+  const st={tau:40, amp:0, Lbase:1.15, running:true};
+  let s={ab:0.14,aw:0.52,T:296.0}, tt=0, dead=false, lastKick=-999;
+  const pTrail=[], ppTrail=[], Ttrace=[];     // (aw,T), (ab,aw), and T-vs-time
+  const $=(id)=>document.getElementById(id);
+  const css=(k)=>getComputedStyle(document.documentElement).getPropertyValue(k).trim();
+  const mono=(p)=>p+"px "+css("--f-mo");
+
+  function reseed(){ s={ab:0.14,aw:0.52,T:296.0}; tt=0; dead=false;
+    pTrail.length=0; ppTrail.length=0; Ttrace.length=0; }
+
+  function step(){
+    if(dead) return;
+    const dt=0.03, sub=18;
+    for(let it=0; it<sub; it++){
+      const L=st.Lbase*(1 + st.amp*Math.sin(2*Math.PI*tt/PERIOD));
+      let {ab,aw,T}=s;
+      const Ap=P.Ag+(P.Ab-P.Ag)*ab+(P.Aw-P.Ag)*aw;
+      const Tb=P.q*(Ap-P.Ab)+T, Tw=P.q*(Ap-P.Aw)+T;
+      const free=Math.max(1-ab-aw,0);
+      ab += dt*(ab*(free*beta(Tb)-P.gamma)+P.eps*free);
+      aw += dt*(aw*(free*beta(Tw)-P.gamma)+P.eps*free);
+      ab=Math.min(1,Math.max(0,ab)); aw=Math.min(1,Math.max(0,aw));
+      T += dt*(Teq(Ap,L)-T)/st.tau;
+      s={ab,aw,T}; tt+=dt;
+      pTrail.push([aw,T]); ppTrail.push([ab,aw]); Ttrace.push(T);
+      if(ab+aw<0.01) dead=true;
+    }
+    if(pTrail.length>3400){ const n=pTrail.length-3400; pTrail.splice(0,n); ppTrail.splice(0,n); }
+    if(Ttrace.length>TRACE_N) Ttrace.splice(0, Ttrace.length-TRACE_N);
+  }
+  const TRACE_N=4500;   // ~1.5 oscillation periods, so the trace shows a full cycle
+
+  function ctx(cv){const r=Math.min(devicePixelRatio||1,2),w=cv.clientWidth||600,h=Math.round(cv.height/cv.width*w);
+    if(cv.width!==Math.round(w*r)){cv.width=Math.round(w*r);cv.height=Math.round(h*r);} cv.style.height=h+"px";
+    const g=cv.getContext("2d");g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,w,h);return{g,w,h};}
+
+  function portrait(id, trail, xlo, xhi, ylo, yhi, xlab, ylab, tref){
+    const {g,w,h}=ctx($(id)); const pad={l:46,r:14,t:14,b:30};
+    const X=(v)=>pad.l+(v-xlo)/(xhi-xlo)*(w-pad.l-pad.r);
+    const Y=(v)=>h-pad.b-(v-ylo)/(yhi-ylo)*(h-pad.t-pad.b);
+    g.strokeStyle=css("--grid");g.lineWidth=1;g.strokeRect(pad.l,pad.t,w-pad.l-pad.r,h-pad.t-pad.b);
+    if(tref!==undefined){ g.setLineDash([4,4]);g.strokeStyle=css("--dim");g.globalAlpha=.5;
+      g.beginPath();g.moveTo(pad.l,Y(tref));g.lineTo(w-pad.r,Y(tref));g.stroke();g.globalAlpha=1;g.setLineDash([]);
+      g.fillStyle=css("--dim");g.font=mono(9.5);g.textAlign="left";g.fillText("T_opt",pad.l+4,Y(tref)-4); }
+    const n=trail.length;
+    if(n>2){ g.strokeStyle=dead?css("--warm"):css("--star");g.lineWidth=1.6;g.lineJoin="round";g.globalAlpha=.75;
+      g.beginPath();
+      for(let j=0;j<n;j++){const x=X(trail[j][0]),y=Y(trail[j][1]); j?g.lineTo(x,y):g.moveTo(x,y);}
+      g.stroke();g.globalAlpha=1;
+      const last=trail[n-1];g.fillStyle=dead?css("--warm"):css("--star");
+      g.beginPath();g.arc(X(last[0]),Y(last[1]),4.5,0,7);g.fill(); }
+    g.fillStyle=css("--dim");g.font=mono(10.5);g.textAlign="center";g.fillText(xlab,pad.l+(w-pad.l-pad.r)/2,h-8);
+    g.save();g.translate(13,pad.t+(h-pad.t-pad.b)/2);g.rotate(-Math.PI/2);g.fillText(ylab,0,0);g.restore();
+  }
+
+  function drawTrace(){
+    const {g,w,h}=ctx($("trace")); const pad={l:44,r:8,t:10,b:20};
+    const ylo=P.Topt-14, yhi=P.Topt+14, iw=w-pad.l-pad.r, ih=h-pad.t-pad.b;
+    const Y=(v)=>pad.t+ih-(v-ylo)/(yhi-ylo)*ih;
+    g.strokeStyle=css("--grid");g.setLineDash([3,3]);g.beginPath();g.moveTo(pad.l,Y(P.Topt));g.lineTo(pad.l+iw,Y(P.Topt));g.stroke();g.setLineDash([]);
+    g.fillStyle=css("--dim");g.font=mono(9.5);g.textAlign="left";g.fillText("T_opt",pad.l+3,Y(P.Topt)-3);
+    const n=Ttrace.length;
+    if(n>1){ g.strokeStyle=dead?css("--warm"):css("--cool");g.lineWidth=1.6;g.beginPath();
+      for(let i=0;i<n;i++){const x=pad.l+i/(TRACE_N-1)*iw,y=Y(Ttrace[i]); i?g.lineTo(x,y):g.moveTo(x,y);}g.stroke(); }
+    g.fillStyle=css("--dim");g.font=mono(9);g.textAlign="right";
+    g.fillText((yhi).toFixed(0),pad.l-4,pad.t+8);g.fillText((ylo).toFixed(0),pad.l-4,pad.t+ih);
+    g.textAlign="center";g.fillText("time →",pad.l+iw/2,h-6);
+  }
+
+  function drawAll(){
+    portrait("phase", pTrail, 0.15, 0.80, 284, 303, "white cover  a_w →", "temperature (K) →", P.Topt);
+    portrait("ppp", ppTrail, 0, 0.75, 0, 0.75, "black cover  a_b →", "white cover  a_w →");
+    drawTrace();
+    $("tnote").textContent = dead ? "extinct" : ("t = " + tt.toFixed(0));
+    // verdict from the recent T swing
+    const n=Ttrace.length;
+    if(n>200){ let lo=Infinity,hi=-Infinity; for(let i=Math.max(0,n-1000);i<n;i++){const T=Ttrace[i];if(T<lo)lo=T;if(T>hi)hi=T;}
+      const swing=hi-lo, v=$("verdict");
+      // Verdict keys off the control parameters, not a noisy transient swing:
+      // below the Hopf (tau_T < ~55) the autonomous orbit is a damped focus, above it a
+      // self-sustained limit cycle; any seasonal forcing makes it a driven oscillation.
+      const HOPF=55;
+      if(dead){ v.textContent="● extinct — cooked"; v.className="verdict dead"; }
+      else if(st.amp>0){ v.textContent="● driven oscillation · ±"+(swing/2).toFixed(1)+" K"; v.className="verdict cycle"; }
+      else if(st.tau>HOPF){ v.textContent="● limit cycle · ±"+(swing/2).toFixed(1)+" K"; v.className="verdict cycle"; }
+      else{ v.textContent = swing>0.4 ? "● stable focus · damping in" : "● stable focus · settled";
+        v.className="verdict";
+        // once the spiral has settled, nudge it again so the damping keeps demonstrating itself.
+        if(st.running && swing<0.35 && tt-lastKick>6){ s.T+=1.8; lastKick=tt; } } }
+  }
+
+  let last=performance.now();
+  function loop(now){
+    const dt=Math.min(0.1,(now-last)/1000); last=now;
+    if(st.running && !dead){ let frames=Math.max(1,Math.round(dt*60)); if(frames>3)frames=3;
+      for(let i=0;i<frames;i++) step(); }
+    drawAll(); requestAnimationFrame(loop);
+  }
+
+  function setPlay(on){ st.running=on; const b=$("playpause");
+    b.textContent=on?"⏸ Pause":"▶ Play"; b.className="btn "+(on?"play":"paused"); b.setAttribute("aria-pressed",on); }
+  $("playpause").addEventListener("click",()=>setPlay(!st.running));
+  $("reset").addEventListener("click",()=>{ reseed(); setPlay(true); });
+  $("s-tau").addEventListener("input",e=>{ st.tau=+e.target.value; $("v-tau").textContent=st.tau; });
+  $("s-amp").addEventListener("input",e=>{ st.amp=+e.target.value; $("v-amp").textContent=st.amp.toFixed(3); });
+  $("s-L").addEventListener("input",e=>{ st.Lbase=+e.target.value; $("v-L").textContent=st.Lbase.toFixed(2); if(dead)reseed(); });
+
+  reseed(); requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>How this Daisyworld works — the model and its equations</title>
+<meta name="description" content="The Daisyworld of BCOM WP0288: 8,000 daisies with one inherited trait, the radiation balance, local temperature and growth, competition for vacant sites, and seasonal light.">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  .eq{margin:12px 0 14px;overflow-x:auto;overflow-y:hidden;padding:2px 0}
+  .step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:8px}
+  @media (max-width:820px){.step{grid-template-columns:minmax(0,1fr)}}
+  .step h2{margin-top:36px;display:flex;align-items:center}
+  .sl{display:grid;grid-template-columns:auto minmax(0,1fr) 78px;gap:10px;align-items:center;font-family:var(--mono);font-size:14px;margin-top:6px}
+  .sl output{text-align:right;color:var(--navy);font-weight:500}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><b>Daisyworld</b><span>BCOM WP0288</span></a>
+  <nav class="nav" aria-label="Pages">
+    <a href="index.html">Overview</a><a href="model.html" aria-current="page">The model</a><a href="evolve.html">Evolution</a><a href="record.html">The record</a><a href="console.html">Earlier demos</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <p class="label" style="margin-top:28px">The model and its equations</p>
+  <h1 style="margin-top:6px">How this <em>Daisyworld</em> works</h1>
+  <p class="lead">A planet is covered by 8,000 daisies. Each has one inherited trait, its albedo: the fraction of sunlight it reflects. No daisy senses the planet's temperature. The thermostat comes from the daisies competing for the same sites.</p>
+
+  <h2><span class="num">1</span>Color sets the temperature</h2>
+  <div class="step">
+    <div>
+      <p>The planet's albedo $A$ is the mean of the albedos $a_i$ of its $N = 8{,}000$ daisies. Sunlight and albedo fix the temperature $T$ by radiative balance,</p>
+      <div class="eq">$$A=\frac{1}{N}\sum_{i=1}^{N}a_i,\qquad \sigma T^4=S\,L\,(1-A).$$</div>
+      <p>Here $L$ is the incident light relative to the model's solar constant $S = 917\ \mathrm{W\,m^{-2}}$ and $\sigma$ is the Stefan–Boltzmann constant. Under the same light a darker planet absorbs more and is warmer.</p>
+      <p>At the average light $L_0 = 1.26$, the albedo $A_0 \approx 0.6258$ places the planet at 295.5 K, the temperature at which daisies grow best. We call this shade <b>gray</b>. Every founder has it.</p>
+    </div>
+    <div class="chart">
+      <canvas id="c1" role="img" aria-label="A planet of the chosen albedo and its temperature under the chosen light"></canvas>
+      <div class="sl"><label for="sA">planet albedo</label><input id="sA" type="range" min="0.300" max="0.950" step="0.001" value="0.626"><output id="oA">0.626</output></div>
+      <div class="sl"><label for="sL">sunlight</label><input id="sL" type="range" min="0.60" max="1.90" step="0.01" value="1.26"><output id="oL">1.26</output></div>
+    </div>
+  </div>
+
+  <h2><span class="num">2</span>A dark daisy runs warm</h2>
+  <div class="step">
+    <div>
+      <p>A daisy darker than its surroundings is warmer than the planet, and a lighter one is cooler. The local temperature $T_i$ of daisy $i$ and its reproductive weight $w_i$ are</p>
+      <div class="eq">$$T_i=T+q\,(A-a_i),\qquad w_i=\bigl[1-k\,(T_i-T_*)^2\bigr]_+ ,$$</div>
+      <p>with $[x]_+=\max(x,0)$, $q = 20\ \mathrm{K}$, $k = 0.003265\ \mathrm{K^{-2}}$ and the growth optimum $T_* = 295.5\ \mathrm{K}$. The weight is one at the optimum and reaches zero $1/\sqrt{k} = 17.5\ \mathrm{K}$ away. On a cold planet a dark daisy is nearer the optimum than a light one; on a hot planet the light daisy is.</p>
+      <p>The planet in the panel is the one set in step 1. Move the daisy's albedo to see its local temperature and growth.</p>
+    </div>
+    <div class="chart">
+      <canvas id="c2" role="img" aria-label="The growth curve and the local temperature of a daisy of the chosen albedo"></canvas>
+      <div class="sl"><label for="sD">daisy albedo</label><input id="sD" type="range" min="0" max="1" step="0.005" value="0.30"><output id="oD">0.30</output></div>
+    </div>
+  </div>
+
+  <h2><span class="num">3</span>Competition closes the loop</h2>
+  <div class="prose">
+    <p>At each update a fraction $r = 0.1$ of the sites, chosen uniformly, becomes vacant. A parent for each vacancy is drawn from the population as it stood before the update, with probability proportional to its weight $w_i$. The offspring inherits the parent's albedo plus a Gaussian increment of mean zero and standard deviation 0.008, kept within $[0, 1]$.</p>
+    <p>If no daisy has positive weight, nothing can reproduce and the run ends. There is no reserve of dormant seeds.</p>
+    <p>Consider two shades, dark with albedo $a_{\rm d}$ and light with albedo $a_{\rm l}$, separated by $s = a_{\rm l} - a_{\rm d}$, and let $p$ be the fraction of light daisies. Without mutation, the expected change of $p$ in one update is the difference between two replacement flows, light replacing dark and dark replacing light,</p>
+    <div class="eq">$$\mathbb{E}[\Delta p]=r\,p\,(1-p)\,\frac{w_{\rm l}-w_{\rm d}}{\bar w},\qquad w_{\rm l}-w_{\rm d}=2kqs\left[T-T_*+q\left(A-\frac{a_{\rm d}+a_{\rm l}}{2}\right)\right],$$</div>
+    <p>where $\bar w$ is the mean weight and the second expression holds when both weights are positive. When the bracket is positive the lighter group gains sites, and its spread cools the planet. When it is negative the darker group gains, and warms it. The two flows act in opposite directions on one shared variable: a push–pull response.</p>
+  </div>
+
+  <h2><span class="num">4</span>Seasons and weather</h2>
+  <div class="prose">
+    <p>Time $t$ counts updates, and a season lasts $P = 30$ updates. The light is</p>
+    <div class="eq">$$L_t=\left[L_0+u_t\sin\!\left(\frac{2\pi t}{P}\right)\right](1+\eta_t),\qquad \eta_{t+1}=\tfrac{14}{15}\,\eta_t+0.03\sqrt{\tfrac{2}{15}}\;\xi_{t+1},$$</div>
+    <p>where $u_t$ is the seasonal amplitude, $\eta_t$ a slowly varying fractional fluctuation that we call weather, and the $\xi_t$ are independent standard normal variables. In the <b>gradual</b> history $u_t$ rises linearly from zero to 0.63 over 28 seasons. In the <b>delayed</b> history it stays at zero for 14 seasons and rises to the same value over the next 14. Both then continue for 18 seasons at full amplitude, with identical light within a pair.</p>
+  </div>
+
+  <h2><span class="num">5</span>No fixed albedo survives the full seasons</h2>
+  <div class="prose">
+    <p>For anything to reproduce, some local temperature must lie within $1/\sqrt{k}$ of $T_*$. Local temperatures differ from $T$ by at most $q$, so the planet must stay between $T_\pm = T_* \pm (1/\sqrt{k} + q)$. At a fixed albedo the ratio of the highest to the lowest temperature is the fourth root of the ratio of the brightest to the dimmest light. A surface of constant albedo can therefore support reproduction through a light record only if</p>
+    <div class="eq">$$\frac{L_{\max}}{L_{\min}}<\left(\frac{T_+}{T_-}\right)^{4}\approx 2.775 .$$</div>
+    <p>In the paper's 100 final light records this ratio ranged from 3.18 to 3.53. Surviving them requires the planet's albedo to change.</p>
+  </div>
+
+  <h2>Parameters</h2>
+  <div class="tablebox"><table>
+    <thead><tr><th>Quantity</th><th>Symbol</th><th>Value</th></tr></thead>
+    <tbody>
+      <tr><td>Sites, all occupied</td><td>$N$</td><td>8,000</td></tr>
+      <tr><td>Fraction replaced per update</td><td>$r$</td><td>0.1</td></tr>
+      <tr><td>Solar constant of the model</td><td>$S$</td><td>917 W m⁻²</td></tr>
+      <tr><td>Average light</td><td>$L_0$</td><td>1.26</td></tr>
+      <tr><td>Growth optimum</td><td>$T_*$</td><td>295.5 K</td></tr>
+      <tr><td>Curvature of the growth law</td><td>$k$</td><td>0.003265 K⁻²</td></tr>
+      <tr><td>Local temperature offset per unit albedo</td><td>$q$</td><td>20 K</td></tr>
+      <tr><td>Gray, the founders' albedo</td><td>$A_0$</td><td>0.625826</td></tr>
+      <tr><td>Standard deviation of mutation</td><td></td><td>0.008</td></tr>
+      <tr><td>Season length</td><td>$P$</td><td>30 updates</td></tr>
+      <tr><td>Full seasonal amplitude</td><td></td><td>0.63</td></tr>
+      <tr><td>Two-level light test</td><td></td><td>1.08 and 1.44, intervals of 10 updates</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="check">How the pages were checked against the paper</h2>
+  <div class="prose">
+    <p>The live pages run a JavaScript version of the paper's model. Its functions without randomness (temperature, weights, the rule that ends a run, the two-peak score, the seasonal amplitude, the weather recursion) agree with the paper's code on an archived population to a relative difference below $10^{-13}$.</p>
+    <p>The random draws come from a different generator (xoshiro128**, checked against an independent implementation), so single runs cannot match. We repeated the paper's experiments with the pages' code on 200 pairs of histories. The paper used 100 pairs.</p>
+  </div>
+  <div class="tablebox"><table>
+    <thead><tr><th>Quantity</th><th class="n">Paper</th><th class="n">These pages' code</th></tr></thead>
+    <tbody>
+      <tr><td>Survived the gradual history</td><td class="n">83 of 100</td><td class="n">162 of 200 (81.0%)</td></tr>
+      <tr><td>Survived the delayed history</td><td class="n">25 of 100</td><td class="n">65 of 200 (32.5%)</td></tr>
+      <tr><td>Survivors ending with two groups</td><td class="n">108 of 108</td><td class="n">227 of 227</td></tr>
+      <tr><td>Distance from 295.5 K over the 18 full seasons, gradual survivors: fixed gray surface, living planet (root mean square)</td><td class="n">27.81 K, 13.77 K</td><td class="n">27.79 K, 13.74 K</td></tr>
+      <tr><td>Survived without mutation, without the local temperature difference, with albedo held at gray</td><td class="n">0, 0, 0 of 100</td><td class="n">0, 0, 0 of 100</td></tr>
+      <tr><td>Completed 120 further seasons at full amplitude</td><td class="n">98 of 108</td><td class="n">204 of 227</td></tr>
+      <tr><td>Gray again after 3,600 updates of constant light</td><td class="n">108 of 108</td><td class="n">227 of 227</td></tr>
+      <tr><td>Median time to a sustained return to gray</td><td class="n">1,440 updates</td><td class="n">1,410 updates</td></tr>
+      <tr><td>Survived the abrupt return of the full seasons after 900 updates of constant light</td><td class="n">4 of 108</td><td class="n">10 of 227</td></tr>
+      <tr><td>The same after 3,600 updates</td><td class="n">0 of 108</td><td class="n">0 of 227</td></tr>
+      <tr><td>Survived a replay of the founding history after 3,600 updates, with two groups again</td><td class="n">98 of 108</td><td class="n">205 of 227</td></tr>
+      <tr><td>Two-level light: populations that ended every interval in band</td><td class="n">108 of 108</td><td class="n">226 of 227</td></tr>
+      <tr><td>Two-level light: endpoints in band</td><td class="n">27,648 of 27,648</td><td class="n">58,098 of 58,112</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note prose">Paper values are from BCOM WP0288 as of December 16, 2026. The counts on the right come from one run of 200 pairs with fixed seeds; they estimate the same proportions and are not expected to coincide. In the two-level test one population of 227 weakened late: it left the band at 14 of its last 32 endpoints, and the other 226 never left it.</p>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <p>Companion to BCOM WP0288, <i>The evolution of push–pull temperature regulation in Daisyworld</i>, Ruffini et al., in preparation.</p>
+    <p>The model is a full-coverage variant of Watson and Lovelock's Daisyworld (Tellus 35B, 284, 1983) in which albedo is inherited and varies by mutation.</p>
+  </div>
+  <a href="https://bcom.one"><img src="bcom-logo.png" alt="BCOM, Barcelona Computational Foundation"></a>
+</div></footer>
+
+<script src="assets/daisy.js"></script>
+<script src="assets/plot.js"></script>
+<script defer src="vendor/katex/katex.min.js"></script>
+<script defer src="vendor/katex/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }], throwOnError: false
+  });
+});
+(function () {
+  "use strict";
+  var Z = Daisy, P = Plot, C = P.C;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function draw() {
+    var A = parseFloat($("sA").value), L = parseFloat($("sL").value), a = parseFloat($("sD").value);
+    var T = Z.temperature(A, L);
+    $("oA").textContent = A.toFixed(3); $("oL").textContent = L.toFixed(2); $("oD").textContent = a.toFixed(2);
+
+    // Step 1: the planet and a temperature scale.
+    var g = P.setup($("c1"), 190), ctx = g.ctx, w = g.w;
+    var cx = 86, cy = 92, r = 62;
+    ctx.beginPath(); ctx.arc(cx, cy, r, 0, 6.3); ctx.fillStyle = P.shadeCss(A); ctx.fill(); ctx.strokeStyle = C.steel; ctx.lineWidth = 2; ctx.stroke();
+    P.text(ctx, "albedo " + A.toFixed(3), cx, cy + r + 20, { align: "center", color: C.ink });
+    var x0 = 190, x1 = w - 16, lo = 230, hi = 360, xs = function (v) { return x0 + (x1 - x0) * (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo); };
+    var by = 96;
+    ctx.fillStyle = "#E6DFD1"; ctx.fillRect(x0, by - 9, x1 - x0, 18);
+    ctx.fillStyle = "#BFE3D8"; ctx.fillRect(xs(Z.TOPT - Z.WINDOW), by - 9, xs(Z.TOPT + Z.WINDOW) - xs(Z.TOPT - Z.WINDOW), 18);
+    P.vline(ctx, xs(Z.TOPT), by - 14, by + 14, { color: C.teal, width: 2 });
+    P.text(ctx, "a gray daisy can grow", xs(Z.TOPT), by - 20, { align: "center", color: C.teal, weight: 500 });
+    [240, 295.5, 350].forEach(function (v) { P.text(ctx, v + " K", xs(v), by + 30, { align: "center" }); });
+    var col = T > Z.TOPT + Z.BAND ? C.rust : T < Z.TOPT - Z.BAND ? C.blue : C.teal;
+    ctx.beginPath(); ctx.arc(xs(T), by, 9, 0, 6.3); ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = "#fff"; ctx.lineWidth = 2; ctx.stroke();
+    ctx.font = "600 34px 'Barlow Condensed', 'Arial Narrow', sans-serif"; ctx.fillStyle = col; ctx.textAlign = "left"; ctx.fillText(T.toFixed(1) + " K", x0, 38);
+    P.text(ctx, "planet temperature", x0, 54, { color: C.ink });
+    P.text(ctx, (T < lo ? "below the scale" : T > hi ? "above the scale" : ""), x1, 54, { align: "right", color: col });
+
+    // Step 2: the growth curve and one daisy.
+    g = P.setup($("c2"), 252); ctx = g.ctx; w = g.w;
+    var Lm = 16, Rm = 16, T0 = 240, T1 = 350, base = 176, top = 38;
+    var X = function (v) { return Lm + (w - Lm - Rm) * (Math.max(T0, Math.min(T1, v)) - T0) / (T1 - T0); };
+    var Y = function (v) { return base - (base - top) * v; };
+    P.hline(ctx, Lm, w - Rm, base, { color: C.steel, width: 1.2 });
+    ctx.beginPath();
+    for (var v = T0; v <= T1; v += 0.5) { var yy = Y(Z.growth(v)); if (v === T0) ctx.moveTo(X(v), yy); else ctx.lineTo(X(v), yy); }
+    ctx.strokeStyle = C.teal; ctx.lineWidth = 3; ctx.lineJoin = "round"; ctx.stroke();
+    P.vline(ctx, X(Z.TOPT), top, base + 5, { color: C.teal, dash: [3, 3] });
+    P.text(ctx, "295.5", X(Z.TOPT), base + 18, { align: "center" }); P.text(ctx, "278", X(278), base + 18, { align: "center" }); P.text(ctx, "313", X(313), base + 18, { align: "center" });
+    P.text(ctx, "local temperature (K)", w - Rm, base + 36, { align: "right" });
+    P.vline(ctx, X(T), top - 6, base + 5, { color: C.blue, width: 2, dash: [5, 4] });
+    P.text(ctx, "planet " + T.toFixed(1) + " K", X(T), top - 12, { align: X(T) > w - 110 ? "right" : X(T) < 110 ? "left" : "center", color: C.blue, weight: 500 });
+    var Ti = T + Z.Q * (A - a), wi = Z.growth(Ti);
+    ctx.beginPath(); ctx.moveTo(X(T), Y(0.5)); ctx.lineTo(X(Ti), Y(0.5)); ctx.strokeStyle = C.ink; ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.beginPath(); ctx.arc(X(Ti), Y(wi), 10, 0, 6.3); ctx.fillStyle = P.shadeCss(a); ctx.fill(); ctx.strokeStyle = C.ink; ctx.lineWidth = 2; ctx.stroke();
+    ctx.beginPath(); ctx.arc(X(Ti), Y(wi), 3.5, 0, 6.3); ctx.fillStyle = "#E0A526"; ctx.fill();
+    var d = Ti - T, msg = "daisy " + (d >= 0 ? "+" : "−") + Math.abs(d).toFixed(1) + " K: " + Ti.toFixed(1) + " K, grows at " + wi.toFixed(2);
+    P.text(ctx, msg, Lm, g.h - 8, { color: C.ink, size: 13, weight: 500 });
+  }
+  ["sA", "sL", "sD"].forEach(function (id) { $(id).addEventListener("input", draw); });
+  window.addEventListener("resize", draw);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+  draw();
+})();
+</script>
+</body>
+</html>

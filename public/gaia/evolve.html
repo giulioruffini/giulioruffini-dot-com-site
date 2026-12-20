@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>From gray to dark and light — Daisyworld, live</title>
+<meta name="description" content="A live Daisyworld with 8,000 daisies: identical gray founders split into dark and light groups as the seasons strengthen, and the two groups hold the planet's temperature.">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  #planet{width:100%;max-width:300px;aspect-ratio:1;image-rendering:pixelated;display:block;margin:4px auto 0}
+  .side{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:22px;align-items:start}
+  @media (max-width:820px){.side{grid-template-columns:minmax(0,1fr)}}
+  .try li{margin-bottom:10px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><b>Daisyworld</b><span>BCOM WP0288</span></a>
+  <nav class="nav" aria-label="Pages">
+    <a href="index.html">Overview</a><a href="model.html">The model</a><a href="evolve.html" aria-current="page">Evolution</a><a href="record.html">The record</a><a href="console.html">Earlier demos</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <p class="label" style="margin-top:28px">Live model · 8,000 daisies · runs in your browser</p>
+  <h1 style="margin-top:6px">From gray to <em>dark and light</em></h1>
+  <p class="lead">Every daisy starts with the same gray shade. Offspring inherit their parent's shade with small random changes. As the seasons strengthen, the population splits into a dark group and a light group, and their changing proportions hold the temperature.</p>
+
+  <div class="controls" role="group" aria-label="Run">
+    <div class="field"><span id="lh">How the seasons begin</span>
+      <div class="seg" role="group" aria-labelledby="lh">
+        <button type="button" id="hGradual" aria-pressed="true">Gradual</button><button type="button" id="hLate" aria-pressed="false">Delayed</button>
+      </div></div>
+    <div class="field"><label for="seed">Seed</label><input id="seed" type="number" min="1" max="99999" value="3"></div>
+    <button type="button" id="newSeed">New seed</button>
+    <div class="field"><span id="ls">Speed</span>
+      <div class="seg" role="group" aria-labelledby="ls">
+        <button type="button" data-speed="1" aria-pressed="false">Slow</button><button type="button" data-speed="5" aria-pressed="true">Normal</button><button type="button" data-speed="40" aria-pressed="false">Fast</button>
+      </div></div>
+    <button type="button" class="primary" id="run">Run</button>
+    <button type="button" id="restart">Start again</button>
+  </div>
+  <div class="status" id="status" role="status" aria-live="polite">Ready.</div>
+
+  <div class="readouts" aria-label="Current values">
+    <div class="readout"><div class="k">Update</div><div class="v" id="rT">0</div></div>
+    <div class="readout"><div class="k">Sunlight</div><div class="v" id="rL">1.26</div></div>
+    <div class="readout"><div class="k">Planet albedo</div><div class="v" id="rA">0.626</div></div>
+    <div class="readout"><div class="k">Living planet</div><div class="v" id="rTemp">295.5<small>K</small></div></div>
+    <div class="readout"><div class="k">Fixed gray</div><div class="v" id="rFix">295.5<small>K</small></div></div>
+    <div class="readout"><div class="k">Dark · light</div><div class="v" id="rShare">0 · 0<small>%</small></div></div>
+    <div class="readout"><div class="k">Two groups</div><div class="v" id="rSplit">no</div></div>
+  </div>
+
+  <div class="side">
+    <div class="chart">
+      <h3>The planet now</h3>
+      <div class="sub">each dot is one daisy; position has no meaning in this model</div>
+      <canvas id="planet" width="104" height="104" role="img" aria-label="The 8,000 daisies drawn as dots shaded by their albedo"></canvas>
+      <canvas id="hist" role="img" aria-label="Histogram of daisy albedo now"></canvas>
+      <div class="legend"><span><i style="border-color:#001A4D"></i>gray, the founders' shade</span><span><i style="border-color:#05766F"></i>planet albedo</span></div>
+    </div>
+    <div class="chart">
+      <h3>The last four seasons</h3>
+      <div class="sub">sunlight, the share of dark and light daisies, and temperature, update by update</div>
+      <canvas id="recent" role="img" aria-label="Sunlight, daisy shares and temperature over the last 120 updates"></canvas>
+      <div class="legend"><span><i style="border-color:#05766F"></i>living planet</span><span><i class="dash" style="border-color:#B24B21"></i>fixed gray surface, same light</span><span><i class="box" style="background:#DDF0E9;border-color:#A9D8CC"></i>within 8.75 K of best growth</span></div>
+    </div>
+  </div>
+
+  <div class="chart" style="margin-top:22px">
+    <h3>The whole run</h3>
+    <div class="sub">top: the range of sunlight in each season. Below: how the 8,000 daisies are spread over albedo, one column per season (30 updates); darker ink means more daisies at that shade.</div>
+    <canvas id="run-map" role="img" aria-label="Distribution of daisy albedo over the whole run"></canvas>
+  </div>
+
+  <h2>Change the light</h2>
+  <p class="prose">The run begins with the founding history: 46 seasons whose strength rises to full amplitude, at once (gradual) or after 14 quiet seasons (delayed). After that the full seasons continue with new weather; in the paper 98 of the 108 surviving populations completed 120 further seasons. A change you ask for takes effect at the end of the current season, when the seasonal light is at its mean, as in the paper's experiments. A jump at another moment can end the run at once: at the dim extreme of a full season the planet is dark, and average light then overheats every daisy.</p>
+  <div class="controls" role="group" aria-label="Light">
+    <div class="seg" role="group" aria-label="Light regime">
+      <button type="button" id="mSeasons" aria-pressed="false">Full seasons</button><button type="button" id="mConstant" aria-pressed="false">Constant light</button><button type="button" id="mReplay" aria-pressed="false">Replay the history</button>
+    </div>
+  </div>
+  <h3>Break the feedback</h3>
+  <div class="controls" role="group" aria-label="Controls of the model">
+    <label class="check"><input type="checkbox" id="cMut" checked> offspring vary in shade (mutation)</label>
+    <label class="check"><input type="checkbox" id="cLocal" checked> a dark daisy runs warmer than a light one</label>
+    <label class="check"><input type="checkbox" id="cAlbedo" checked> the daisies set the planet's albedo</label>
+  </div>
+
+  <h2>Things to try, and what the paper found</h2>
+  <ol class="prose try">
+    <li><b>The same seed, gradual and delayed.</b> The two histories share their weather and random draws and end with the same 18 full seasons. In the paper, 83 of 100 populations survived the gradual rise and 25 of 100 the delayed one, and all 108 survivors ended with two groups.</li>
+    <li><b>Constant light.</b> Once the two groups exist, switch to constant light. The mean returns to gray within a few updates while the two groups persist; they then merge slowly. In the paper every population was gray again after 3,600 updates, with a median of 1,440.</li>
+    <li><b>The abrupt return of the seasons.</b> After some time at constant light, press <i>Full seasons</i>: the 18 full seasons of the founding history return at once. In the paper only 4 of 108 populations survived this after 900 updates of constant light, although 99 still showed two groups, and none survived after 3,600. <i>Replay the history</i> instead lets the amplitude rise again: 98 of 108 survived and split once more.</li>
+    <li><b>Break the feedback.</b> Clear any of the three boxes before the seasons grow strong. In the paper none of 100 populations survived the gradual history without mutation, without the local temperature difference, or with the planet's albedo held at gray.</li>
+  </ol>
+
+  <h2>How this page relates to the paper</h2>
+  <p class="prose">The page runs the model of BCOM WP0288 as written there: 8,000 sites, one tenth replaced at each update, parents drawn in proportion to growth, mutation of standard deviation 0.008, seasons of 30 updates. Its random numbers come from a different generator, so a seed here is not the paper's seed of the same number and single runs differ. The functions without randomness agree with the paper's code to rounding on an archived population, and repeating the paper's experiments with this page's code gave statistics close to the paper's. The comparison is on the <a href="model.html#check">model page</a>.</p>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <p>Companion to BCOM WP0288, <i>The evolution of push–pull temperature regulation in Daisyworld</i>, Ruffini et al., in preparation.</p>
+    <p>Everything on this page is computed in your browser from the run you are watching.</p>
+  </div>
+  <a href="https://bcom.one"><img src="bcom-logo.png" alt="BCOM, Barcelona Computational Foundation"></a>
+</div></footer>
+
+<script src="assets/daisy.js"></script>
+<script src="assets/plot.js"></script>
+<script>
+(function () {
+  "use strict";
+  var Z = Daisy, P = Plot, C = P.C;
+  var $ = function (id) { return document.getElementById(id); };
+  var COLS = 320, WIN = 120;
+
+  var s = null;            // run state
+  var running = false, speed = 5, frame = null;
+
+  /* Fixed layout of the 8,000 daisies in a disc: the 8,000 pixels nearest the center. */
+  var G = 104, pix = (function () {
+    var all = [], c = (G - 1) / 2;
+    for (var y = 0; y < G; y++) for (var x = 0; x < G; x++) all.push([(x - c) * (x - c) + (y - c) * (y - c), y * G + x]);
+    all.sort(function (p, q) { return p[0] - q[0]; });
+    var idx = all.slice(0, Z.N).map(function (p) { return p[1]; }), r = new Z.Random(12345);
+    for (var i = idx.length - 1; i > 0; i--) { var j = Math.floor(r.uniform() * (i + 1)), t = idx[i]; idx[i] = idx[j]; idx[j] = t; }
+    return idx;
+  })();
+  var planetCtx = $("planet").getContext("2d"), planetImg = planetCtx.createImageData(G, G);
+  var mapOff = document.createElement("canvas"); mapOff.width = COLS; mapOff.height = 100;
+  var mapCtx = mapOff.getContext("2d");
+
+  function historyName() { return $("hLate").getAttribute("aria-pressed") === "true" ? "late" : "gradual"; }
+
+  function reset() {
+    var seed = Math.max(1, Math.min(99999, parseInt($("seed").value, 10) || 1));
+    $("seed").value = seed;
+    var name = historyName();
+    s = {
+      seed: seed, name: name, planet: new Z.Planet(seed), t: 0, mode: "history",
+      history: new Z.History(seed, name), eta: 0, phase: 0, queue: null, light: Z.L0,
+      recent: [], cols: 0, colLo: [], colHi: [], marks: [{ col: 0, label: name === "late" ? "delayed rise" : "gradual rise" }],
+      scrolled: 0, pending: null, seasonLo: Infinity, seasonHi: -Infinity, snap: Z.snapshot(new Float64Array(Z.N).fill(Z.OPT)), dead: null
+    };
+    mapCtx.fillStyle = "rgb(251,248,242)"; mapCtx.fillRect(0, 0, COLS, 100);
+    setMode("history", true);
+    setStatus();
+    draw();
+  }
+
+  /* The original light of the founding history between two updates. */
+  function historyLight(from, to) {
+    var h = new Z.History(s.seed, s.name), out = [], last = 0;
+    for (var t = 0; t < to; t++) { var x = h.next(); if (t >= from) out.push(x.light); last = x.eta; }
+    return { light: out, eta: last };
+  }
+
+  /* A label on the time axis; a second change within the same season replaces the first. */
+  function mark(label) {
+    var last = s.marks[s.marks.length - 1];
+    if (last && last.col === s.cols) last.label = label; else s.marks.push({ col: s.cols, label: label });
+  }
+
+  function setMode(mode, quiet) {
+    if (!s) return;
+    if (!quiet) {
+      if (mode === "seasons") {              // abrupt return: the 18 full seasons of the founding history, then new weather
+        var h = historyLight(28 * Z.PERIOD, 46 * Z.PERIOD);
+        s.queue = h.light; s.eta = h.eta; s.phase = 0;
+      } else if (mode === "replay") {
+        s.history = new Z.History(s.seed, s.name);
+      }
+      mark(mode === "seasons" ? "full seasons" : mode === "constant" ? "constant light" : "replay");
+    }
+    s.mode = mode;
+    syncModes();
+  }
+
+  function syncModes() {
+    var shown = s.pending || s.mode;
+    $("mSeasons").setAttribute("aria-pressed", String(shown === "seasons"));
+    $("mConstant").setAttribute("aria-pressed", String(shown === "constant"));
+    $("mReplay").setAttribute("aria-pressed", String(shown === "replay"));
+  }
+
+  /* Updates since the current season began; null under constant light, which has no seasons. */
+  function seasonPosition() {
+    if (s.mode === "constant") return null;
+    return (s.mode === "seasons" ? s.phase : s.history.t) % Z.PERIOD;
+  }
+
+  /* A change of light asked for by the visitor. As in the paper's experiments it takes effect at the
+     end of a season, when the seasonal light is at its mean: a jump at another moment can end the run
+     at once (at the dim extreme the planet is dark, and average light then overheats every daisy). */
+  function requestMode(mode) {
+    var position = seasonPosition();
+    if (position === null || position === 0) { s.pending = null; setMode(mode); }
+    else { s.pending = mode === s.mode ? null : mode; syncModes(); }
+  }
+
+  function nextLight() {
+    if (s.mode === "history" || s.mode === "replay") {
+      var x = s.history.next();
+      s.eta = x.eta;
+      if (s.history.t >= s.history.length) { s.pendingContinue = true; }
+      return x.light;
+    }
+    if (s.mode === "constant") return Z.L0;
+    if (s.queue && s.queue.length) { s.phase++; return s.queue.shift(); }
+    s.eta = s.eta * (14 / 15) + 0.03 * Math.sqrt(2 / 15) * s.planet.rng.normal();   // new weather
+    var L = Z.seasonLight(s.phase, Z.AMP, s.eta);
+    s.phase++;
+    return L;
+  }
+
+  function addColumn() {
+    var h = Z.histogram(s.planet.a, 100), col = mapCtx.createImageData(1, 100);
+    for (var b = 0; b < 100; b++) {
+      var c = P.density(100 * h[b] / Z.N), o = (99 - b) * 4;
+      col.data[o] = c[0]; col.data[o + 1] = c[1]; col.data[o + 2] = c[2]; col.data[o + 3] = 255;
+    }
+    if (s.cols >= COLS) {                    // scroll one column to the left
+      mapCtx.drawImage(mapOff, -1, 0);
+      s.colLo.shift(); s.colHi.shift();
+      s.marks.forEach(function (m) { m.col--; });
+      s.cols = COLS - 1; s.scrolled++;
+    }
+    mapCtx.putImageData(col, s.cols, 0);
+    s.colLo.push(isFinite(s.seasonLo) ? s.seasonLo : s.light); s.colHi.push(isFinite(s.seasonHi) ? s.seasonHi : s.light);
+    s.seasonLo = Infinity; s.seasonHi = -Infinity;
+    s.cols++;
+  }
+
+  function step() {
+    if (s.dead !== null) return false;
+    if (s.t % Z.PERIOD === 0) addColumn();
+    if (s.pending && seasonPosition() === 0) { var asked = s.pending; s.pending = null; setMode(asked); }
+    var L = nextLight();
+    var options = { mutate: $("cMut").checked, offset: $("cLocal").checked ? Z.Q : 0, clamp: !$("cAlbedo").checked };
+    var T = s.planet.update(L, options);
+    s.light = L;
+    if (L < s.seasonLo) s.seasonLo = L;
+    if (L > s.seasonHi) s.seasonHi = L;
+    if (T === null) { s.dead = s.t; return false; }
+    s.t++;
+    s.snap = Z.snapshot(s.planet.a);
+    s.recent.push({ L: L, T: T, F: Z.temperature(Z.OPT, L), d: s.snap.dark, l: s.snap.light });
+    if (s.recent.length > WIN) s.recent.shift();
+    if (s.pendingContinue) {                 // the history has ended: full seasons continue with new weather
+      s.pendingContinue = false; s.queue = null; s.phase = 0;
+      mark("full seasons");
+      setMode("seasons", true);
+    }
+    return true;
+  }
+
+  function setStatus() {
+    var el = $("status"), txt, cls = "status";
+    if (s.dead !== null) {
+      cls += " dead";
+      txt = "No daisy could reproduce at update " + s.dead + " (season " + (Math.floor(s.dead / Z.PERIOD) + 1) + "), with sunlight at " + s.light.toFixed(2) + ". The run has ended; there are no dormant seeds.";
+    } else if (s.mode === "history" || s.mode === "replay") {
+      var k = Math.min(46, Math.floor(s.history.t / Z.PERIOD) + 1);
+      txt = (s.mode === "replay" ? "Replaying the founding history" : "Founding history") + " (" + (s.name === "late" ? "delayed" : "gradual") + "): season " + k + " of 46, seasonal amplitude " + Z.strength(s.history.t, s.name).toFixed(2) + " of 0.63.";
+    } else if (s.mode === "constant") {
+      txt = "Constant light at the average level, 1.26." + (s.snap.returned ? " The population meets the paper's criterion for a return to gray." : "");
+    } else {
+      txt = "Full seasons, amplitude 0.63" + (s.queue && s.queue.length ? " (the 18 final seasons of the founding history)." : ", with new weather.");
+    }
+    if (s.pending && s.dead === null) {
+      var left = Z.PERIOD - seasonPosition();
+      txt += " " + (s.pending === "seasons" ? "The 18 full seasons of the founding history begin" : s.pending === "constant" ? "Constant light begins" : "The replay begins") + " at the end of this season, in " + left + (left === 1 ? " update." : " updates.");
+    }
+    if (el.className !== cls) el.className = cls;
+    setText(el, txt);
+    $("run").disabled = s.dead !== null;
+  }
+
+  function drawPlanet() {
+    var a = s.planet.a, d = planetImg.data;
+    for (var i = 0; i < Z.N; i++) {
+      var c = P.shade(a[i]), o = pix[i] * 4;
+      d[o] = c[0]; d[o + 1] = c[1]; d[o + 2] = c[2]; d[o + 3] = s.dead !== null ? 90 : 255;
+    }
+    planetCtx.putImageData(planetImg, 0, 0);
+  }
+
+  function drawHist() {
+    var g = P.setup($("hist"), 132), ctx = g.ctx, L = 34, R = 8, T = 10, B = 26, w = g.w - L - R, h = g.h - T - B;
+    var hist = Z.histogram(s.planet.a, 100), max = 4;
+    for (var b = 0; b < 100; b++) max = Math.max(max, 100 * hist[b] / Z.N);
+    max = Math.ceil(max / 4) * 4;
+    P.hline(ctx, L, L + w, T + h, { color: C.steel });
+    for (b = 0; b < 100; b++) {
+      var v = 100 * hist[b] / Z.N; if (!v) continue;
+      var bh = h * v / max;
+      ctx.fillStyle = P.shadeCss((b + 0.5) / 100); ctx.fillRect(L + w * b / 100, T + h - bh, Math.ceil(w / 100), bh);
+      ctx.strokeStyle = "rgba(84,90,104,.55)"; ctx.lineWidth = 0.6; ctx.strokeRect(L + w * b / 100, T + h - bh, Math.ceil(w / 100), bh);
+    }
+    P.vline(ctx, L + w * Z.OPT, T, T + h, { color: C.navy, width: 1.5, dash: [4, 3] });
+    P.vline(ctx, L + w * s.snap.mean, T, T + h, { color: C.teal, width: 2 });
+    P.text(ctx, max + "%", L - 5, T + 9, { align: "right" }); P.text(ctx, "0", L - 5, T + h, { align: "right" });
+    P.text(ctx, "0 dark", L, g.h - 7); P.text(ctx, "daisy albedo", L + w / 2, g.h - 7, { align: "center" }); P.text(ctx, "light 1", L + w, g.h - 7, { align: "right" });
+  }
+
+  function drawRecent() {
+    var g = P.setup($("recent"), 392), ctx = g.ctx, L = 76, R = 12, w = g.w - L - R, r = s.recent, n = r.length;
+    var x = function (i) { return L + w * (i + (WIN - n)) / (WIN - 1); };
+    // sunlight
+    var y0 = 14, h0 = 64, yL = function (v) { return y0 + h0 * (1 - (v - 0.5) / 1.6); };
+    P.text(ctx, "sunlight", L - 8, y0 + h0 / 2 + 4, { align: "right", color: C.ink });
+    P.hline(ctx, L, L + w, yL(Z.L0), { color: C.line });
+    if (n > 1) {
+      ctx.beginPath(); ctx.moveTo(x(0), yL(0.5));
+      for (var i = 0; i < n; i++) ctx.lineTo(x(i), yL(r[i].L));
+      ctx.lineTo(x(n - 1), yL(0.5)); ctx.closePath(); ctx.fillStyle = C.sunFill; ctx.fill();
+      P.path(ctx, n, x, function (i) { return yL(r[i].L); }, { color: C.gold, width: 2 });
+    }
+    // shares
+    var y1 = 96, h1 = 70;
+    ctx.fillStyle = C.gray; ctx.fillRect(L, y1, w, h1);
+    if (n > 1) {
+      ctx.beginPath(); ctx.moveTo(x(0), y1 + h1);
+      for (i = 0; i < n; i++) ctx.lineTo(x(i), y1 + h1 - h1 * r[i].d);
+      ctx.lineTo(x(n - 1), y1 + h1); ctx.closePath(); ctx.fillStyle = C.dark; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(x(0), y1);
+      for (i = 0; i < n; i++) ctx.lineTo(x(i), y1 + h1 * r[i].l);
+      ctx.lineTo(x(n - 1), y1); ctx.closePath(); ctx.fillStyle = C.light; ctx.fill();
+      if (WIN - n > 0) { ctx.fillStyle = C.card; ctx.fillRect(L, y1, x(0) - L, h1); }
+    }
+    ctx.strokeStyle = C.steel; ctx.lineWidth = 1; ctx.strokeRect(L, y1, w, h1);
+    P.text(ctx, "light", L - 8, y1 + 14, { align: "right", color: C.ink }); P.text(ctx, "gray", L - 8, y1 + h1 / 2 + 4, { align: "right", color: C.ink }); P.text(ctx, "dark", L - 8, y1 + h1 - 4, { align: "right", color: C.ink });
+    // temperature
+    var y2 = 186, h2 = 176, lo = 240, hi = 335, yT = function (v) { return y2 + h2 * (1 - (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo)); };
+    ctx.fillStyle = C.pale; ctx.fillRect(L, yT(Z.TOPT + Z.BAND), w, yT(Z.TOPT - Z.BAND) - yT(Z.TOPT + Z.BAND));
+    P.hline(ctx, L, L + w, yT(Z.TOPT), { color: C.steel });
+    [250, 295.5, 330].forEach(function (v) { P.text(ctx, v + " K", L - 8, yT(v) + 4, { align: "right" }); });
+    if (n > 1) {
+      P.path(ctx, n, x, function (i) { return yT(r[i].F); }, { color: C.rust, width: 2, dash: [7, 5] });
+      P.path(ctx, n, x, function (i) { return yT(r[i].T); }, { color: C.teal, width: 3 });
+    }
+    P.text(ctx, "120 updates ago", L, g.h - 6); P.text(ctx, "now", L + w, g.h - 6, { align: "right" });
+  }
+
+  function drawMap() {
+    var g = P.setup($("run-map"), 318), ctx = g.ctx, L = 76, R = 12, w = g.w - L - R;
+    var view = s.cols <= 80 ? 80 : s.cols <= 160 ? 160 : s.cols <= 240 ? 240 : COLS;   // the time axis grows with the run
+    var cw = w / view, x = function (c) { return L + c * cw; };
+    // light range per season
+    var y0 = 22, h0 = 58, yL = function (v) { return y0 + h0 * (1 - (Math.max(0.5, Math.min(2.1, v)) - 0.5) / 1.6); };
+    P.text(ctx, "sunlight", L - 8, y0 + h0 / 2 + 4, { align: "right", color: C.ink });
+    P.hline(ctx, L, L + w, yL(Z.L0), { color: C.line });
+    ctx.fillStyle = C.sunFill;
+    for (var c = 0; c < s.colLo.length; c++) ctx.fillRect(x(c), yL(s.colHi[c]), Math.max(1, cw + 0.5), Math.max(1.5, yL(s.colLo[c]) - yL(s.colHi[c])));
+    // density map
+    var y1 = 92, h1 = 190;
+    ctx.imageSmoothingEnabled = false;
+    ctx.fillStyle = "rgb(251,248,242)"; ctx.fillRect(L, y1, w, h1);
+    ctx.drawImage(mapOff, 0, 0, view, 100, L, y1, w, h1);
+    ctx.strokeStyle = C.steel; ctx.lineWidth = 1; ctx.strokeRect(L, y1, w, h1);
+    P.text(ctx, "1 light", L - 8, y1 + 10, { align: "right" }); P.text(ctx, "gray", L - 8, y1 + h1 * (1 - Z.OPT) + 4, { align: "right", color: C.navy, weight: 500 }); P.text(ctx, "0 dark", L - 8, y1 + h1, { align: "right" });
+    ctx.beginPath(); ctx.moveTo(L - 4, y1 + h1 * (1 - Z.OPT)); ctx.lineTo(L, y1 + h1 * (1 - Z.OPT)); ctx.strokeStyle = C.navy; ctx.stroke();
+    // marks
+    var lastX = -1e9;
+    s.marks.forEach(function (m) {
+      if (m.col < 0) return;
+      var mx = x(m.col);
+      P.vline(ctx, mx, y0 - 6, y1 + h1, { color: C.ink, dash: [5, 4], width: 1.2 });
+      if (mx - lastX > 92) { P.text(ctx, m.label, mx + 4, 12, { color: C.ink, weight: 500 }); lastX = mx; }
+    });
+    // axis
+    var every = w / 8 > 64 ? 1 : 2;          // label every tick, or every other one on a narrow screen
+    for (c = 0; c <= view; c += view / 8) {
+      var season = s.scrolled + c;
+      P.vline(ctx, x(c), y1 + h1, y1 + h1 + 4, { color: C.steel });
+      if (Math.round(c / (view / 8)) % every === 0) P.text(ctx, (season * Z.PERIOD).toLocaleString("en-US"), x(c), y1 + h1 + 18, { align: c === 0 ? "left" : c === view ? "right" : "center" });
+    }
+    P.text(ctx, "updates", L + w / 2, g.h - 2, { align: "center" });
+  }
+
+  function draw() {
+    $("rT").textContent = s.t.toLocaleString("en-US");
+    $("rL").textContent = s.light.toFixed(2);
+    $("rA").textContent = s.planet.albedo.toFixed(3);
+    $("rTemp").innerHTML = s.planet.T.toFixed(1) + "<small>K</small>";
+    $("rFix").innerHTML = Z.temperature(Z.OPT, s.light).toFixed(1) + "<small>K</small>";
+    $("rShare").innerHTML = Math.round(100 * s.snap.dark) + " · " + Math.round(100 * s.snap.light) + "<small>%</small>";
+    $("rSplit").textContent = s.snap.split ? "yes" : "no";
+    drawPlanet(); drawHist(); drawRecent(); drawMap();
+  }
+
+  function tick() {
+    frame = null;
+    if (!running) return;
+    for (var i = 0; i < speed; i++) if (!step()) { running = false; break; }
+    setStatus(); draw(); syncRun();
+    if (running) frame = requestAnimationFrame(tick);
+  }
+  /* Write text only when it changes. Safari drops a click if the node under the pointer at
+     mouse-down has been replaced by mouse-up, so a label rewritten at every frame cannot be pressed. */
+  function setText(el, text) { if (el.textContent !== text) el.textContent = text; }
+  function syncRun() { setText($("run"), running ? "Pause" : "Run"); }
+  function setRunning(on) {
+    running = on && s.dead === null; syncRun();
+    if (running && frame === null) frame = requestAnimationFrame(tick);
+  }
+
+  $("run").addEventListener("click", function () { setRunning(!running); });
+  $("restart").addEventListener("click", function () { var was = running; reset(); setRunning(was || !P.reducedMotion()); });
+  $("newSeed").addEventListener("click", function () { $("seed").value = (parseInt($("seed").value, 10) || 0) + 1; reset(); setRunning(true); });
+  $("seed").addEventListener("change", function () { reset(); });
+  [["hGradual", "hLate"], ["hLate", "hGradual"]].forEach(function (p) {
+    $(p[0]).addEventListener("click", function () { $(p[0]).setAttribute("aria-pressed", "true"); $(p[1]).setAttribute("aria-pressed", "false"); var was = running; reset(); setRunning(was); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-speed]"), function (b) {
+    b.addEventListener("click", function () {
+      speed = parseInt(b.getAttribute("data-speed"), 10);
+      Array.prototype.forEach.call(document.querySelectorAll("[data-speed]"), function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+    });
+  });
+  $("mSeasons").addEventListener("click", function () { requestMode("seasons"); setStatus(); });
+  $("mConstant").addEventListener("click", function () { requestMode("constant"); setStatus(); });
+  $("mReplay").addEventListener("click", function () { requestMode("replay"); setStatus(); });
+  window.addEventListener("resize", function () { if (s) draw(); });
+
+  // A hook for checks: ?seed=3&history=late&updates=1500 runs that many updates before the first frame.
+  var q = new URLSearchParams(location.search);
+  if (q.get("seed")) $("seed").value = q.get("seed");
+  if (q.get("history") === "late") { $("hLate").setAttribute("aria-pressed", "true"); $("hGradual").setAttribute("aria-pressed", "false"); }
+  reset();
+  var pre = parseInt(q.get("updates") || "0", 10), then = (q.get("then") || "").split(","), more = (q.get("more") || "").split(",");
+  for (var i = 0; i < pre; i++) if (!step()) break;
+  then.forEach(function (mode, k) {
+    if (!mode || s.dead !== null) return;
+    requestMode(mode);
+    for (var j = 0; j < (parseInt(more[k], 10) || 0); j++) if (!step()) break;
+  });
+  setStatus(); draw();
+  if (!pre && !P.reducedMotion()) setRunning(true);
+})();
+</script>
+</body>
+</html>

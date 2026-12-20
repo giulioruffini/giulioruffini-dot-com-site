@@ -32,7 +32,7 @@ When nothing is new, make no commit and no push; report that the sources were ch
 
 | Page | File | Holds | Order |
 |------|------|-------|-------|
-| /kt | `content/pages/kt.md` | Kolmogorov Theory: algorithmic information, agents, consciousness, the philosophy papers | Newest first, newest first within a year; a new entry goes at the top |
+| /kt | `content/pages/kt.md` | Kolmogorov Theory: algorithmic information, agents, consciousness, the philosophy papers | Newest first, newest first within a year; a new entry goes at the top of the list, below the two introductory paragraphs (Start here, Interactive), which the job leaves as they are |
 | /neuroscience | `content/pages/neuroscience.md`, list under "All Computational Neuroscience related Publications" | Neural mass and whole-brain models, EEG/MEG/SEEG analysis, epilepsy modeling, LaNMM | Year sections, newest first, newest first within a year |
 | All Publications on /stimulation | `content/pages/stimulation.md` | Every journal paper and every bioRxiv, medRxiv, arXiv or Preprints.org preprint with Giulio among the authors, and the Zenodo papers on stimulation or modeling; Zenodo-only Kolmogorov Theory papers stay on /kt | Year sections, newest first |
 | News | `src/routes/index.tsx`, the `news` array | A new paper, a retitled version, a journal publication | Newest first, dated "Month YYYY" |

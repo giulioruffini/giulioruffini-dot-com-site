@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <clipPath id="planet"><circle cx="14" cy="19.5" r="9.2"/></clipPath>
+  </defs>
+  <!-- BCOM tile -->
+  <rect width="32" height="32" rx="7" fill="#0B1114"/>
+  <!-- star: glow + disc, upper-right -->
+  <circle cx="23" cy="9" r="7" fill="#EAB44C" opacity="0.16"/>
+  <circle cx="23" cy="9" r="4.3" fill="#EAB44C"/>
+  <!-- planet: teal day side + dark night side (the black/white push-pull) -->
+  <circle cx="14" cy="19.5" r="9.2" fill="#3FBFB0"/>
+  <g clip-path="url(#planet)">
+    <rect x="4.8" y="10.3" width="9.2" height="18.4" fill="#0E1E1B"/>
+    <!-- star-lit crescent on the day/night terminator -->
+    <rect x="12.6" y="10.3" width="1.5" height="18.4" fill="#EAB44C" opacity="0.9"/>
+  </g>
+</svg>

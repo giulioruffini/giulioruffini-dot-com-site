@@ -10,6 +10,12 @@ export const Route = createFileRoute('/')({
 const news = [
   {
     date: 'December 2026',
+    title: 'Interactive demo: A thermostat made of daisies, a Daisyworld in which the regulation of temperature evolves in the browser',
+    href: '/gaia/index.html',
+    links: [],
+  },
+  {
+    date: 'December 2026',
     title: 'The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation (Ruffini, Salvador, Mercadal, de Palma Aristides, Castaldo, Canals, Mirasso), version 0.14.0',
     href: 'https://doi.org/10.5281/zenodo.21009618',
     links: [{ label: 'Code', href: 'https://github.com/giulioruffini/TI-demodulation-paper' }, { label: 'Interactive essay', href: '/blogs/the-beat-between-two-currents-blog.html' }],

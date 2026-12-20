@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>What the response records — Daisyworld, live</title>
+<meta name="description" content="Sunlight switches at random between two levels. The living planet ends every interval in the same temperature band, and whether it is darker or lighter than gray spells out the light sequence.">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><b>Daisyworld</b><span>BCOM WP0288</span></a>
+  <nav class="nav" aria-label="Pages">
+    <a href="index.html">Overview</a><a href="model.html">The model</a><a href="evolve.html">Evolution</a><a href="record.html" aria-current="page">The record</a><a href="console.html">Earlier demos</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <p class="label" style="margin-top:28px">Live model · random light · runs in your browser</p>
+  <h1 style="margin-top:6px">Where the light sequence <em>goes</em></h1>
+  <p class="lead">Sunlight now switches at random between a dim and a bright level. The evolved planet ends every interval in the same temperature band, so its temperature classes say nothing about the light. The sequence is still there: it can be read from whether the planet is darker or lighter than gray.</p>
+
+  <div class="controls" role="group" aria-label="Run">
+    <div class="field"><label for="seed">Population seed</label><input id="seed" type="number" min="1" max="99999" value="3"></div>
+    <div class="field"><label for="word">Light word seed</label><input id="word" type="number" min="1" max="99999" value="1"></div>
+    <div class="field"><span id="ls">Speed</span>
+      <div class="seg" role="group" aria-labelledby="ls">
+        <button type="button" data-speed="0.25" aria-pressed="false">Slow</button><button type="button" data-speed="1" aria-pressed="true">Normal</button><button type="button" data-speed="10" aria-pressed="false">Fast</button>
+      </div></div>
+    <button type="button" class="primary" id="run">Run</button>
+    <button type="button" id="one">One interval</button>
+    <button type="button" id="restart">Start again</button>
+  </div>
+  <div class="status" id="status" role="status" aria-live="polite">Preparing the population.</div>
+
+  <div class="readouts" aria-label="Counts">
+    <div class="readout"><div class="k">Intervals</div><div class="v" id="rM">0</div></div>
+    <div class="readout"><div class="k">Ended in band</div><div class="v" id="rBand">0<small>of 0</small></div></div>
+    <div class="readout"><div class="k">Sign equals bit</div><div class="v" id="rSign">0<small>of 0</small></div></div>
+    <div class="readout"><div class="k">Fixed gray in band</div><div class="v" id="rFix">0<small>of 0</small></div></div>
+    <div class="readout"><div class="k">First-reading rule</div><div class="v" id="rFirst">0<small>of 0</small></div></div>
+  </div>
+
+  <div class="chart">
+    <h3>The last sixteen intervals</h3>
+    <div class="sub">each interval is ten updates at one light level; dots mark the tenth reading, taken before the tenth replacement</div>
+    <canvas id="trace" role="img" aria-label="Light bits, planetary albedo and temperature over the last sixteen intervals"></canvas>
+    <div class="legend"><span><i style="border-color:#001A4D"></i>planet albedo</span><span><i class="dash" style="border-color:#001A4D"></i>gray</span><span><i style="border-color:#05766F"></i>living planet</span><span><i class="dash" style="border-color:#B24B21"></i>fixed gray surface, same light</span><span><i class="box" style="background:#DDF0E9;border-color:#A9D8CC"></i>band, 295.5 ± 8.75 K</span></div>
+  </div>
+
+  <div class="chart" style="margin-top:22px">
+    <h3>Records of the same intervals</h3>
+    <div class="sub">one cell per interval, most recent at the right; the temperature rows give the class at the tenth reading: cold (c), hot (h) or in band (in)</div>
+    <canvas id="tape" role="img" aria-label="The light word, the temperature class of the fixed surface, the temperature class of the living planet and the sign of its albedo, interval by interval"></canvas>
+  </div>
+
+  <h2>The test</h2>
+  <div class="prose">
+    <p>A population that has evolved its two groups through the 46 founding seasons spends ten updates at average light. Then come intervals of ten updates. A random bit sets the light of each interval: 1.08 for zero (dim) and 1.44 for one (bright). We read the temperature at the tenth update and sort it into three classes: cold, in band, or hot, where the band extends 8.75 K to each side of the growth optimum, 295.5 K.</p>
+    <p>A fixed gray surface under the same light reaches 284.33 K in dim light and 305.53 K in bright light. Both lie outside the band, on opposite sides. Its class record is cold or hot interval by interval, and so spells out the light word.</p>
+    <p>The living planet ends each interval in band. Its class record is one symbol repeated, and carries nothing about which word was drawn.</p>
+  </div>
+
+  <h2>The sign of the albedo is the light bit</h2>
+  <div class="prose">
+    <p>Radiative balance fixes how the planet must respond. To end a dim interval in band the planetary albedo must be at most 0.61292, below gray (0.62583). To end a bright interval in band it must be at least 0.63206, above gray. The two ranges are separated by a gap of about 0.019. So whenever an interval ends in band, one binary observation gives the light bit: the planet is darker than gray after dim light and lighter than gray after bright light.</p>
+    <p>When every interval ends in band, the fixed surface's class record and the pair formed by the living planet's constant record and this sign record can each be computed from the other by a fixed program. The pair therefore conserves the algorithmic information of the light word up to a constant. Given the regulated record and the initial population, the sign record attains, up to a fixed decoding cost, the lower bound on additional description length that follows from the Good Algorithmic Regulator Theorem.</p>
+    <p>In the paper's test, 108 evolved populations faced 256 intervals each. All 27,648 endpoints were in band.</p>
+  </div>
+
+  <h2>The early excursions also record the light</h2>
+  <div class="prose">
+    <p>The constant record depends on reading only the endpoints. If every reading is kept, the first temperature of an interval reflects the albedo left by the previous one: it is cold when the light has just dimmed and hot when it has just brightened. Given the first bit, the rule "cold means dim, hot means bright, in band repeats the previous bit" recovered every later bit in the paper's runs. The counter above applies the same rule to this run. The rule is empirical; the albedo sign follows from radiative balance.</p>
+  </div>
+
+  <p class="note prose">This page uses the same code as the <a href="evolve.html">evolution page</a>, with a different random generator from the paper's. Repeating the test on 227 populations evolved by this code, 226 ended every one of their 256 intervals in band; one weakened late and left the band at 14 of its last 32 endpoints. At each of the 58,098 endpoints in band the sign equaled the bit. Details are on the <a href="model.html#check">model page</a>.</p>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <p>Companion to BCOM WP0288, <i>The evolution of push–pull temperature regulation in Daisyworld</i>, Ruffini et al., in preparation. The theorem: G. Ruffini, <i>The Good Algorithmic Regulator Theorem</i>, Entropy 28, 1182 (2026), <a href="https://doi.org/10.3390/e28111182">doi:10.3390/e28111182</a>.</p>
+    <p>Everything on this page is computed in your browser from the run you are watching.</p>
+  </div>
+  <a href="https://bcom.one"><img src="bcom-logo.png" alt="BCOM, Barcelona Computational Foundation"></a>
+</div></footer>
+
+<script src="assets/daisy.js"></script>
+<script src="assets/plot.js"></script>
+<script>
+(function () {
+  "use strict";
+  var Z = Daisy, P = Plot, C = P.C;
+  var $ = function (id) { return document.getElementById(id); };
+  var SHOW = 16, TAPE = 24;
+  var TDIM = Z.temperature(Z.OPT, Z.LOW), TBRIGHT = Z.temperature(Z.OPT, Z.HIGH);
+  var s = null, running = false, speed = 1, frame = null, carry = 0;
+
+  /* Evolve a population through the gradual founding history; try the next seed if it dies. */
+  function evolve(seed) {
+    for (var k = 0; k < 40; k++) {
+      var p = new Z.Planet(seed + k), h = new Z.History(seed + k, "gradual"), alive = true;
+      for (var t = 0; t < h.length; t++) if (p.update(h.next().light) === null) { alive = false; break; }
+      if (alive) return { planet: p, seed: seed + k, skipped: k };
+    }
+    return null;
+  }
+
+  function reset() {
+    var seed = Math.max(1, Math.min(99999, parseInt($("seed").value, 10) || 1));
+    var word = Math.max(1, Math.min(99999, parseInt($("word").value, 10) || 1));
+    var e = evolve(seed);
+    $("seed").value = e.seed; $("word").value = word;
+    for (var t = 0; t < Z.BLOCK; t++) e.planet.update(Z.L0);            // ten updates at average light
+    s = {
+      planet: e.planet, seed: e.seed, skipped: e.skipped, word: new Z.Random(7919 * word + 1),
+      i: 0, bit: null, m: 0, inBand: 0, signOK: 0, fixedIn: 0, firstOK: 0, firstN: 0, decoded: null,
+      points: [], tape: [], dead: false
+    };
+    carry = 0;
+    setStatus(); draw();
+  }
+
+  function step() {
+    if (s.dead) return false;
+    if (s.i === 0) s.bit = s.word.uniform() < 0.5 ? 0 : 1;
+    var L = s.bit ? Z.HIGH : Z.LOW;
+    var T = s.planet.update(L);
+    if (T === null) { s.dead = true; return false; }
+    var A = s.planet.albedo, end = s.i === Z.BLOCK - 1;
+    s.points.push({ L: L, A: A, T: T, F: s.bit ? TBRIGHT : TDIM, bit: s.bit, i: s.i });
+    if (s.points.length > SHOW * Z.BLOCK) s.points.shift();
+    if (s.i === 0) {                         // the first-reading rule
+      var c = Z.tempClass(T);
+      if (s.decoded === null) s.decoded = s.bit;
+      else { s.decoded = c === 1 ? s.decoded : (c === 2 ? 1 : 0); s.firstN++; if (s.decoded === s.bit) s.firstOK++; }
+    }
+    if (end) {
+      var cls = Z.tempClass(T), sign = A > Z.OPT ? 1 : 0;
+      s.m++; if (cls === 1) s.inBand++; if (sign === s.bit) s.signOK++;
+      if (Z.tempClass(s.bit ? TBRIGHT : TDIM) === 1) s.fixedIn++;
+      s.tape.push({ bit: s.bit, fixed: s.bit ? 2 : 0, cls: cls, sign: sign });
+      if (s.tape.length > TAPE) s.tape.shift();
+    }
+    s.i = (s.i + 1) % Z.BLOCK;
+    return true;
+  }
+
+  function setStatus() {
+    var el = $("status");
+    if (s.dead) { el.className = "status dead"; setText(el, "No daisy could reproduce; the run has ended."); $("run").disabled = true; return; }
+    $("run").disabled = false;
+    if (el.className !== "status") el.className = "status";
+    var from = "Population evolved through the 46 gradual seasons from seed " + s.seed + (s.skipped ? " (earlier seeds did not survive them)" : "") + ", then ten updates at average light. ";
+    setText(el, from + (s.m ? "Interval " + (s.m + (s.i ? 1 : 0)) + (s.bit === null ? "" : ": light is " + (s.bit ? "bright (1.44), bit 1." : "dim (1.08), bit 0.")) : "Press Run to start the random light."));
+  }
+
+  function drawTrace() {
+    var g = P.setup($("trace"), 456), ctx = g.ctx, L = 76, R = 14, w = g.w - L - R, pts = s.points, n = pts.length, span = SHOW * Z.BLOCK;
+    var x = function (k) { return L + w * (k + (span - n) + 0.5) / span; };
+    var yB = 8, hB = 30, yA = 76, hA = 140, yT = 258, hT = 170;
+    // interval backgrounds and bits
+    for (var k = 0; k < n; k++) {
+      if (pts[k].i !== 0 && k !== 0) continue;
+      var k1 = k; while (k1 + 1 < n && pts[k1 + 1].i !== 0) k1++;
+      var x0 = x(k) - w / span / 2, x1 = x(k1) + w / span / 2;
+      ctx.fillStyle = pts[k].bit ? "#F6DFA0" : "#D9DEE6"; ctx.fillRect(x0, yB, x1 - x0, hB);
+      P.text(ctx, String(pts[k].bit), (x0 + x1) / 2, yB + 21, { align: "center", size: 17, weight: 500, color: C.navy });
+      P.vline(ctx, x0, yB, yB + hB, { color: C.line }); P.vline(ctx, x0, yA, yA + hA, { color: C.line }); P.vline(ctx, x0, yT, yT + hT, { color: C.line });
+    }
+    P.text(ctx, "light bit", L - 8, yB + 20, { align: "right", color: C.ink });
+    // albedo
+    var lo = 0.56, hi = 0.69;
+    for (k = 0; k < n; k++) { lo = Math.min(lo, pts[k].A - 0.01); hi = Math.max(hi, pts[k].A + 0.01); }
+    var ya = function (v) { return yA + hA * (1 - (v - lo) / (hi - lo)); };
+    P.hline(ctx, L, L + w, ya(Z.OPT), { color: C.navy, dash: [6, 4], width: 1.4 });
+    P.text(ctx, "gray", L - 8, ya(Z.OPT) + 4, { align: "right", color: C.navy, weight: 500 });
+    P.text(ctx, "lighter", L - 8, yA + 12, { align: "right" }); P.text(ctx, "darker", L - 8, yA + hA - 2, { align: "right" });
+    P.text(ctx, "planet albedo", L, yA - 9, { color: C.ink, weight: 500 });
+    if (n > 1) P.path(ctx, n, x, function (k) { return ya(pts[k].A); }, { color: C.navy, width: 2.4 });
+    // temperature
+    var tlo = 268, thi = 324, yt = function (v) { return yT + hT * (1 - (Math.max(tlo, Math.min(thi, v)) - tlo) / (thi - tlo)); };
+    ctx.fillStyle = C.pale; ctx.fillRect(L, yt(Z.TOPT + Z.BAND), w, yt(Z.TOPT - Z.BAND) - yt(Z.TOPT + Z.BAND));
+    P.hline(ctx, L, L + w, yt(Z.TOPT), { color: C.steel });
+    [284.3, 295.5, 305.5].forEach(function (v) { P.text(ctx, v + " K", L - 8, yt(v) + 4, { align: "right" }); });
+    P.text(ctx, "temperature at each update", L, yT - 9, { color: C.ink, weight: 500 });
+    if (n > 1) {
+      P.path(ctx, n, x, function (k) { return yt(pts[k].F); }, { color: C.rust, width: 2, dash: [7, 5] });
+      P.path(ctx, n, x, function (k) { return yt(pts[k].T); }, { color: C.teal, width: 3 });
+    }
+    for (k = 0; k < n; k++) if (pts[k].i === Z.BLOCK - 1) {
+      var ok = (pts[k].A > Z.OPT ? 1 : 0) === pts[k].bit, inb = Z.tempClass(pts[k].T) === 1;
+      ctx.beginPath(); ctx.arc(x(k), ya(pts[k].A), 5, 0, 6.3); ctx.fillStyle = ok ? C.navy : C.rust; ctx.fill(); ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5; ctx.stroke();
+      ctx.beginPath(); ctx.arc(x(k), yt(pts[k].T), 5, 0, 6.3); ctx.fillStyle = inb ? C.teal : C.rust; ctx.fill(); ctx.stroke();
+    }
+    P.text(ctx, "160 updates ago", L, g.h - 6); P.text(ctx, "now", L + w, g.h - 6, { align: "right" });
+  }
+
+  function drawTape() {
+    var rows = [
+      ["light word", function (c) { return [String(c.bit), c.bit ? "#F6DFA0" : "#D9DEE6", C.navy]; }],
+      ["fixed gray surface", function (c, short) { return [c.fixed === 2 ? (short ? "h" : "hot") : (short ? "c" : "cold"), c.fixed === 2 ? "#F3CDBD" : "#C9D8EC", c.fixed === 2 ? "#7A2A12" : "#173D6B"]; }],
+      ["living planet", function (c, short) { return [c.cls === 1 ? "in" : c.cls === 2 ? (short ? "h" : "hot") : (short ? "c" : "cold"), c.cls === 1 ? C.pale : "#F3CDBD", c.cls === 1 ? "#064A45" : "#7A2A12"]; }],
+      ["darker / lighter than gray", function (c) { return [String(c.sign), c.sign ? "#FFFFFF" : "#3A4050", c.sign ? C.navy : "#FFFFFF"]; }]
+    ];
+    var narrow = ($("tape").clientWidth || 800) < 640, g = P.setup($("tape"), narrow ? 216 : 190), ctx = g.ctx, L = narrow ? 8 : 214, R = 8, w = g.w - L - R, rh = narrow ? 44 : 38, cw = w / TAPE, n = s.tape.length;
+    rows.forEach(function (row, r) {
+      var y = 6 + r * (rh + 6);
+      if (narrow) P.text(ctx, row[0], L, y + 11, { color: C.ink, size: 11 }); else P.text(ctx, row[0], L - 10, y + rh / 2 + 4, { align: "right", color: C.ink, size: 13 });
+      var cy = narrow ? y + 15 : y, ch = narrow ? rh - 15 : rh;
+      for (var k = 0; k < TAPE; k++) {
+        var cx = L + k * cw, c = s.tape[k - (TAPE - n)];
+        ctx.strokeStyle = C.line; ctx.lineWidth = 1; ctx.strokeRect(cx + 0.5, cy + 0.5, cw - 1, ch - 1);
+        if (!c) continue;
+        var v = row[1](c, cw < 30);
+        ctx.fillStyle = v[1]; ctx.fillRect(cx + 1, cy + 1, cw - 2, ch - 2);
+        P.text(ctx, v[0], cx + cw / 2, cy + ch / 2 + 4, { align: "center", color: v[2], size: v[0].length > 2 ? 10.5 : v[0].length > 1 ? (cw < 20 ? 9.5 : 11.5) : 14, weight: 500 });
+      }
+    });
+  }
+
+  function draw() {
+    var of = function (k, m) { return k.toLocaleString("en-US") + "<small>of " + m.toLocaleString("en-US") + "</small>"; };
+    $("rM").textContent = s.m.toLocaleString("en-US");
+    $("rBand").innerHTML = of(s.inBand, s.m);
+    $("rSign").innerHTML = of(s.signOK, s.m);
+    $("rFix").innerHTML = of(s.fixedIn, s.m);
+    $("rFirst").innerHTML = of(s.firstOK, s.firstN);
+    drawTrace(); drawTape();
+  }
+
+  function tick() {
+    frame = null;
+    if (!running) return;
+    carry += speed;
+    while (carry >= 1) { carry -= 1; if (!step()) { running = false; break; } }
+    setStatus(); draw(); syncRun();
+    if (running) frame = requestAnimationFrame(tick);
+  }
+  /* Write text only when it changes. Safari drops a click if the node under the pointer at
+     mouse-down has been replaced by mouse-up, so a label rewritten at every frame cannot be pressed. */
+  function setText(el, text) { if (el.textContent !== text) el.textContent = text; }
+  function syncRun() { setText($("run"), running ? "Pause" : "Run"); }
+  function setRunning(on) { running = on && !s.dead; syncRun(); if (running && frame === null) frame = requestAnimationFrame(tick); }
+
+  $("run").addEventListener("click", function () { setRunning(!running); });
+  $("one").addEventListener("click", function () { setRunning(false); do { if (!step()) break; } while (s.i !== 0); setStatus(); draw(); });
+  $("restart").addEventListener("click", function () { var was = running; reset(); setRunning(was); });
+  $("seed").addEventListener("change", function () { setRunning(false); reset(); });
+  $("word").addEventListener("change", function () { setRunning(false); reset(); });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-speed]"), function (b) {
+    b.addEventListener("click", function () {
+      speed = parseFloat(b.getAttribute("data-speed"));
+      Array.prototype.forEach.call(document.querySelectorAll("[data-speed]"), function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+    });
+  });
+  window.addEventListener("resize", function () { if (s) draw(); });
+
+  // A hook for checks: ?intervals=40 runs that many intervals before the first frame.
+  var q = new URLSearchParams(location.search);
+  if (q.get("seed")) $("seed").value = q.get("seed");
+  if (q.get("word")) $("word").value = q.get("word");
+  reset();
+  var pre = parseInt(q.get("intervals") || "0", 10) * Z.BLOCK + parseInt(q.get("extra") || "0", 10);
+  for (var i = 0; i < pre; i++) if (!step()) break;
+  setStatus(); draw();
+  if (!pre && !P.reducedMotion()) setRunning(true);
+})();
+</script>
+</body>
+</html>
