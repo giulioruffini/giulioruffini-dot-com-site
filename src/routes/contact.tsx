@@ -1,8 +1,10 @@
 import { createFileRoute } from '@tanstack/react-router'
+import { pageHead } from '@/lib/seo'
 import { useState } from 'react'
 import { Mail, Send, CheckCircle } from 'lucide-react'
 
 export const Route = createFileRoute('/contact')({
+  head: () => pageHead({ title: 'Contact', description: 'How to reach Giulio Ruffini.', path: '/contact/' }),
   component: Contact,
 })
 

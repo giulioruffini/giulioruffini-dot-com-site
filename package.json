@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev --port 5173",
-    "build": "vite build && node scripts/add-goatcounter.mjs"
+    "build": "vite build && node scripts/add-goatcounter.mjs && node scripts/add-site-links.mjs && node scripts/write-sitemap.mjs"
   },
   "dependencies": {
     "@radix-ui/react-checkbox": "1.3.3",

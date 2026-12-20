@@ -2,7 +2,7 @@
 title: "Kolmogorov Theory"
 label: "Algorithmic Neuroscience"
 subtitle: "Papers on Kolmogorov Theory — an algorithmic-information account of cognition and consciousness — with abstract summaries."
-image: "/all-agents-welcome.jpg"
+image: "/all-agents-welcome.webp"
 imageCaption: "All agents welcome — robots, slime molds, E. coli, ants, and us. Agency all the way down. (Inspiration from Larson.)"
 ---
 

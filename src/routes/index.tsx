@@ -1,9 +1,11 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
+import { pageHead } from '@/lib/seo'
 import { allBlogs } from 'content-collections'
 import { ArrowRight, ExternalLink } from 'lucide-react'
 import { Starfield } from '@/components/Starfield'
 
 export const Route = createFileRoute('/')({
+  head: () => pageHead({ description: 'Theoretical physicist and computational neuroscientist studying cognition and consciousness through algorithmic information theory — Kolmogorov Theory.', path: '/' }),
   component: Home,
 })
 
@@ -292,7 +294,9 @@ function Home() {
                   style={{ isolation: 'isolate', border: '1px solid rgba(68,115,251,0.25)' }}
                 >
                   <img
-                    src="/kt-brain-broccoli.jpg"
+                    src="/kt-brain-broccoli.webp"
+                    width={960}
+                    height={1006}
                     alt="Two hands holding a brain and a Romanesco broccoli against a blackboard of Kolmogorov Theory equations"
                     className="block w-full"
                     style={{ filter: 'grayscale(1) contrast(1.05) brightness(0.95)' }}

@@ -1,7 +1,9 @@
 import { createFileRoute } from '@tanstack/react-router'
+import { pageHead } from '@/lib/seo'
 import { allPoems } from 'content-collections'
 
 export const Route = createFileRoute('/art')({
+  head: () => pageHead({ title: 'Poems', description: 'Poems by Giulio Ruffini: verses on agents and minds, models and machines, love and being one.', path: '/art/' }),
   component: Art,
 })
 

@@ -1,8 +1,10 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
+import { pageHead } from '@/lib/seo'
 import { allBlogs } from 'content-collections'
 import { Calendar, ArrowRight, ArrowUpRight } from 'lucide-react'
 
 export const Route = createFileRoute('/blog/')({
+  head: () => pageHead({ title: 'Writing', description: 'Essays and notes by Giulio Ruffini on Kolmogorov Theory, algorithmic agents, consciousness, brain models and mathematics.', path: '/blog/' }),
   component: BlogIndex,
 })
 

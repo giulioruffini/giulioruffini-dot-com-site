@@ -1,9 +1,11 @@
 import { marked } from 'marked'
+import { pageHead } from '@/lib/seo'
 import { createFileRoute } from '@tanstack/react-router'
 import { allJobs, allEducations } from 'content-collections'
 import { Separator } from '@/components/ui/separator'
 
 export const Route = createFileRoute('/resume')({
+  head: () => pageHead({ title: 'Curriculum Vitae', description: 'Positions, education and research of Giulio Ruffini, theoretical physicist and computational neuroscientist.', path: '/resume/' }),
   component: Resume,
 })
 
@@ -48,7 +50,9 @@ function Resume() {
               </div>
             </div>
             <img
-              src="/giulio.jpg"
+              src="/giulio.webp"
+              width={480}
+              height={459}
               alt="Giulio Ruffini"
               className="w-36 h-44 object-cover shrink-0"
               style={{ filter: 'grayscale(20%)', border: '1px solid rgba(68,115,251,0.2)' }}

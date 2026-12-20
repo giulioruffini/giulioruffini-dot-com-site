@@ -46,6 +46,8 @@ export function ReferencePage({ slug }: { slug: string }) {
               <img
                 src={page.image}
                 alt={page.imageCaption || page.title}
+                loading="lazy"
+                decoding="async"
                 className="block w-full"
                 style={{ filter: 'grayscale(1) brightness(0.9) contrast(1.02)' }}
               />
