@@ -42,12 +42,12 @@ export function ReferencePage({ slug }: { slug: string }) {
         {page.image && (
           <figure className="mt-16">
             <div className="overflow-hidden" style={{ border: '1px solid rgba(68,115,251,0.25)' }}>
-              {/* Black and white, inverted to a black ground; for a white ground drop invert(1). */}
+              {/* Black and white on a white ground, dimmed a little so that it does not glare on the dark page. */}
               <img
                 src={page.image}
                 alt={page.imageCaption || page.title}
                 className="block w-full"
-                style={{ filter: 'grayscale(1) invert(1) contrast(1.05)' }}
+                style={{ filter: 'grayscale(1) brightness(0.9) contrast(1.02)' }}
               />
             </div>
             {page.imageCaption && (
