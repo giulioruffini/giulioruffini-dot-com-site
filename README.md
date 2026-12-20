@@ -14,7 +14,7 @@ Personal website of Giulio Ruffini: Kolmogorov Theory, computational neuroscienc
 ```bash
 npm install
 npm run dev      # http://localhost:5173, also reachable on the LAN as k.local:5173
-npm run build    # static site in dist/client/, with the visit counter added
+npm run build    # static site in dist/client/, with the visit counter, the links of the standalone pages and the sitemap added
 ```
 
 ## Content
@@ -35,6 +35,14 @@ This repository is the only source of the public site. Until 2026-11-26 the essa
 ## Interactive essays
 
 [The Beat Between Two Currents](public/blogs/the-beat-between-two-currents-blog.html) is the standalone edition of BCOM Blog WP0289. Its figures, data and audio controls are embedded in the page. Audio starts on request. The print and script-free editions use fixed examples. Rebuild the page from the WP0289 source and copy the HTML, listing and sharing image together. The site build adds the visit counter.
+
+## Titles, sharing, search and fonts
+
+- **Page titles.** Each route sets its title, description and canonical address with `pageHead` in `src/lib/seo.ts`; the root route (`src/routes/__root.tsx`) holds the defaults and the share image. Until 2026-12-20 every page carried the home page's title and description.
+- **Standalone pages.** `scripts/add-site-links.mjs` runs after `vite build` on the essays, the Math Corner notes and the Daisyworld demo. To each page that lacks them it adds a line of links to the home page, Kolmogorov Theory and Writing at its foot, and a description, a canonical address and the tags for link previews in its head (the description comes from the page's entry in `content/blog/`). The sources in `public/` are not changed, and what the script adds sits between the comments `<!-- site-links -->` and `<!-- /site-links -->`, so a copy made from the live page can drop it.
+- **Sitemap.** `scripts/write-sitemap.mjs` lists every built page in `sitemap.xml`; `public/robots.txt` points to it.
+- **Fonts.** Cormorant Garamond (titles) and DM Sans (text) are served from `public/fonts/` under the SIL Open Font License, whose texts sit beside the files. They are declared at the top of `src/styles.css`, and the root route preloads the two files every page needs. Do not load fonts with an `@import url(...)` placed after the Tailwind import: the build drops such a line without failing, which is why the site showed Georgia and the system font from June until 2026-12-20.
+- **Images.** The home image, the cartoon on `/kt` and the CV portrait are WebP files sized for their slots; the JPG originals stay in `public/` as sources.
 
 ## Weekly update
 

@@ -1,94 +1,32 @@
 # AGENTS.md
 
-Personal website for Giulio Ruffini, built with TanStack Start and deployed on Netlify.
+Personal website of Giulio Ruffini, live at <https://www.giulioruffini.com>. Read `README.md` and `current_state.md` before changing anything: they are kept current, and this file lists only what an agent must know first.
 
-## Tech Stack
+## What the site is
 
-| Layer | Technology |
-|-------|------------|
-| Framework | TanStack Start (SSR) |
-| Frontend | React 19, TanStack Router v1 |
-| Build | Vite 7 |
-| Styling | Tailwind CSS 4 + custom CSS variables |
-| Content | @content-collections (type-safe markdown) |
-| Forms | Netlify Forms |
-| Language | TypeScript 5 (strict) |
-| Deployment | Netlify |
+- TanStack Start and TanStack Router, React 19, Tailwind CSS 4, Vite 7. Every route is prerendered: `npm run build` writes a complete static site to `dist/client/`.
+- GitHub Pages serves it. Every push to `main` builds and deploys (`.github/workflows/deploy.yml`), so a push is a publication.
+- The repository is public. Never write an email address or other private detail into it.
 
-## Directory Structure
+## Where things are
 
-```
-├── content/
-│   ├── blog/         # Blog post markdown files
-│   ├── education/    # Education entries
-│   ├── jobs/         # Work experience entries
-│   └── projects/     # Project cards
-├── public/
-│   ├── contact.html  # Hidden form for Netlify Forms discovery
-│   ├── headshot-on-white.jpg
-│   └── favicon.ico
-├── src/
-│   ├── components/ui/ # Radix UI primitives (Badge, Card, etc.)
-│   ├── routes/
-│   │   ├── __root.tsx     # Root layout: nav, footer, grain overlay
-│   │   ├── index.tsx      # Hero landing page
-│   │   ├── blog/
-│   │   │   ├── index.tsx  # Blog listing at /blog
-│   │   │   └── $slug.tsx  # Blog post detail at /blog/$slug
-│   │   ├── resume.tsx     # CV/resume page
-│   │   ├── projects.tsx   # Projects grid
-│   │   └── contact.tsx    # Contact form (Netlify Forms)
-│   └── styles.css         # Global styles, CSS variables, animations
-├── content-collections.ts # Zod schemas for all content types
-└── vite.config.ts
-```
+| Path | Holds |
+|------|-------|
+| `src/routes/` | The pages: `/` (home, with the News list), `/kt`, `/neuroscience`, `/stimulation`, `/blog` (Writing), `/art`, `/resume`, `/contact` |
+| `content/pages/` | The three reference pages (publication lists with summaries), rendered by `src/components/ReferencePage.tsx` |
+| `content/blog/` | One entry per essay; `externalUrl` points at its standalone page |
+| `public/blogs/`, `public/math/`, `public/gaia/` | Standalone pages served as they are: the essays, the Math Corner notes, the Daisyworld demo |
+| `public/fonts/` | Cormorant Garamond and DM Sans, declared at the top of `src/styles.css` |
+| `src/lib/seo.ts` | Title, description and canonical address of each page |
+| `scripts/` | The steps that run after `vite build` (visit counter, links and share tags of the standalone pages, sitemap) and the checker of the weekly update |
+| `site-update/` | Procedure, state and log of the weekly update of the publication lists |
 
-## Design System
+## Rules
 
-The site uses a dark theme defined as CSS custom properties in `src/styles.css`:
-
-- `--ink` / `--ink-soft` / `--ink-muted` — dark background layers
-- `--paper` — primary text color (warm off-white)
-- `--champagne` / `--champagne-light` / `--champagne-muted` — gold accent family
-- `--smoke` / `--ash` — secondary text colors
-- `font-display` class — Cormorant Garamond (serif)
-- Body font — DM Sans (sans-serif)
-
-Utility classes defined in `styles.css`:
-- `.grain` — animated film grain overlay (applied to `<body>`)
-- `.mesh-bg` — subtle radial gradient background
-- `.section-label` — small uppercase tracking label in champagne color
-- `.nav-link` — navigation link with animated underline
-- `.card-lift` — hover lift effect for project cards
-- `.gold-line` — champagne gradient horizontal rule
-- `.animate-fade-up`, `.animate-fade-in` — CSS keyframe animations
-
-## Content Collections Schemas
-
-All content is in `content/` as markdown with YAML frontmatter:
-
-**Blog** (`content/blog/*.md`): `title`, `date`, `summary`, `tags[]`, `author`, body
-**Jobs** (`content/jobs/*.md`): `jobTitle`, `company`, `location`, `startDate`, `endDate?`, `summary`, `tags[]`, body
-**Education** (`content/education/*.md`): `school`, `summary`, `startDate`, `endDate?`, `tags[]`, body
-**Projects** (`content/projects/*.md`): `title`, `description`, `tags[]`, `github?`, `liveUrl?`, body
-
-All `startDate`/`endDate` must be strings (e.g., `"2012"` or `"2021-06-01"`).
-
-## Conventions
-
-- Components: PascalCase, colocated with routes when specific to one page
-- Use `@/` import alias for `src/`
-- Inline style props are used alongside Tailwind when CSS variable values are needed
-- No AI slop: avoid generic placeholder names, round numbers, or Inter/Roboto fonts
-- Contact form posts to `/contact.html` (the static Netlify Forms discovery page), not a backend route
-
-## Routes
-
-| Path | Description |
-|------|-------------|
-| `/` | Hero landing page with stats, about strip, recent posts |
-| `/resume` | Full CV with jobs and education |
-| `/projects` | Project grid |
-| `/blog` | Blog post listing |
-| `/blog/$slug` | Individual blog post |
-| `/contact` | Contact form (Netlify Forms) |
+- Run `git pull` first: a weekly cloud job commits to `main` (`site-update/README.md`).
+- Run `npm run build` before every push. The build must pass; check the result in `dist/client/`.
+- Do not change the design, the palette or the fonts unless Giulio asks. Colors are CSS variables in `src/styles.css`; some names are historical (`--champagne` is the ultramarine accent).
+- Do not edit the pages in `public/blogs/`, `public/math/` or `public/gaia/` to add site navigation, counters or share tags. The build adds them to the built copies and leaves the sources as their authors wrote them.
+- Link a standalone page by its file name (`/math/index.html`, `/gaia/index.html`), not by its folder: the prerender step fails on folder addresses.
+- Write in American English, in plain declarative prose without evaluative words.
+- Keep `todo.md` current: open items first, one line each.
