@@ -18,6 +18,14 @@ const config = defineConfig({
         enabled: true,
         crawlLinks: true,
         autoSubfolderIndex: true,
+        // The crawler follows every link of a page and writes what it fetches as text, which
+        // damages a binary file (a PDF that a page links to). Keep it to pages: an address
+        // with an extension other than .html is served from Vite's own copy of public/.
+        // scripts/check-public-files.mjs fails the build if a file of public/ was altered.
+        filter: ({ path }) => {
+          const name = path.split(/[?#]/)[0].split('/').pop() ?? ''
+          return !name.includes('.') || /\.html?$/i.test(name)
+        },
       },
     }),
     viteReact(),

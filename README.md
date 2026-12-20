@@ -14,7 +14,7 @@ Personal website of Giulio Ruffini: Kolmogorov Theory, computational neuroscienc
 ```bash
 npm install
 npm run dev      # http://localhost:5173, also reachable on the LAN as k.local:5173
-npm run build    # static site in dist/client/, with the visit counter, the links of the standalone pages and the sitemap added
+npm run build    # static site in dist/client/, with the visit counter, the links of the standalone pages and the sitemap added, and the files of public/ checked
 ```
 
 ## Content
@@ -25,6 +25,7 @@ npm run build    # static site in dist/client/, with the visit counter, the link
 | `content/blog/` | Writing. Each entry links to its standalone HTML page in `public/blogs/` or to an external post |
 | `public/blogs/`, `public/math/` | The standalone essay pages and the Math Corner notes, served as they are |
 | `public/gaia/` | The Daisyworld demo linked from the Kolmogorov Theory page: six standalone pages, the interactive companion to BCOM WP0288. It is a copy of `docs/` in the WP0202 working folder, where the pages are edited; refresh it with `rsync -a --delete --exclude netlify.toml --exclude README.md <WP0202>/docs/ public/gaia/` |
+| `public/Giulio_Ruffini_CV.pdf` | The short CV offered on the CV page: the web variant of the biosketch in the private `cvs` repository (`make web` in `biosketch/`), which prints no email address |
 | `content/poems/` | Art section, curated through `poems-to-publish.csv` |
 | `content/jobs/`, `content/education/` | CV entries |
 | `src/routes/index.tsx` | Homepage, including the News list |
@@ -41,6 +42,7 @@ This repository is the only source of the public site. Until 2026-11-26 the essa
 - **Page titles.** Each route sets its title, description and canonical address with `pageHead` in `src/lib/seo.ts`; the root route (`src/routes/__root.tsx`) holds the defaults and the share image. Until 2026-12-20 every page carried the home page's title and description.
 - **Standalone pages.** `scripts/add-site-links.mjs` runs after `vite build` on the essays, the Math Corner notes and the Daisyworld demo. To each page that lacks them it adds a line of links to the home page, Kolmogorov Theory and Writing at its foot, and a description, a canonical address and the tags for link previews in its head (the description comes from the page's entry in `content/blog/`). The sources in `public/` are not changed, and what the script adds sits between the comments `<!-- site-links -->` and `<!-- /site-links -->`, so a copy made from the live page can drop it.
 - **Sitemap.** `scripts/write-sitemap.mjs` lists every built page in `sitemap.xml`; `public/robots.txt` points to it.
+- **Files of `public/`.** The prerender step follows the links of each page and writes what it fetches as text, which damages a binary file (on December 20, 2026 it rewrote the CV PDF that the CV page links to). The `filter` in `vite.config.ts` keeps it to pages, and `scripts/check-public-files.mjs` ends the build with an error if a file of `public/` other than an HTML page differs from its copy in `dist/client/`.
 - **Fonts.** Cormorant Garamond (titles) and DM Sans (text) are served from `public/fonts/` under the SIL Open Font License, whose texts sit beside the files. They are declared at the top of `src/styles.css`, and the root route preloads the two files every page needs. Do not load fonts with an `@import url(...)` placed after the Tailwind import: the build drops such a line without failing, which is why the site showed Georgia and the system font from June until 2026-12-20.
 - **Images.** The home image, the cartoon on `/kt` and the CV portrait are WebP files sized for their slots; the JPG originals stay in `public/` as sources.
 

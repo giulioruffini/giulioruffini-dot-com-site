@@ -3,6 +3,7 @@ import { pageHead } from '@/lib/seo'
 import { createFileRoute } from '@tanstack/react-router'
 import { allJobs, allEducations } from 'content-collections'
 import { Separator } from '@/components/ui/separator'
+import { Download } from 'lucide-react'
 
 export const Route = createFileRoute('/resume')({
   head: () => pageHead({ title: 'Curriculum Vitae', description: 'Positions, education and research of Giulio Ruffini, theoretical physicist and computational neuroscientist.', path: '/resume/' }),
@@ -25,6 +26,14 @@ function Resume() {
             <span style={{ fontStyle: 'italic', color: 'var(--champagne)' }}>Ruffini</span>
           </h1>
           <div className="gold-line w-20 mt-6" />
+          {/* The file is the web variant of the biosketch (README, "Content"): it prints no email address. */}
+          <a
+            href="/Giulio_Ruffini_CV.pdf"
+            className="inline-flex items-center gap-2 text-sm nav-link mt-8"
+            style={{ color: 'var(--champagne)' }}
+          >
+            Short CV (PDF) <Download size={14} />
+          </a>
         </div>
 
         {/* Bio card */}
