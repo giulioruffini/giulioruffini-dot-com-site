@@ -1,6 +1,5 @@
 # TODO — giulioruffini.com
 
-- [ ] Giulio: give the Claude GitHub App access to giulioruffini-dot-com-site (github.com/apps/claude/installations/select_target; GitHub first asks him to confirm access with his password or passkey, so the step cannot be scripted), so that the weekly job can push; then run the task once and check that the JAMA ADHD trial and WP0184 v0.5.2 go live
 - [ ] generate /kt, /neuroscience and All Publications from one publication list (the three pages hold 406 entries for 299 distinct titles; 107 entries repeat a title already listed), with search and a filter by year and topic; Giulio said go on December 20; start from a plan and adapt site-update/README.md and the checker to the new file
 - [ ] with the list: repair the 28 entries of All Publications whose link is empty (9 are fragments of reference lists or stray words, at lines 191, 650, 847, 851, 891, 895, 897, 899 and 901 of content/pages/stimulation.md, which Giulio's go of December 20 lets me remove; link the other 19 or print them without a link), give the entries of its Unknown section their year, and correct the 2004 section of /neuroscience, which repeats two papers listed under 2023
 - [ ] check in Safari whether page text stays legible through the menu bar while scrolling (it does in the WebKit test, where the bar's blur is not drawn); if so give the bar a solid ground
@@ -11,6 +10,7 @@
 - [ ] ask Ricard Solé where the cognitive-virus paper is under review; update its entries when it is published
 - [ ] publish the essay "The Second Promotion" (WP0283, internal draft of December 8) once Giulio releases it, with its related-essay links
 - [ ] optional: transfer the domain registration away from Netlify (support ticket for the authorization code; re-enter the same DNS records at the new registrar)
+- [x] December 21: weekly update: the JAMA Network Open ADHD tDCS trial added to All Publications and News; WP0184 updated to version 0.5.2 on /neuroscience, All Publications and News (site-update/log.md)
 - [x] December 20: algodaisyworld.netlify.app forwards every address to the same page under www.giulioruffini.com/gaia/ (Netlify deploy 6b2802071bfdb66178444bce, on Giulio's word; rules in site-forward/ of the WP0202 repository)
 - [x] December 20: the CV page offers a short CV for download (public/Giulio_Ruffini_CV.pdf, the web variant of the full biosketch, without the email address; Giulio chose the full one)
 - [x] December 20: the Daisyworld demo is published at /gaia/ (a copy of WP0202 docs/, checked file by file against the source and pressed in WebKit) and linked from the top of /kt and from News; /kt opens with the reading path Giulio chose

@@ -361,8 +361,8 @@
    "preprint_url": "https://zenodo.org/records/25297571",
    "publication_url": null,
    "title": "Generation and transmission of infraslow fluctuations shape BOLD connectivity in whole-brain models",
-   "version": "v0.5.1",
-   "version_doi": null
+   "version": "v0.5.2",
+   "version_doi": "10.5281/zenodo.25297571"
   },
   "WP0185": {
    "category": "working_paper",
@@ -796,6 +796,7 @@
  },
  "dois": [
   "10.1001/jamanetworkopen.2024.60477",
+  "10.1001/jamanetworkopen.2026.46972",
   "10.1002/ana.25822",
   "10.1002/ana.26156",
   "10.1002/aur.70084",
@@ -1003,5 +1004,5 @@
   "10.64898/2026.11.24.768895",
   "10.64898/2026.12.02.770783"
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-21"
 }

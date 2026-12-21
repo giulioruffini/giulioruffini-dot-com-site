@@ -2,6 +2,14 @@
 
 Newest run first. Each entry gives the date, what was added or changed, what was excluded and why, and what is pending.
 
+## 2026-12-21 (scheduled run)
+
+Added the [JAMA Network Open trial of home-based tDCS in children and adolescents with ADHD](https://doi.org/10.1001/jamanetworkopen.2026.46972) (9, e2646972, December 2026) to All Publications on /stimulation, with a summary from the PubMed abstract, and to News. Updated WP0184 to [version 0.5.2](https://doi.org/10.5281/zenodo.25297571) on /neuroscience, in All Publications and in News; the title is unchanged, and the summary still matches the current abstract.
+
+Sources: Calliope (61 public records with Ruffini among the authors), the Paper Fox tracker, PubMed in place of OpenAlex (3 records entered since October 22; the two Entropy papers are already listed), and the bioRxiv tool for the 11 listed preprints (api.openalex.org and api.biorxiv.org are blocked from the cloud environment). None of the preprints has a new journal version. The medRxiv depression trial (2025.02.12.25322157) reports its Molecular Psychiatry version, which All Publications already lists under 2026; the 2025 section still also lists the preprint as a separate entry, left for the publication-list cleanup in todo.md.
+
+Excluded: nothing new. Pending: nothing new.
+
 ## 2026-12-18 (local publication)
 
 The [December preprint of WP0185](https://doi.org/10.5281/zenodo.25395408) includes the supplement. News and the two research lists now show version 0.14.0 with seven authors. The concept DOI resolves to this version. The [interactive essay](https://www.giulioruffini.com/blogs/the-beat-between-two-currents-blog.html) links to the specific version and its [own print edition](https://doi.org/10.5281/zenodo.25395029). These updates affect only WP0185 and WP0289.
