@@ -12,6 +12,12 @@ export const Route = createFileRoute('/')({
 const news = [
   {
     date: 'December 2026',
+    title: 'Daisyworld simulator: evolve your own Gaia in the browser, with health, death and bare ground',
+    href: '/gaia/simulator.html',
+    links: [],
+  },
+  {
+    date: 'December 2026',
     title: 'Home-based transcranial direct current stimulation in children and adolescents with ADHD: a randomized sham-controlled clinical trial, published in JAMA Network Open 9, e2646972',
     href: 'https://doi.org/10.1001/jamanetworkopen.2026.46972',
     links: [],

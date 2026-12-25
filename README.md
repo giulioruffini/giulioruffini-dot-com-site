@@ -24,7 +24,7 @@ npm run build    # static site in dist/client/, with the visit counter, the link
 | `content/pages/{kt,neuroscience,stimulation}.md` | Reference pages (originally `kt.md`, `lanmm.md`, `tES.md` of `giulioruffini.github.io`) |
 | `content/blog/` | Writing. Each entry links to its standalone HTML page in `public/blogs/` or to an external post |
 | `public/blogs/`, `public/math/` | The standalone essay pages and the Math Corner notes, served as they are |
-| `public/gaia/` | The Daisyworld demo linked from the Kolmogorov Theory page: six standalone pages, the interactive companion to BCOM WP0288. It is a copy of `docs/` in the WP0202 working folder, where the pages are edited; refresh it with `rsync -a --delete --exclude netlify.toml --exclude README.md <WP0202>/docs/ public/gaia/` |
+| `public/gaia/` | The Daisyworld demo linked from the Kolmogorov Theory page: seven standalone pages, the interactive companion to BCOM WP0288. It is a copy of `docs/` in the WP0202 working folder, where the pages are edited; refresh it with `rsync -a --delete --exclude netlify.toml --exclude README.md <WP0202>/docs/ public/gaia/` |
 | `public/Giulio_Ruffini_CV.pdf` | The short CV offered on the CV page: the web variant of the biosketch in the private `cvs` repository (`make web` in `biosketch/`), which prints no email address |
 | `content/poems/` | Art section, curated through `poems-to-publish.csv` |
 | `content/jobs/`, `content/education/` | CV entries |
