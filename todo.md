@@ -10,6 +10,7 @@
 - [ ] ask Ricard Solé where the cognitive-virus paper is under review; update its entries when it is published
 - [ ] publish the essay "The Second Promotion" (WP0283, internal draft of December 8) once Giulio releases it, with its related-essay links
 - [ ] optional: transfer the domain registration away from Netlify (support ticket for the authorization code; re-enter the same DNS records at the new registrar)
+- [x] December 26. Add [the Alice and Bob game](public/gaia/alice-and-bob.html) to Daisyworld and link it from News and Kolmogorov Theory.
 - [x] December 21: weekly update: the JAMA Network Open ADHD tDCS trial added to All Publications and News; WP0184 updated to version 0.5.2 on /neuroscience, All Publications and News (site-update/log.md)
 - [x] December 20: algodaisyworld.netlify.app forwards every address to the same page under www.giulioruffini.com/gaia/ (Netlify deploy 6b2802071bfdb66178444bce, on Giulio's word; rules in site-forward/ of the WP0202 repository)
 - [x] December 20: the CV page offers a short CV for download (public/Giulio_Ruffini_CV.pdf, the web variant of the full biosketch, without the email address; Giulio chose the full one)

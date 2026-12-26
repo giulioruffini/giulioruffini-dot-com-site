@@ -29,6 +29,8 @@ a{color:var(--link)}a:hover{color:var(--navy)}
 .nav a{font-family:var(--mono);font-size:14px;letter-spacing:.06em;color:var(--navy);text-decoration:none;padding:11px 12px;border-radius:4px;min-height:44px;display:inline-flex;align-items:center}
 .nav a:hover{background:#E6DFD1}
 .nav a[aria-current="page"]{background:var(--navy);color:#fff}
+@media(min-width:1000px){.top .wrap{gap:10px}.top .nav a{padding-inline:9px}}
+@media(min-width:821px) and (max-width:999px){.top .nav a{font-size:13px;padding-inline:9px}.top .wrap{gap:4px}}
 
 /* headings and text */
 h1{font-family:var(--display);font-weight:700;font-size:clamp(46px,8vw,92px);line-height:.98;letter-spacing:-.5px;color:var(--navy);margin:34px 0 10px}

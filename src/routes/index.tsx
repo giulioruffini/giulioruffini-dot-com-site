@@ -12,6 +12,12 @@ export const Route = createFileRoute('/')({
 const news = [
   {
     date: 'December 2026',
+    title: 'The Alice and Bob game, a companion to Daisyworld. Two players share a room and test what they retain from past weather.',
+    href: '/gaia/alice-and-bob.html',
+    links: [],
+  },
+  {
+    date: 'December 2026',
     title: 'Daisyworld simulator: evolve your own Gaia in the browser, with health, death and bare ground',
     href: '/gaia/simulator.html',
     links: [],

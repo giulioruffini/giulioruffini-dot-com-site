@@ -1,6 +1,6 @@
 # Current State — giulioruffini.com
 
-_Last updated: 2026-12-20_
+_Last updated: 2026-12-26_
 
 Personal website for Giulio Ruffini. Rebuilt from a Netlify-generated TanStack Start
 scaffold into a static, content-driven site with the "K&AI" color theme.
@@ -39,7 +39,7 @@ scaffold into a static, content-driven site with the "K&AI" color theme.
 - **Blog:** entries are content-collection records whose `externalUrl` points at the standalone
   page in `public/blogs/` or at an external post (BCOM, Neuroelectrics, Substack).
 - **Weekly update:** a cloud scheduled task (Mondays 08:07 Madrid) adds new papers from Calliope, Paper Fox, OpenAlex and bioRxiv and publishes them; procedure in `site-update/README.md`, merged by `.github/workflows/site-update-merge.yml` (set up 2026-12-18).
-- **Daisyworld demo:** `public/gaia/`, seven standalone pages linked from `/kt` and News since 2026-12-20; a copy of `docs/` in the WP0202 working folder (README.md gives the command that refreshes it).
+- **Daisyworld demo:** `public/gaia/`, eight standalone pages linked from `/kt` and News, including the Alice and Bob room game and its matched memory experiment; a copy of `docs/` in the WP0202 working folder (README.md gives the command that refreshes it).
 - **Titles, link previews, sitemap, fonts:** each route sets its own title and description (`src/lib/seo.ts`); the standalone pages get links back to the site and preview tags at build time (`scripts/add-site-links.mjs`); `sitemap.xml` and `robots.txt` exist; Cormorant Garamond and DM Sans are served from `public/fonts/` (all since 2026-12-20; README.md, section "Titles, sharing, search and fonts").
 - **Poems:** 37 published, curated through `poems-to-publish.csv`.
 - **Social preview:** `public/og.jpg` (1200×630) with Open Graph and Twitter meta in `__root.tsx`.
