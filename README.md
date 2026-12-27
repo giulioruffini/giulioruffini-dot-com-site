@@ -35,7 +35,7 @@ This repository is the only source of the public site. Until 2026-11-26 the essa
 
 ## The Alice and Bob game
 
-The [room game](public/gaia/alice-and-bob.html) uses the Gaia fonts and shared stylesheet, with the simulator engine in the HTML and the interactive plots and experiment in `public/gaia/assets/room-*`. Edit the pages in WP0202 first and refresh the copies here. The standalone game and its memory experiment work without a server. The site build supplies canonical addresses, navigation back to the main site, and analytics.
+The [room game](public/gaia/alice-and-bob.html) uses the Gaia fonts and shared stylesheet, with the simulator engine in the HTML and the interactive plots and experiment in `public/gaia/assets/room-*`. The simulator page carries the same game and an evolution game as tabs, with a Read me. Edit the pages in WP0202 first and refresh the copies here. The standalone game and its memory experiment work without a server. The site build supplies canonical addresses, navigation back to the main site, and analytics.
 
 ## Interactive essays
 
