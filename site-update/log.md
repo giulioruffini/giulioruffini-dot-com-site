@@ -2,6 +2,16 @@
 
 Newest run first. Each entry gives the date, what was added or changed, what was excluded and why, and what is pending.
 
+## 2026-12-28 (scheduled run)
+
+Retitled WP0218 on /kt and in News: version 0.5.0 (December 24, [version DOI](https://doi.org/10.5281/zenodo.25609878)) is titled "Stable Patterns under Information Exchange: The Algorithmic Persistence Balance" (formerly "What Flows When Information Is Conserved?"). The /kt entry keeps the [concept DOI](https://doi.org/10.5281/zenodo.21976830), states the version and the former title, and has a summary rewritten from the new abstract, which now centers on the proof of the Algorithmic Persistence Balance. A December News item announces the new title; the August News item and its link label name the new title.
+
+WP0006 (Compositional Symmetry as Compression) has version 1.0.0 in Calliope with its PMLR 282 venue; /kt already lists the PMLR paper and its Zenodo concept DOI and states no version, so nothing changed. The paper is not in All Publications on /stimulation; whether a workshop proceedings paper with an arXiv preprint belongs there is left for Giulio.
+
+Sources: Calliope (61 public records with Ruffini among the authors), the Paper Fox tracker (no new rows), PubMed in place of OpenAlex (2 records entered since October 29, both already listed: JAMA Network Open ADHD trial and the Entropy regulator paper), and the bioRxiv tool for the 11 listed preprints (api.openalex.org and api.biorxiv.org are blocked from the cloud environment). None of the preprints has a new journal version; the medRxiv depression trial reports its Molecular Psychiatry version, already listed.
+
+Excluded: nothing. Pending: the question on WP0006 in All Publications.
+
 ## 2026-12-21 (scheduled run)
 
 Added the [JAMA Network Open trial of home-based tDCS in children and adolescents with ADHD](https://doi.org/10.1001/jamanetworkopen.2026.46972) (9, e2646972, December 2026) to All Publications on /stimulation, with a summary from the PubMed abstract, and to News. Updated WP0184 to [version 0.5.2](https://doi.org/10.5281/zenodo.25297571) on /neuroscience, in All Publications and in News; the title is unchanged, and the summary still matches the current abstract.

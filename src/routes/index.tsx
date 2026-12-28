@@ -12,6 +12,12 @@ export const Route = createFileRoute('/')({
 const news = [
   {
     date: 'December 2026',
+    title: 'New title and version 0.5.0 of a KT preprint: Stable Patterns under Information Exchange: The Algorithmic Persistence Balance (first titled What Flows When Information Is Conserved?)',
+    href: 'https://doi.org/10.5281/zenodo.21976830',
+    links: [],
+  },
+  {
+    date: 'December 2026',
     title: 'The Alice and Bob game, a companion to Daisyworld. Two players share a room and test what they retain from past weather.',
     href: '/gaia/alice-and-bob.html',
     links: [],
@@ -133,11 +139,11 @@ const news = [
   },
   {
     date: 'August 2026',
-    title: 'Two KT preprints: Pattern, Persist! (review article) and What Flows When Information Is Conserved?',
+    title: 'Two KT preprints: Pattern, Persist! (review article) and What Flows When Information Is Conserved? (now Stable Patterns under Information Exchange)',
     href: 'https://doi.org/10.5281/zenodo.22033426',
     links: [
       { label: 'Pattern, Persist!', href: 'https://doi.org/10.5281/zenodo.22033426' },
-      { label: 'What Flows When Information Is Conserved?', href: 'https://doi.org/10.5281/zenodo.21976830' },
+      { label: 'Stable Patterns under Information Exchange', href: 'https://doi.org/10.5281/zenodo.21976830' },
     ],
   },
   {
