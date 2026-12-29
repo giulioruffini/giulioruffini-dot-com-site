@@ -21,7 +21,7 @@ scaffold into a static, content-driven site with the "K&AI" color theme.
 | Path | Source | Notes |
 |------|--------|-------|
 | `/` | `routes/index.tsx` | Hero with starfield, News list, recent writing |
-| `/kt` | `routes/kt.tsx` → `content/pages/kt.md` | Kolmogorov Theory: a reading path (Start here), the link to the Daisyworld demo, then the papers, newest first |
+| `/kt` | `routes/kt.tsx` → `content/pages/kt.md` | Kolmogorov Theory: a reading path (Start here), the talk for the Symposium on the Platonic Space (Watch), the links to the Daisyworld pages (Interactive), then the papers, newest first |
 | `/neuroscience` | `routes/neuroscience.tsx` → `content/pages/neuroscience.md` | LaNMM / computational neuroscience |
 | `/stimulation` | `routes/stimulation.tsx` → `content/pages/stimulation.md` | tES and the full publication list |
 | `/blog` | `routes/blog/index.tsx` | Writing: hosted essays + external sections (BCOM, Neuroelectrics, Math Corner, Substack) |

@@ -177,6 +177,12 @@ const news = [
     links: [{ label: 'bioRxiv', href: 'https://www.biorxiv.org/content/10.1101/2025.03.26.645407v1' }],
   },
   {
+    date: 'December 2025',
+    title: 'Talk: The Algorithmic Weltanschauung: An Algorithmic, Platonic Perspective, for the Symposium on the Platonic Space organized by Michael Levin and Hananel Hazan',
+    href: 'https://thoughtforms.life/platonic-space-giulio-ruffini/',
+    links: [{ label: 'Video', href: 'https://www.youtube.com/watch?v=b0wxfjpxB60' }, { label: 'Slides', href: 'https://thoughtforms.life/wp-content/uploads/2025/08/SLIDES_Platonia_Dec2025-v2-annotated-reduced.pdf' }],
+  },
+  {
     date: 'October 2025',
     title: 'Personalized whole-brain models of seizure propagation (Lopez-Sola, Mercadal, Lleal-Custey, Salvador, Sanchez-Todo, Wendling, Bartolomei, Ruffini), published in Journal of Neural Engineering 22, 056019',
     href: 'https://doi.org/10.1088/1741-2552/ae08e9',

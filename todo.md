@@ -11,6 +11,7 @@
 - [ ] publish the essay "The Second Promotion" (WP0283, internal draft of December 8) once Giulio releases it, with its related-essay links
 - [ ] optional: transfer the domain registration away from Netlify (support ticket for the authorization code; re-enter the same DNS records at the new registrar)
 - [ ] decide whether Compositional Symmetry as Compression (PMLR 282, arXiv 2510.10586, WP0006) goes in All Publications on /stimulation; it is listed only on /kt
+- [x] December 29: the talk "The Algorithmic Weltanschauung: An Algorithmic, Platonic Perspective" (Symposium on the Platonic Space, December 2025) is linked from /kt, in a paragraph Watch between Start here and Interactive, and from News at its date, with the video and the slides; Giulio asked for it
 - [x] December 28: weekly update: WP0218 retitled Stable Patterns under Information Exchange: The Algorithmic Persistence Balance (version 0.5.0) on /kt with a revised summary, and in News (site-update/log.md)
 - [x] December 26. Add [the Alice and Bob game](public/gaia/alice-and-bob.html) to Daisyworld and link it from News and Kolmogorov Theory.
 - [x] December 21: weekly update: the JAMA Network Open ADHD tDCS trial added to All Publications and News; WP0184 updated to version 0.5.2 on /neuroscience, All Publications and News (site-update/log.md)
