@@ -30,7 +30,7 @@ When nothing is new, make no commit and no push; report that the sources were ch
 
 ## The publication list
 
-`content/publications.json` holds one record per paper. The lists of /kt, /neuroscience and All Publications (on /stimulation) are written from it at build time (`src/lib/publications.ts`). The pages in `content/pages/` hold only their own prose and the line `<!-- publications -->`, which marks the place of the list; never write an entry into those pages. Until 2026-12-20 each page held its own list and a paper was entered up to three times.
+`content/publications.json` holds one record per paper. The lists of /kt, /neuroscience and All Publications (on /stimulation) are written from it at build time (`src/lib/publications.ts`). The pages in `content/pages/` hold only their own prose and the line `<!-- publications -->`, which marks the place of the list; never write an entry into those pages. Each page used to hold its own list, and a paper was entered up to three times.
 
 A record:
 
@@ -70,7 +70,7 @@ On the pages a record of a list reads `**[Title](link)** (venue) · [label](url)
 
 | Page | Value in `pages` | Holds |
 |------|------------------|-------|
-| /kt | `kt` | Kolmogorov Theory: algorithmic information, agents, consciousness, the philosophy papers. The two introductory paragraphs of the page (Start here, Interactive) are in `content/pages/kt.md` and the job leaves them as they are |
+| /kt | `kt` | Kolmogorov Theory: algorithmic information, agents, consciousness, the philosophy papers. The introductory paragraphs of the page (Start here, Watch, Interactive) are in `content/pages/kt.md` and the job leaves them as they are |
 | /neuroscience, list "All Computational Neuroscience related Publications" | `neuroscience` | Neural mass and whole-brain models, EEG/MEG/SEEG analysis, epilepsy modeling, LaNMM |
 | All Publications on /stimulation | `publications` | Every journal paper and every bioRxiv, medRxiv, arXiv or Preprints.org preprint with Giulio among the authors, and the Zenodo papers on stimulation or modeling; Zenodo-only Kolmogorov Theory papers stay on /kt alone |
 | News | `src/routes/index.tsx`, the `news` array | A new paper, a retitled version, a journal publication; newest first, dated "Month YYYY" |

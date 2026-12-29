@@ -2,6 +2,30 @@
 
 Newest run first. Each entry gives the date, what was added or changed, what was excluded and why, and what is pending.
 
+## 2026-12-29 (publication list brought up to the live pages, by hand)
+
+The publication list of December 20 (entry below) stayed on the branch `one-publication-list`, waiting for Giulio's word, so the scheduled runs of December 21 and 28 still edited the pages. On December 29 the branch took in main, and the list was written again from the live pages with the same script and the same 35 repairs. The three pages held 407 entries (29, 91 and 287); the list holds 288 records, of which 29 are on /kt, 88 on /neuroscience and 275 on All Publications. Against the list of December 20 it differs in what the two runs changed: the JAMA Network Open ADHD trial is a new record at the top of 2026, WP0184 states version 0.5.2, and WP0218 has its new title, version 0.5.0 and summary. Each page written from the list was compared again with the live page, as Markdown and as built: the differences are the repairs of the December 20 entry and nothing else (/kt 3 headings; /neuroscience 7 blocks removed or changed and 3 in their place; All Publications 32 and 19). The search box and the filters pass the same 30 checks in WebKit.
+
+The December 28 run asked whether Compositional Symmetry as Compression (PMLR 282) belongs in All Publications. The list answers as the December 20 repairs did: the paper is on All Publications as well as on /kt, under the rule that every journal paper and preprint with Giulio among the authors is listed there.
+
+## 2026-12-28 (scheduled run)
+
+Retitled WP0218 on /kt and in News: version 0.5.0 (December 24, [version DOI](https://doi.org/10.5281/zenodo.25609878)) is titled "Stable Patterns under Information Exchange: The Algorithmic Persistence Balance" (formerly "What Flows When Information Is Conserved?"). The /kt entry keeps the [concept DOI](https://doi.org/10.5281/zenodo.21976830), states the version and the former title, and has a summary rewritten from the new abstract, which now centers on the proof of the Algorithmic Persistence Balance. A December News item announces the new title; the August News item and its link label name the new title.
+
+WP0006 (Compositional Symmetry as Compression) has version 1.0.0 in Calliope with its PMLR 282 venue; /kt already lists the PMLR paper and its Zenodo concept DOI and states no version, so nothing changed. The paper is not in All Publications on /stimulation; whether a workshop proceedings paper with an arXiv preprint belongs there is left for Giulio.
+
+Sources: Calliope (61 public records with Ruffini among the authors), the Paper Fox tracker (no new rows), PubMed in place of OpenAlex (2 records entered since October 29, both already listed: JAMA Network Open ADHD trial and the Entropy regulator paper), and the bioRxiv tool for the 11 listed preprints (api.openalex.org and api.biorxiv.org are blocked from the cloud environment). None of the preprints has a new journal version; the medRxiv depression trial reports its Molecular Psychiatry version, already listed.
+
+Excluded: nothing. Pending: the question on WP0006 in All Publications.
+
+## 2026-12-21 (scheduled run)
+
+Added the [JAMA Network Open trial of home-based tDCS in children and adolescents with ADHD](https://doi.org/10.1001/jamanetworkopen.2026.46972) (9, e2646972, December 2026) to All Publications on /stimulation, with a summary from the PubMed abstract, and to News. Updated WP0184 to [version 0.5.2](https://doi.org/10.5281/zenodo.25297571) on /neuroscience, in All Publications and in News; the title is unchanged, and the summary still matches the current abstract.
+
+Sources: Calliope (61 public records with Ruffini among the authors), the Paper Fox tracker, PubMed in place of OpenAlex (3 records entered since October 22; the two Entropy papers are already listed), and the bioRxiv tool for the 11 listed preprints (api.openalex.org and api.biorxiv.org are blocked from the cloud environment). None of the preprints has a new journal version. The medRxiv depression trial (2025.02.12.25322157) reports its Molecular Psychiatry version, which All Publications already lists under 2026; the 2025 section still also lists the preprint as a separate entry, left for the publication-list cleanup in todo.md.
+
+Excluded: nothing new. Pending: nothing new.
+
 ## 2026-12-20 (one publication list, by hand)
 
 The lists of /kt, /neuroscience and All Publications moved into `content/publications.json`, one record per paper, from which the pages are now written (README.md, "Publication list"). The three pages held 406 entries (29, 91 and 286); the list holds 287 records, of which 29 are on /kt, 88 on /neuroscience and 274 on All Publications. A script merged the entries and applied the changes below; each built page was then compared, block by block, with the page as it was live, and every difference is one of these changes. Giulio approved the single list, the removal of the fragments and the search for addresses and years on December 20.

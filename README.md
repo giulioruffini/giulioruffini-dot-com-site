@@ -25,7 +25,7 @@ npm run build    # static site in dist/client/: checks the publication list, bui
 | `content/pages/{kt,neuroscience,stimulation}.md` | Reference pages: each page's own text (originally `kt.md`, `lanmm.md`, `tES.md` of `giulioruffini.github.io`). The line `<!-- publications -->` marks the place of the page's list |
 | `content/blog/` | Writing. Each entry links to its standalone HTML page in `public/blogs/` or to an external post |
 | `public/blogs/`, `public/math/` | The standalone essay pages and the Math Corner notes, served as they are |
-| `public/gaia/` | The Daisyworld demo linked from the Kolmogorov Theory page: six standalone pages, the interactive companion to BCOM WP0288. It is a copy of `docs/` in the WP0202 working folder, where the pages are edited; refresh it with `rsync -a --delete --exclude netlify.toml --exclude README.md <WP0202>/docs/ public/gaia/` |
+| `public/gaia/` | The Daisyworld demo linked from the Kolmogorov Theory page: eight standalone pages, including [the Alice and Bob game](public/gaia/alice-and-bob.html). It is a copy of `docs/` in the WP0202 working folder, where the pages are edited; refresh it with `rsync -a --delete --exclude netlify.toml --exclude README.md <WP0202>/docs/ public/gaia/` |
 | `public/Giulio_Ruffini_CV.pdf` | The short CV offered on the CV page: the web variant of the biosketch in the private `cvs` repository (`make web` in `biosketch/`), which prints no email address |
 | `content/poems/` | Art section, curated through `poems-to-publish.csv` |
 | `content/jobs/`, `content/education/` | CV entries |
@@ -41,7 +41,11 @@ This repository is the only source of the public site. Until 2026-11-26 the essa
 - **How the pages use it.** `src/lib/publications.ts` writes the Markdown of each page's list from the records, and `src/components/ReferencePage.tsx` puts it in place of the line `<!-- publications -->` before the page goes through `marked`. `/kt` shows a heading and a paragraph per paper; `/neuroscience` and All Publications show a section per year. Within a year the order is the order of the file.
 - **Search and filters.** All Publications has a search box, a year menu and topic buttons (`src/components/PublicationFilter.tsx`). The list is in the page's HTML in full; the component hides the items that do not match, so the page reads the same without scripts.
 - **Check.** `scripts/check-publications.mjs` runs first in the build and stops it when a record is malformed: an unknown field, a repeated `id` or `link`, a year out of order, a topic that does not exist, an email address.
-- **History.** Until December 20, 2026 each of the three pages held its own list, 406 entries in all, and a paper could be entered three times. The lists were merged into 287 records by script and each built page was compared with the page as it was. Removed: 9 fragments of reference lists that had been listed as papers and 7 second copies of listed papers. Added: 6 addresses for entries that had none, the year of 9 entries filed under "Unknown", and 4 papers on All Publications that only `/kt` or `/neuroscience` listed. `site-update/log.md` gives the detail.
+- **History.** Each of the three pages used to hold its own list, 407 entries in all, and a paper could be entered three times. In December 2026 the lists were merged into 288 records by script and each built page was compared with the page as it was. Removed: 9 fragments of reference lists that had been listed as papers and 7 second copies of listed papers. Added: 6 addresses for entries that had none, the year of 9 entries filed under "Unknown", and 4 papers on All Publications that only `/kt` or `/neuroscience` listed. `site-update/log.md` gives the detail.
+
+## The Alice and Bob game
+
+The [room game](public/gaia/alice-and-bob.html) uses the Gaia fonts and shared stylesheet, with the simulator engine in the HTML and the interactive plots and experiment in `public/gaia/assets/room-*`. The simulator page carries the same game and an evolution game as tabs, with a Read me. Edit the pages in WP0202 first and refresh the copies here. The standalone game and its memory experiment work without a server. The site build supplies canonical addresses, navigation back to the main site, and analytics.
 
 ## Interactive essays
 

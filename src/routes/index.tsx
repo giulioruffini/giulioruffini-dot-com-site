@@ -12,6 +12,30 @@ export const Route = createFileRoute('/')({
 const news = [
   {
     date: 'December 2026',
+    title: 'New title and version 0.5.0 of a KT preprint: Stable Patterns under Information Exchange: The Algorithmic Persistence Balance (first titled What Flows When Information Is Conserved?)',
+    href: 'https://doi.org/10.5281/zenodo.21976830',
+    links: [],
+  },
+  {
+    date: 'December 2026',
+    title: 'The Alice and Bob game, a companion to Daisyworld. Two players share a room and test what they retain from past weather.',
+    href: '/gaia/alice-and-bob.html',
+    links: [],
+  },
+  {
+    date: 'December 2026',
+    title: 'Daisyworld simulator: evolve your own Gaia in the browser, with health, death and bare ground',
+    href: '/gaia/simulator.html',
+    links: [],
+  },
+  {
+    date: 'December 2026',
+    title: 'Home-based transcranial direct current stimulation in children and adolescents with ADHD: a randomized sham-controlled clinical trial, published in JAMA Network Open 9, e2646972',
+    href: 'https://doi.org/10.1001/jamanetworkopen.2026.46972',
+    links: [],
+  },
+  {
+    date: 'December 2026',
     title: 'Interactive demo: A thermostat made of daisies, a Daisyworld in which the regulation of temperature evolves in the browser',
     href: '/gaia/index.html',
     links: [],
@@ -30,7 +54,7 @@ const news = [
   },
   {
     date: 'December 2026',
-    title: 'Generation and transmission of infraslow fluctuations shape BOLD connectivity in whole-brain models (Ruffini, Castaldo, Páscoa dos Santos, Mercadal), version 0.5.1',
+    title: 'Generation and transmission of infraslow fluctuations shape BOLD connectivity in whole-brain models (Ruffini, Castaldo, Páscoa dos Santos, Mercadal), version 0.5.2',
     href: 'https://doi.org/10.5281/zenodo.24141602',
     links: [{ label: 'Code', href: 'https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity' }],
   },
@@ -115,11 +139,11 @@ const news = [
   },
   {
     date: 'August 2026',
-    title: 'Two KT preprints: Pattern, Persist! (review article) and What Flows When Information Is Conserved?',
+    title: 'Two KT preprints: Pattern, Persist! (review article) and What Flows When Information Is Conserved? (now Stable Patterns under Information Exchange)',
     href: 'https://doi.org/10.5281/zenodo.22033426',
     links: [
       { label: 'Pattern, Persist!', href: 'https://doi.org/10.5281/zenodo.22033426' },
-      { label: 'What Flows When Information Is Conserved?', href: 'https://doi.org/10.5281/zenodo.21976830' },
+      { label: 'Stable Patterns under Information Exchange', href: 'https://doi.org/10.5281/zenodo.21976830' },
     ],
   },
   {
@@ -151,6 +175,12 @@ const news = [
     title: 'Fast interneuron dysfunction in the laminar neural mass model reproduces Alzheimer\'s oscillatory biomarkers, published in Human Brain Mapping 47, e70428',
     href: 'https://doi.org/10.1002/hbm.70428',
     links: [{ label: 'bioRxiv', href: 'https://www.biorxiv.org/content/10.1101/2025.03.26.645407v1' }],
+  },
+  {
+    date: 'December 2025',
+    title: 'Talk: The Algorithmic Weltanschauung: An Algorithmic, Platonic Perspective, for the Symposium on the Platonic Space organized by Michael Levin and Hananel Hazan',
+    href: 'https://thoughtforms.life/platonic-space-giulio-ruffini/',
+    links: [{ label: 'Video', href: 'https://www.youtube.com/watch?v=b0wxfjpxB60' }, { label: 'Slides', href: 'https://thoughtforms.life/wp-content/uploads/2025/08/SLIDES_Platonia_Dec2025-v2-annotated-reduced.pdf' }],
   },
   {
     date: 'October 2025',

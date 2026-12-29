@@ -30,14 +30,14 @@
    "category": "paper",
    "code_repo_url": null,
    "concept_doi": "10.5281/zenodo.21008463",
-   "current_doi": null,
-   "current_venue": null,
+   "current_doi": "10.5281/zenodo.25626410",
+   "current_venue": "Proceedings of Machine Learning Research 282:428–444 (4th NeurIPS Workshop on Symmetry and Geometry in Neural Representations, NeurReps 2025)",
    "kind": "paper",
    "preprint_url": "https://arxiv.org/pdf/2510.10586",
-   "publication_url": null,
-   "title": "Compositional Symmetry as Compression: Lie-Pseudogroup Structure in Algorithmic Agents NeurReps 2025",
-   "version": "v0.1.0",
-   "version_doi": "10.5281/zenodo.21008464"
+   "publication_url": "https://proceedings.mlr.press/v282/ruffini26a.html",
+   "title": "Compositional Symmetry as Compression: Lie-Pseudogroup Structure in Algorithmic Agents",
+   "version": "v1.0.0",
+   "version_doi": "10.5281/zenodo.25626410"
   },
   "WP0007": {
    "category": "paper",
@@ -361,8 +361,8 @@
    "preprint_url": "https://zenodo.org/records/25297571",
    "publication_url": null,
    "title": "Generation and transmission of infraslow fluctuations shape BOLD connectivity in whole-brain models",
-   "version": "v0.5.1",
-   "version_doi": null
+   "version": "v0.5.2",
+   "version_doi": "10.5281/zenodo.25297571"
   },
   "WP0185": {
    "category": "working_paper",
@@ -472,14 +472,14 @@
    "category": "working_paper",
    "code_repo_url": "https://github.com/giulioruffini/KTAIT",
    "concept_doi": "10.5281/zenodo.21976830",
-   "current_doi": null,
+   "current_doi": "10.5281/zenodo.25609878",
    "current_venue": null,
    "kind": "paper",
    "preprint_url": "https://doi.org/10.5281/zenodo.21976830",
    "publication_url": null,
-   "title": "What Flows When Information Is Conserved? Algorithmic Localization, Materialization, and Persistence",
-   "version": "v0.4.0",
-   "version_doi": "10.5281/zenodo.21977955"
+   "title": "Stable Patterns under Information Exchange: The Algorithmic Persistence Balance",
+   "version": "v0.5.0",
+   "version_doi": "10.5281/zenodo.25609878"
   },
   "WP0219": {
    "category": "working_paper",
@@ -796,6 +796,7 @@
  },
  "dois": [
   "10.1001/jamanetworkopen.2024.60477",
+  "10.1001/jamanetworkopen.2026.46972",
   "10.1002/ana.25822",
   "10.1002/ana.26156",
   "10.1002/aur.70084",
@@ -1003,5 +1004,5 @@
   "10.64898/2026.11.24.768895",
   "10.64898/2026.12.02.770783"
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-28"
 }

@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-home-based-transcranial-direct-current-stimulation",
+    "year": 2026,
+    "title": "Home-Based Transcranial Direct Current Stimulation in Children and Adolescents With ADHD: A Randomized Sham-Controlled Clinical Trial",
+    "link": "https://doi.org/10.1001/jamanetworkopen.2026.46972",
+    "venue": "JAMA Network Open 9, e2646972, December 2026",
+    "summary": "Exploratory phase 2a, double-blind, multicenter trial in Germany and Portugal: 44 children and adolescents aged 10 to 18 with ADHD, not taking ADHD medication, were randomized to ten home sessions of individualized multichannel anodal tDCS over the bilateral dorsolateral prefrontal cortex (2 mA, 20 minutes) or sham, each paired with working memory training, and 38 were analyzed. The primary outcome, n-back d', did not differ between groups (mean difference −0.12; P = .49), nor did the secondary neurocognitive outcomes. Parent-rated inattention was lower after verum tDCS (mean difference −3.90; P = .001), the only difference that remained significant after Bonferroni correction; the intervention was well tolerated, with no serious adverse events.",
+    "pages": ["publications"],
+    "topics": ["Brain stimulation"]
+  },
+  {
     "id": "2026-higher-signal-diversity-network-dysregulation-increased",
     "year": 2026,
     "title": "Higher signal diversity, network dysregulation, and increased well-being under DMT administration: An EEG study",
@@ -143,7 +153,7 @@
     "year": 2026,
     "title": "Generation and transmission of infraslow fluctuations shape BOLD connectivity in whole-brain models",
     "link": "https://doi.org/10.5281/zenodo.24141602",
-    "venue": "Zenodo, version 0.5.1, December 2026; Ruffini, Castaldo, Páscoa dos Santos, Mercadal",
+    "venue": "Zenodo, version 0.5.2, December 2026; Ruffini, Castaldo, Páscoa dos Santos, Mercadal",
     "links": [
       { "label": "Code", "url": "https://github.com/giulioruffini/WP0184-infraslow-bold-connectivity" }
     ],
@@ -242,12 +252,12 @@
     "topics": ["Kolmogorov Theory"]
   },
   {
-    "id": "2026-what-flows-when-information-is-conserved",
+    "id": "2026-stable-patterns-under-information-exchange-algorithmic",
     "year": 2026,
-    "title": "What Flows When Information Is Conserved? Algorithmic Localization, Materialization, and Persistence",
+    "title": "Stable Patterns under Information Exchange: The Algorithmic Persistence Balance",
     "link": "https://doi.org/10.5281/zenodo.21976830",
-    "venue": "Zenodo",
-    "summary": "Closed computable reversible dynamics preserve the Kolmogorov complexity of a complete finite state up to a coding constant, while the description lengths of its parts can change. Introduces localization coordinates (the complexity private to each part and the mutual algorithmic information between them, summing to the joint complexity), separates profile-level dependence from a materialized common description that is recoverable from a subsystem, and shows that recurrent recoverability of an identity description lower-bounds persistence across time. The paper stops at this kinematic boundary; the regulation and persistence companions add the directed ledger and the agency synthesis.",
+    "venue": "Zenodo, version 0.5.0, December 2026; first titled What Flows When Information Is Conserved?",
+    "summary": "Asks where incoming information goes when a pattern remains stable while exchanging information with its world, measuring information by prefix Kolmogorov complexity. Under a computable reversible law, the complexity of the complete pattern–world state is conserved up to a fixed coding overhead, while local description lengths and mutual algorithmic information can change within that joint budget. Proves the Algorithmic Persistence Balance (APB), an inequality that bounds incoming novelty by the ordered contributions of later organization, model, memory, actions, and usable world records, up to declared allowances, when those records jointly recover the selected input. A bounded internal update budget places the remainder in complementary records; a compressive model gives a long stream a short lossless description when acquisition, updates, parameters, and unexplained residuals have short descriptions, while fresh incompressible distinctions retain their cost. Repeated recovery of the same organizational description lower-bounds the mutual algorithmic information between a pattern's records at different times.",
     "pages": ["kt"],
     "topics": ["Kolmogorov Theory"]
   },

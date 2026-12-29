@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>The Alice and Bob game · Daisyworld</title>
+<meta name="description" content="Alice cools a room and Bob heats it. Both prefer 20 °C. Change the weather, watch how they regulate the room, then test what they retain from past weather.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/room-game.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><b>Daisyworld</b><span>BCOM WP0288</span></a>
+  <nav class="nav" aria-label="Pages">
+    <a href="index.html">Overview</a><a href="model.html">The model</a><a href="evolve.html">Evolution</a><a href="record.html">The record</a><a href="simulator.html">Simulator</a><a href="alice-and-bob.html" aria-current="page">Alice &amp; Bob</a><a href="console.html">Earlier demos</a>
+  </nav>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <h1>The <span class="cool">Alice</span> and <span class="heat">Bob</span> game</h1>
+    <a class="jumplink" href="#memory">Test their memory <span aria-hidden="true">↓</span></a>
+  </div>
+  <p class="lead">Alice can only cool the room. Bob can only heat it. Both prefer 20&nbsp;°C. Each responds to the temperature without knowing what the other is doing. Can they keep the room habitable as the weather changes?</p>
+  <noscript><p>This game needs JavaScript. You can still read <a href="#rules">the rules and equations</a>.</p></noscript>
+  <div class="lab" id="game">
+    <section class="stage" aria-label="The room">
+      <div class="room-view">
+        <div class="scene">
+          <svg aria-hidden="true" viewBox="0 0 760 192" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+  <defs>
+    <clipPath id="windowPane"><path d="M288 153V74Q288 11 380 11T472 74V153Z"/></clipPath>
+    <pattern id="panel" width="38" height="70" patternUnits="userSpaceOnUse"><path d="M1 0V70" stroke="#D6CCBA" stroke-width="2"/></pattern>
+    <g id="flower">
+      <path d="M0 0C-2 6 1 11 0 17" stroke="#05766F" stroke-width="1.7"/>
+      <g fill="#FFFDF7"><ellipse rx="2.6" ry="7"/><ellipse rx="7" ry="2.6"/><ellipse rx="2.6" ry="7" transform="rotate(45)"/><ellipse rx="2.6" ry="7" transform="rotate(-45)"/></g>
+      <circle r="2.9" fill="#F2B33D"/>
+    </g>
+    <g id="daisies">
+      <g fill="#05766F"><path d="M7 43Q-1 35 0 21Q14 23 15 43M15 42Q22 21 32 19Q35 33 23 42"/><path d="M17 40Q7 24 11 15Q22 24 17 40" fill="#275994"/></g>
+      <use href="#flower" x="6" y="19"/><use href="#flower" x="17" y="10"/><use href="#flower" x="27" y="23"/>
+      <path d="M2 38H32L28 58H6Z" fill="#B24B21"/><rect x="0" y="36" width="34" height="5" rx="1" fill="#E65150"/>
+    </g>
+    <path id="blade" d="M0 -3C-16 -21 -7 -34 4 -33C19 -32 18 -15 5 -4L0 0Z" fill="#275994"/>
+    <path id="fin" d="M0 0V52" stroke="#B24B21" stroke-width="10" stroke-linecap="round"/>
+  </defs>
+  <rect width="760" height="192" fill="#EFE9DC"/>
+  <rect width="760" y="118" height="74" fill="#E6DFD1"/>
+  <rect width="760" y="118" height="74" fill="url(#panel)"/>
+  <path d="M0 116H760M0 121H760" stroke="#D6CCBA" stroke-width="2"/>
+  <!-- The window shows the external weather, independent of the players. -->
+  <path d="M281 155V74Q281 4 380 4T479 74V155Z" fill="#F8F5EE" stroke="#D6CCBA" stroke-width="2"/>
+  <g clip-path="url(#windowPane)">
+    <rect id="sky" x="287" width="186" height="160" fill="#DDF0E9"/>
+    <g id="sun">
+      <circle cx="430" cy="58" r="30" fill="#F6DFA0"/>
+      <circle cx="430" cy="58" r="22" fill="#F2B33D"/>
+    </g>
+    <g fill="#FFFDF7" id="clouds">
+      <path d="M264 63q12-21 25-11q15-24 34-4q12-6 24 15Z"/>
+      <path d="M404 84q6-15 17-11q12-17 26-1q23-19 38 12Z"/>
+    </g>
+    <path d="M280 122L315 93L338 106L374 78L400 100L436 85L491 110V160H280Z" fill="#9ABDBA"/>
+    <path d="M353 95L374 78L390 92L374 87L368 92L366 89Z" fill="#F8F5EE"/>
+    <path d="M278 105Q327 97 366 124Q407 96 483 118V155H278Z" fill="#508D8F"/>
+    <path d="M270 116Q345 150 395 127T490 119V170H270Z" fill="#05766F"/>
+    <path d="M320 137q-6-10-1-25q-11 13-9 25m13-1q4-12 1-30q11 17 8 32M444 138l5-25l8 24m-20 1l4-16l5 15" fill="#275994"/>
+    <path d="M304 129H467" stroke="#FFFDF7" opacity=".3" stroke-dasharray="2 8"/>
+    <path d="M381 3V157M281 95H478" stroke="#F8F5EE" stroke-width="5"/>
+  </g>
+  <path d="M288 153V74Q288 11 380 11T472 74V153Z" stroke="#001A4D" stroke-width="1.8"/>
+  <rect x="275" y="152" width="210" height="7" rx="2" fill="#F8F5EE" stroke="#D6CCBA" stroke-width="1.4"/>
+  <use href="#daisies" transform="translate(294 99) scale(.91)"/>
+  <use href="#daisies" transform="translate(435 109) scale(.72)"/>
+  <!-- Alice's cooling -->
+  <g id="aliceArt" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#001A4D">
+      <path d="M45 115Q8 135 6 108Q7 95 19 88Q-1 75 13 61Q25 51 24 42Q25 25 48 32Q53 12 77 17Q99 5 124 25Q137 39 134 54L109 82Q83 99 45 115"/>
+      <path d="M29 70Q12 75 14 95Q25 79 42 79"/>
+    </g>
+    <path d="M20 95Q36 81 34 64T71 30M29 103Q58 98 48 68T70 39" stroke="#275994" stroke-width="2.5"/>
+    <path d="M51 53Q59 57 64 77" stroke="#F2B33D" stroke-width="5"/>
+    <path d="M79 80L77 103L104 120L114 108L111 85Z" fill="#CE7549"/>
+    <path d="M79 60Q77 29 107 29Q129 29 130 51L132 60L139 70L131 72Q133 94 118 94Q104 95 91 83Q79 80 82 68Z" fill="#EBA36C"/>
+    <path d="M79 71Q61 65 72 39Q79 19 103 21L126 30Q116 44 97 46Q98 61 85 67Z" fill="#001A4D"/>
+    <path d="M93 70Q79 57 79 69Q79 80 93 79" fill="#EBA36C"/>
+    <path d="M84 69Q89 68 90 74M115 53Q119 50 125 52M129 80Q123 82 120 77" stroke="#001A4D" stroke-width="1.9"/>
+    <ellipse cx="122" cy="60" rx="2" ry="3" fill="#001A4D"/>
+    <ellipse cx="111" cy="70" rx="7" ry="4" fill="#E65150" opacity=".65"/>
+    <circle cx="86" cy="80" r="5" fill="#F2B33D" stroke="#001A4D" stroke-width="1.3"/>
+    <path d="M19 192L29 142Q34 116 74 105Q101 127 113 105Q140 112 149 159L154 192Z" fill="#275994"/>
+    <path d="M67 103L77 96Q96 108 114 101L119 114L115 128Q88 124 67 103" fill="#F8F5EE"/>
+    <path d="M42 143Q58 118 76 138L108 161Q142 158 173 163L172 182H81Q47 165 42 143" fill="#3774AB"/>
+    <path d="M169 163L193 151L208 153Q215 159 203 161L191 160L211 164Q219 171 211 174H188L168 179Z" fill="#EBA36C"/>
+    <path d="M97 160L154 161L158 182H84Q68 174 52 156M114 126L126 155" stroke="#001A4D" stroke-width="2"/>
+    <path d="M156 162L158 181M162 162L164 180" stroke="#DDF0E9" stroke-width="3"/>
+    <g transform="translate(220 99)">
+      <path d="M-5 23H5L9 70H-9Z" fill="#275994" stroke="#001A4D" stroke-width="2"/>
+      <rect x="-32" y="68" width="64" height="10" rx="5" fill="#275994" stroke="#001A4D" stroke-width="2"/>
+      <circle r="39" fill="#DDF0E9" stroke="#001A4D" stroke-width="3"/>
+      <g id="fan"><use href="#blade"/><use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/></g>
+      <g stroke="#001A4D" stroke-width="1.25" opacity=".75"><circle r="29"/><circle r="18"/><path d="M-39 0H39M0-39V39M-27-27L27 27M-27 27L27-27"/></g>
+      <circle r="8" fill="#F8F5EE" stroke="#001A4D" stroke-width="2"/><circle r="3" fill="#001A4D"/>
+    </g>
+    <g id="wind" stroke="#275994" stroke-width="2.6"><path d="M256 71Q274 71 278 60Q281 51 273 53"/>
+      <path d="M264 88H297Q310 89 306 81Q303 77 299 81M265 104H286M255 125Q277 122 281 133"/></g>
+  </g>
+  <!-- Bob's heating -->
+  <g id="bobArt" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M653 80L651 107L679 120L695 103L687 72Z" fill="#9C5135"/>
+    <path d="M692 65Q691 26 653 26Q630 26 628 55L626 64L619 73L628 75L631 91Q653 100 673 80L684 79Z" fill="#C77B52"/>
+    <g fill="#001A4D">
+      <path d="M682 76L675 58Q663 61 663 44Q641 53 626 43Q612 40 620 27Q624 22 632 24Q636 10 652 18Q663 5 677 17Q697 13 698 30Q715 34 706 48Q717 63 700 66Q704 82 683 84Z"/>
+      <path d="M628 78Q636 70 645 76Q658 85 669 70L674 57L682 63L679 78Q673 92 655 99Q633 108 629 87Z"/>
+    </g>
+    <path d="M628 81Q635 86 641 81" stroke="#F8F5EE" stroke-width="2"/>
+    <path d="M678 66Q693 54 693 67Q693 80 678 79" fill="#C77B52"/>
+    <path d="M685 72L688 67M631 53Q638 50 644 54M651 62L680 58" stroke="#001A4D" stroke-width="2.2"/>
+    <circle cx="640" cy="63" r="11" fill="#F8F5EE" fill-opacity=".26" stroke="#001A4D" stroke-width="2.3"/>
+    <ellipse cx="637" cy="62" rx="2" ry="3" fill="#001A4D"/>
+    <path d="M689 99L709 109Q732 117 738 146L749 192H607L616 144Q624 108 649 104Q656 124 689 99" fill="#B24B21"/>
+    <path d="M648 101L662 112L683 95L695 101L675 130L661 115L646 126L638 108Z" fill="#F6DFA0"/>
+    <path d="M719 139Q704 119 684 137L645 161L601 162L599 181H678Q725 165 719 139" fill="#D7633F"/>
+    <path d="M669 145L662 116M637 163L646 161L677 143M603 179H674Q698 169 714 152" stroke="#893B27" stroke-width="2.3"/>
+    <path d="M606 162L586 148L564 146Q555 151 566 154L575 156L558 165Q557 173 568 171L587 173L604 180Z" fill="#C77B52"/>
+    <path d="M604 162L602 179M610 162L608 180" stroke="#F6DFA0" stroke-width="3"/>
+    <path d="M513 151V177M575 151V177" stroke="#001A4D" stroke-width="6"/>
+    <path d="M499 124H584M499 153H584" stroke="#001A4D" stroke-width="7"/>
+    <g transform="translate(508 110)">
+      <use href="#fin"/><use href="#fin" x="14"/><use href="#fin" x="28"/><use href="#fin" x="42"/><use href="#fin" x="56"/><use href="#fin" x="70"/>
+      <path d="M0 0V52M14 0V52M28 0V52M42 0V52M56 0V52M70 0V52" stroke="#E99158" stroke-width="3.6" id="radiator"/>
+    </g>
+    <path d="M500 126H493V116" stroke="#001A4D" stroke-width="4"/><path d="M487 115H499" stroke="#B24B21" stroke-width="6"/>
+    <g id="warmth" stroke="#B24B21" stroke-width="3"><path d="M514 91C531 76 501 71 517 53M542 91C560 72 523 65 544 41M569 91C586 76 556 71 572 53"/></g>
+  </g>
+  <path d="M0 178H760V192H0Z" fill="#D6CCBA"/>
+  <path d="M0 178H760" stroke="#001A4D" stroke-width="2"/>
+  <path d="M0 184H760" stroke="#F8F5EE" stroke-width="2"/>
+</svg>
+          <div class="outside"><span>Weather</span><strong id="outside">20.00 °C</strong></div>
+        </div>
+        <div class="instruments">
+          <div class="cool"><span id="aliceLabel">Alice cools</span><strong id="cooling">0.00 °C</strong></div>
+          <div class="room-temp"><span>Room</span><strong id="temperature">20.00 °C</strong></div>
+          <div class="heat"><span id="bobLabel">Bob heats</span><strong id="heating">0.00 °C</strong></div>
+        </div>
+        <div class="balance">
+          <span>Effort <b id="effort">0.00 °C</b></span>
+          <span>Net effect <b id="net">0.00 °C</b></span>
+          <span class="state" id="condition"></span>
+        </div>
+      </div>
+      <div class="transport">
+        <button class="primary" id="run" type="button">Run</button>
+        <button id="step" type="button">1 turn</button>
+        <button id="cycle" type="button">1 cycle</button>
+        <button id="reset" type="button">Reset</button>
+        <label><span class="sr">Speed in turns per second</span><select id="speed">
+          <option value="1">1 turn/s</option><option value="10" selected>10 turns/s</option><option value="30">30 turns/s</option><option value="120">120 turns/s</option><option value="600">600 turns/s</option><option value="3000">3,000 turns/s</option><option value="15000">15,000 turns/s</option>
+        </select></label>
+        <span class="turn">Turn <b id="turn">0</b></span>
+      </div>
+      <div class="response"><span class="label">Restoring response</span>
+        <p id="response"></p>
+        <span class="hint">Each change is proportional to the departure from 20 °C until a strength reaches zero. <span id="fixed"></span></span>
+      </div>
+      <p class="feedback" id="message" role="status"></p>
+    </section>
+    <details open id="controls" class="adjust">
+      <summary>Weather and players</summary>
+      <form id="settings">
+        <label for="scenario" class="label">Try a scenario</label>
+        <select id="scenario">
+          <option value="pair">Alice and Bob together</option>
+          <option value="warm">First turn at 22 °C</option>
+          <option value="alice">Alice alone</option>
+          <option value="bob">Bob alone</option>
+          <option value="empty">Empty room</option>
+          <option value="growing">Growing swings</option>
+          <option value="growingSolo">Growing swings, Alice alone</option>
+          <option value="fast">Fast weather</option>
+          <option value="noisy">Noisy weather</option>
+          <option value="practice">Changing skill</option>
+          <option value="custom" disabled>Custom settings</option>
+        </select>
+        <fieldset>
+          <legend>Weather</legend>
+          <div class="row"><label for="mean">Mean</label><output for="mean"></output>
+            <input id="mean" type="range" min="10" max="30" step="0.5" data-key="light.mean" data-unit=" °C"></div>
+          <div class="row"><label for="swing">Swing</label><output for="swing"></output>
+            <input id="swing" type="range" min="0" max="40" step="0.5" data-key="light.swing" data-unit=" °C" data-prefix="±"></div>
+          <div class="row"><label for="period">Cycle length</label><output for="period"></output>
+            <input id="period" type="range" min="10" max="400" step="10" data-key="light.period" data-unit=" turns"></div>
+          <details class="more"><summary>Wave, growth and noise</summary>
+            <label class="choice" for="wave">Wave <select id="wave" data-key="light.wave"><option value="sine">Sine</option><option value="triangle">Triangle</option><option value="square">Square</option><option value="random">Random halves</option></select></label>
+            <div class="row"><label for="rise">Time to full swing</label><output for="rise"></output>
+              <input id="rise" type="range" min="0" max="100" step="5" data-key="light.rise" data-unit=" cycles"></div>
+            <div class="row"><label for="growth">Added per cycle</label><output for="growth"></output>
+              <input id="growth" type="range" min="0" max="1" step="0.05" data-key="light.growth" data-unit=" °C"></div>
+            <div class="row"><label for="noise">Noise</label><output for="noise"></output>
+              <input id="noise" type="range" min="0" max="4" step="0.1" data-key="light.noise" data-unit=" °C"></div>
+            <div class="row"><label for="memoryNoise">Noise memory</label><output for="memoryNoise"></output>
+              <input id="memoryNoise" type="range" min="0" max="200" step="5" data-key="light.memory" data-unit=" turns"></div>
+            <label class="choice" for="seed">Seed at reset <input id="seed" type="number" min="1" max="9999" step="1" data-key="light.seed"></label>
+          </details>
+        </fieldset>
+        <fieldset>
+          <legend>Players</legend>
+          <div class="player cool">
+            <label class="check"><input id="aliceOn" type="checkbox" data-key="alice.on">Alice</label>
+            <div class="row"><label for="aliceG">Cooling skill</label><output for="aliceG"></output><input id="aliceG" type="range" min="0" max="1.5" step="0.05" data-key="alice.g"></div>
+          </div>
+          <div class="player heat">
+            <label class="check"><input id="bobOn" type="checkbox" data-key="bob.on">Bob</label>
+            <div class="row"><label for="bobG">Heating skill</label><output for="bobG"></output><input id="bobG" type="range" min="0" max="1.5" step="0.05" data-key="bob.g"></div>
+          </div>
+          <p class="hint">Skill sets the change in strength per degree of error on each turn. <a href="#rules">Read the rules</a></p>
+          <details class="more"><summary>Let skill change</summary>
+            <label class="check"><input id="learn" type="checkbox" data-key="learn.on">Change skill with use</label>
+            <div class="row"><label for="eps">Gain per degree</label><output for="eps"></output><input id="eps" type="range" min="0" max="0.01" step="0.0005" data-key="learn.eps"></div>
+            <div class="row"><label for="fade">Fade per turn</label><output for="fade"></output><input id="fade" type="range" min="0" max="0.01" step="0.0005" data-key="learn.fade"></div>
+            <p class="hint">The sliders above set starting skills. Turning this option off restores those values.</p>
+          </details>
+        </fieldset>
+        <fieldset>
+          <legend>Habitability</legend>
+          <div class="row"><label for="tol">Tolerance</label><output for="tol"></output>
+            <input id="tol" type="range" min="1" max="10" step="0.5" data-key="tol" data-unit=" °C" data-prefix="±"></div>
+          <label class="check"><input id="leave" type="checkbox" data-key="leave">Leave outside the band</label>
+          <button type="button" id="toexit">Run until they leave</button>
+          <p class="hint">Reset clears both strengths and brings the selected players back. A scenario starts a new run.</p>
+        </fieldset>
+      </form>
+    </details>
+    <section class="traces" aria-label="Recorded turns">
+      <div class="plot">
+        <div class="plot-title"><h2>Temperature</h2><label>Show <select id="view"><option value="100">100 turns</option><option value="200" selected>200 turns</option><option value="1000">1,000 turns</option><option value="5000">5,000 turns</option><option value="0">Whole run</option></select></label></div>
+        <div class="legend"><span><i></i>Room</span><span class="weather"><i class="dash"></i>Weather</span><span><i class="box"></i><span id="band">16–24 °C</span></span></div>
+        <canvas id="tempPlot" tabindex="0" role="img" aria-label="Room temperature and the weather in degrees Celsius" aria-describedby="trackHelp"></canvas>
+        <div class="plot-title"><h2>Strength and effort</h2></div>
+        <div class="legend"><span class="cool"><i></i>Alice</span><span class="heat"><i class="dash"></i>Bob</span><span><i class="fine"></i>Total effort</span></div>
+        <canvas id="strengthPlot" tabindex="0" role="img" aria-label="Cooling, heating and total effort in degrees Celsius" aria-describedby="trackHelp"></canvas>
+        <div hidden id="skillChart">
+          <div class="plot-title"><h2>Skill</h2></div>
+          <div class="legend"><span class="cool"><i></i>Alice</span><span class="heat"><i class="dash"></i>Bob</span></div>
+          <canvas id="skillPlot" tabindex="0" role="img" aria-label="Skill of each player" aria-describedby="trackHelp"></canvas>
+        </div>
+        <p id="trackHelp" class="hint">Point to a curve or use the arrow keys to inspect a turn.</p>
+        <div id="reading" class="reading" aria-live="polite"></div>
+      </div>
+      <div class="scores">
+        <div class="legend"><span id="scoreRange"></span><button type="button" class="linklike" id="csv">Download CSV</button></div>
+        <div class="scoreline">
+          <div><span>Room error</span><b id="rmse"></b></div>
+          <div><span>Weather error</span><b id="base"></b></div>
+          <div><span>Mean effort</span><b id="meanEffort"></b></div>
+          <div><span>In range</span><b id="inhabited"></b></div>
+        </div>
+        <p class="hint"><span id="ratio"></span> Errors are root mean square distances from 20&nbsp;°C. Weather is the temperature of the empty room. The shaded band shows the habitable range.</p>
+      </div>
+    </section>
+  </div>
+
+  <section id="memory" class="memory" aria-labelledby="test-heading">
+    <div class="eyebrow"><span class="label">A separate experiment</span><a href="#game">Back to the room ↑</a></div>
+    <h2 id="test-heading">What the pair remembers</h2>
+    <p class="lead">Two rooms are at 20&nbsp;°C. One pair has lived through changing weather. The other has known only calm. Give them the same new weather and see whether the past makes a difference.</p>
+    <div class="compare">
+      <div class="protocol">
+        <h3>Before the test</h3>
+        <p>Each practice cycle lasts 100 turns. Then the weather stays at 20&nbsp;°C in both rooms for 100 turns.</p>
+        <div class="row"><label for="training">Practice cycles</label><output for="training"></output><input type="range" min="0" max="30" value="10" id="training"></div>
+        <div class="row"><label for="amplitude">Practice swing</label><output for="amplitude"></output><input type="range" min="0" max="12" value="6" step="0.5" id="amplitude" data-unit=" °C" data-prefix="±"></div>
+        <h3>One new cycle</h3>
+        <div class="row"><label for="probeSwing">Test swing</label><output for="probeSwing"></output><input type="range" min="0" max="12" value="6" step="0.5" id="probeSwing" data-unit=" °C" data-prefix="±"></div>
+        <div class="row"><label for="probePeriod">Test length</label><output for="probePeriod"></output><input type="range" min="10" max="200" value="80" step="10" id="probePeriod" data-unit=" turns"></div>
+        <div class="examples" role="group" aria-label="Memory experiments">
+          <button type="button" id="restartTest" data-trial="6,80">Original test <small>±6 °C · 80 turns</small></button>
+          <button type="button" id="wideTest" data-trial="10,40">Wider swing <small>±10 °C · 40 turns</small></button>
+          <button type="button" id="quickTest" data-trial="6,20">Fast reversal <small>±6 °C · 20 turns</small></button>
+        </div>
+      </div>
+      <div class="comparison">
+        <h3>Both pairs have the same skill</h3>
+        <p id="retained"></p>
+        <div class="legend"><span><i></i>Experienced</span><span class="fresh"><i class="dash"></i>Fresh</span><span id="exitKey" hidden>○ First crossing</span><span class="unit">Room, °C</span></div>
+        <canvas id="comparePlot" role="img" aria-label="Temperatures during the test cycle in the experienced and fresh rooms"></canvas>
+        <table class="comparison-table">
+          <caption class="sr">Results over the new weather cycle</caption>
+          <thead><tr><th scope="col">Test cycle</th><th scope="col">Experienced</th><th scope="col">Fresh</th></tr></thead>
+          <tbody>
+            <tr><td>RMS error</td><td id="eRms"></td><td id="fRms"></td></tr>
+            <tr><td>Largest error</td><td id="ePeak"></td><td id="fPeak"></td></tr>
+            <tr><td>Mean effort</td><td id="eEffort"></td><td id="fEffort"></td></tr>
+            <tr><td>Turns in range</td><td id="eStay"></td><td id="fStay"></td></tr>
+          </tbody>
+        </table>
+        <p class="result" id="verdict" role="status"></p>
+        <p id="crossing"></p>
+        <div class="test-actions"><button type="button" class="linklike" id="testCSV">Download both histories</button></div>
+      </div>
+    </div>
+    <p class="note">Changing a slider reruns the comparison. The examples restore ten practice cycles of ±6 °C. Both pairs keep skill 0.20 throughout. Everyone stays so that the comparison covers the entire cycle, including any turns outside 16–24&nbsp;°C. Try zero practice cycles as a check.</p>
+  </section>
+  <section class="explain" id="rules">
+    <h2>How the game works</h2>
+    <div class="grid two">
+      <div>
+        <h3>One thermometer</h3>
+        <p>When the room is too warm, Alice cools more and Bob heats less. In a cold room Alice cools less and Bob heats more. They interact through the room temperature. Neither can reverse the direction of their action.</p>
+        <p><b>Strength</b> is the number of degrees by which each changes the temperature now. <b>Skill</b> sets how quickly that strength changes. At skill 0.20, a room 2&nbsp;°C too warm prompts Alice to add 0.4&nbsp;°C of cooling on the next turn. Bob reduces his heating by up to 0.4&nbsp;°C.</p>
+      </div>
+      <div>
+        <h3>Effort can cancel</h3>
+        <p>When Alice cools by 3&nbsp;°C and Bob heats by 2&nbsp;°C, their <b>effort</b> is 5&nbsp;°C. Their net effect is 1&nbsp;°C of cooling. Effort counts the sizes of their actions. Measuring energy would require a model of their tools.</p>
+        <p>In a quiet room the two actions can balance. The next time the weather warms, Alice can increase her cooling and Bob can reduce his heating. A fresh Bob has no heating to give up. That difference is what the memory test measures.</p>
+      </div>
+    </div>
+    <p class="try"><button type="button" class="linklike" id="tryWarm">Try a first turn at 22 °C</button> with idle tools. Bob cannot reduce his heating below zero. Take one more turn and the room reaches 21.6 °C.</p>
+    <details class="math">
+      <summary>The update rule and the memory of past effort</summary>
+      <div class="prose">
+        <p>At the start of each turn, <i>W</i> is the temperature the empty room would have. Alice cools by <i>a</i> degrees and Bob heats by <i>b</i> degrees. The room temperature is <i>T</i> = <i>W</i> − <i>a</i> + <i>b</i>. The plots record this reading and the strengths that produced it. A plotted turn is numbered from 1.</p>
+        <p>If leaving is enabled, any player farther from 20&nbsp;°C than the selected tolerance leaves before the update. That player contributes nothing on subsequent turns. The endpoints of the band count as habitable. With skills <i>g</i><sub>A</sub> and <i>g</i><sub>B</sub>, the players who stay act on the same reading.</p>
+        <div class="equations">
+          <div><i>a</i>′ = max(0, <i>a</i> + <i>g</i><sub>A</sub>(<i>T</i> − 20))</div>
+          <div><i>b</i>′ = max(0, <i>b</i> + <i>g</i><sub>B</sub>(20 − <i>T</i>))</div>
+        </div>
+        <p>As long as both players remain and neither strength would go below zero, the change in net cooling is (<i>g</i><sub>A</sub> + <i>g</i><sub>B</sub>)(<i>T</i> − 20). A positive departure calls for more net cooling and a negative one for more net heating. This is a restoring response proportional to the departure. The room can still overshoot if the response is too strong.</p>
+        <p>With equal fixed skills, as long as both players stay, the amount one gains is the amount the other loses until a strength would fall below zero. At that point it stops at zero. Total effort then increases to the size of the new net effect. Starting with idle tools, effort at each turn is exactly the largest absolute net effect so far.</p>
+        <p>With the optional skill rule, each skill first loses the selected fraction of its value. Alice then gains the chosen rate times the number of degrees above 20&nbsp;°C, and Bob gains it times the number below. This affects the next turn. The memory experiment keeps this option off.</p>
+        <p>Weather follows the selected wave about its mean. A rise time ramps the starting swing up from zero. Growth adds the chosen number of degrees per cycle. Noise is Gaussian with exponential memory in turns, starting at zero. The seed fixes the random draws. For a random wave, a new sign is drawn at each half cycle.</p>
+      </div>
+    </details>
+    <div class="connection">
+      <h2>From the room to Daisyworld</h2>
+      <p>Light daisies cool a planet and dark daisies warm it. All grow best at the same local temperature. A small temperature departure changes which shades leave more offspring. The resulting change in planetary temperature has a slope that depends on the mix of shades. Here the two roles and their response rules are given from the start. What the pair acquires through experience is the strength available to meet the next change.</p>
+      <a href="evolve.html">Watch regulation evolve</a><a href="simulator.html">Open the Daisyworld simulator</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><div><p>The Alice and Bob game · A companion to <a href="index.html">Daisyworld</a></p>
+  <p>All calculations run in your browser.</p></div>
+  <a href="https://bcom.one"><img src="bcom-logo.png" alt="BCOM, Barcelona Computational Foundation"></a></div>
+</footer>
+<script id="engine">
+"use strict";
+/* Room game engine. No DOM. createRoom(settings) reads the settings object on every turn, so a changed setting acts from the next turn. */
+const DEFAULTS = {
+  light: { mean: 20, swing: 6, period: 100, wave: "sine", rise: 0, growth: 0, noise: 0, memory: 0, seed: 1 },
+  alice: { on: true, likes: 20, g: 0.2 },
+  bob: { on: true, likes: 20, g: 0.2 },
+  tol: 4, leave: true,
+  learn: { on: false, eps: 0.002, fade: 0.001 }
+};
+
+function mulberry32(seed) {
+  let x = seed >>> 0;
+  return function () {
+    x = (x + 0x6D2B79F5) >>> 0;
+    let z = x;
+    z = Math.imul(z ^ (z >>> 15), z | 1);
+    z ^= z + Math.imul(z ^ (z >>> 7), z | 61);
+    return ((z ^ (z >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function createRoom(s) {
+  const uni = mulberry32(s.light.seed * 7919 + 11), coin = mulberry32(s.light.seed * 104729 + 12);
+  let spare = null;
+  function normal() {
+    if (spare !== null) { const v = spare; spare = null; return v; }
+    let u = 0; while (u === 0) u = uni();
+    const r = Math.sqrt(-2 * Math.log(u)), th = 2 * Math.PI * uni();
+    spare = r * Math.sin(th); return r * Math.cos(th);
+  }
+  let t = 0, grown = 0, e = 0, half = -1, level = 1;                 // light: turn, grown swing, noise, random-wave state
+  let base = 0, since = 0, lastP = Math.max(2, s.light.period);      // cycles before, and turns since, the last change of cycle length
+  let a = 0, b = 0, gA = s.alice.g, gB = s.bob.g, setA = gA, setB = gB; // tools and skills
+  let onA = s.alice.on, onB = s.bob.on, leftA = null, leftB = null;
+
+  function step() {
+    const L = s.light, P = Math.max(2, L.period);
+    if (P !== lastP) { base += since / lastP; since = 0; lastP = P; }
+    const phase = base + since / P;                                    // cycles elapsed; exact at half and whole cycles
+    if (s.alice.on && !onA) { leftA = null; a = 0; }                   // a player switched back on re-enters with an idle tool
+    if (s.bob.on && !onB) { leftB = null; b = 0; }
+    onA = s.alice.on; onB = s.bob.on;
+    if (!s.learn.on || s.alice.g !== setA) gA = s.alice.g;             // without learning the skill is the slider's value
+    if (!s.learn.on || s.bob.g !== setB) gB = s.bob.g;
+    setA = s.alice.g; setB = s.bob.g;
+
+    const f = phase - Math.floor(phase);
+    let wave;
+    if (L.wave === "square") wave = f < 0.5 ? 1 : -1;
+    else if (L.wave === "triangle") wave = f < 0.25 ? 4 * f : f < 0.75 ? 2 - 4 * f : 4 * f - 4;
+    else if (L.wave === "random") { const k = Math.floor(2 * phase); if (k !== half) { half = k; level = coin() < 0.5 ? 1 : -1; } wave = level; }
+    else wave = Math.sin(2 * Math.PI * f);
+    const up = L.rise > 0 ? Math.min(1, phase / L.rise) : 1;
+    const A = L.swing * up + grown;                                    // weather swing on this turn
+    const W = L.mean + A * wave + e;                                   // illumination: the room with nobody acting
+
+    const inA = onA && leftA === null, inB = onB && leftB === null;
+    const T = W - (inA ? a : 0) + (inB ? b : 0);                       // the room
+    const out = { t, A, W, T, a: inA ? a : 0, b: inB ? b : 0, gA, gB, left: [] };
+
+    if (s.leave) {
+      if (inA && Math.abs(T - s.alice.likes) > s.tol) { leftA = { t, T, A }; a = 0; out.left.push("Alice"); }
+      if (inB && Math.abs(T - s.bob.likes) > s.tol) { leftB = { t, T, A }; b = 0; out.left.push("Bob"); }
+    }
+    if (inA && leftA === null) {
+      a = Math.max(0, a + gA * (T - s.alice.likes));                   // Alice's cooling strengthens above her preference
+      if (s.learn.on) gA = (1 - s.learn.fade) * gA + s.learn.eps * Math.max(0, T - s.alice.likes);
+    }
+    if (inB && leftB === null) {
+      b = Math.max(0, b + gB * (s.bob.likes - T));                     // Bob's heating strengthens below his preference
+      if (s.learn.on) gB = (1 - s.learn.fade) * gB + s.learn.eps * Math.max(0, s.bob.likes - T);
+    }
+
+    const rho = L.memory > 0 ? Math.exp(-1 / L.memory) : 0;
+    e = L.noise > 0 ? rho * e + L.noise * Math.sqrt(1 - rho * rho) * normal() : 0;
+    since++; grown += L.growth / P; t++;
+    // Expose the resulting strengths so the explanation can use the actual update.
+    out.nextA = onA && leftA === null ? a : 0;
+    out.nextB = onB && leftB === null ? b : 0;
+    out.activeA = inA;
+    out.activeB = inB;
+    return out;
+  }
+  return { step, get turn() { return t; }, get leftA() { return leftA; }, get leftB() { return leftB; } };
+}
+</script>
+<script src="assets/room-study.js"></script>
+<script src="assets/room-view.js"></script>
+</body>
+</html>
