@@ -11,6 +11,12 @@ export const Route = createFileRoute('/')({
 
 const news = [
   {
+    date: 'January 2027',
+    title: 'New preprint: The evolution of regulation in Daisyworld (Ruffini, Castaldo)',
+    href: 'https://doi.org/10.5281/zenodo.25896159',
+    links: [{ label: 'Code', href: 'https://github.com/giulioruffini/WP0288-daisyworld-regulation' }, { label: 'Simulator', href: '/gaia/simulator.html' }],
+  },
+  {
     date: 'December 2026',
     title: 'New title and version 0.5.0 of a KT preprint: Stable Patterns under Information Exchange: The Algorithmic Persistence Balance (first titled What Flows When Information Is Conserved?)',
     href: 'https://doi.org/10.5281/zenodo.21976830',

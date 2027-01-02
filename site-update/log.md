@@ -2,6 +2,10 @@
 
 Newest run first. Each entry gives the date, what was added or changed, what was excluded and why, and what is pending.
 
+## 2027-01-02 (local session)
+
+[The evolution of regulation in Daisyworld](https://doi.org/10.5281/zenodo.25896159) (WP0288; Ruffini, Castaldo) became public today. It is listed at the top of /kt with its [code and data](https://github.com/giulioruffini/WP0288-daisyworld-regulation) and the simulator, and in News. The four Daisyworld pages and the simulator's Read me, which named the paper as in preparation under its earlier title, now cite the preprint; the simulator carries manual v1.5.2. `seen.json` is unchanged, so the next scheduled run reports WP0288 as new and already on the site.
+
 ## 2026-12-28 (scheduled run)
 
 Retitled WP0218 on /kt and in News: version 0.5.0 (December 24, [version DOI](https://doi.org/10.5281/zenodo.25609878)) is titled "Stable Patterns under Information Exchange: The Algorithmic Persistence Balance" (formerly "What Flows When Information Is Conserved?"). The /kt entry keeps the [concept DOI](https://doi.org/10.5281/zenodo.21976830), states the version and the former title, and has a summary rewritten from the new abstract, which now centers on the proof of the Algorithmic Persistence Balance. A December News item announces the new title; the August News item and its link label name the new title.
